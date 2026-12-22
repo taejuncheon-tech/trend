@@ -64,20 +64,29 @@
   .pill .dot{width:7px;height:7px;border-radius:50%}
   @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-  /* filter bar */
-  .filters{position:sticky;top:0;z-index:5;background:rgba(245,241,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
-  .filters.stuck{border-bottom-color:var(--line)}
-  .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding-top:14px;padding-bottom:14px}
-  .seg{position:relative;display:flex;gap:2px;background:var(--sand);border-radius:999px;padding:4px}
-  .seg .ind{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--paper);box-shadow:0 1px 3px rgba(43,38,32,.12)}
-  .seg.ready .ind{transition:transform .42s var(--ease),width .42s var(--ease)}
+  /* filter panel */
+  .filters{padding-top:8px}
+  .fpanel{background:rgba(251,249,245,.72);border:1px solid var(--line);border-radius:24px;padding:20px 24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;box-shadow:0 18px 40px -30px rgba(43,38,32,.35)}
+  .frow{display:flex;align-items:center;gap:16px;min-width:0}
+  .frow.full{grid-column:1/-1}
+  .frow>.lab{flex:none;width:56px;font-size:13px;font-weight:600;color:var(--faint)}
+  .ffoot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:4px;padding:12px 0 14px}
+  .ffoot .now{font-size:13.5px;color:var(--sub)}
+  .ffoot .now b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .reset{border:0;background:none;font-size:13.5px;color:var(--sub);cursor:pointer;display:flex;align-items:center;gap:6px;padding:6px 4px;opacity:0;pointer-events:none;transition:opacity .3s,color .2s}
+  .reset.show{opacity:1;pointer-events:auto}
+  .reset:hover{color:var(--ink)}
+  .seg{position:relative;display:inline-flex;gap:2px;background:var(--sand);border-radius:999px;padding:4px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+  .seg::-webkit-scrollbar{display:none}
+  .seg .ind{position:absolute;top:0;left:0;width:0;height:0;border-radius:999px;background:var(--paper);box-shadow:0 1px 3px rgba(43,38,32,.12)}
+  .seg.ready .ind{transition:transform .42s var(--ease),width .42s var(--ease),height .42s var(--ease)}
   .seg button{position:relative;z-index:1;border:0;background:none;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;align-items:center;gap:7px;white-space:nowrap;transition:color .3s}
   .seg button:hover{color:var(--ink)}
   .seg button .dot{width:7px;height:7px;border-radius:50%;transition:transform .3s var(--ease)}
   .seg button.on{color:var(--ink);font-weight:600}
   .seg button.on .dot{transform:scale(1.35)}
   .seg button .n{font-size:12px;color:var(--faint);font-weight:500;font-variant-numeric:tabular-nums}
-  .flags{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+  .flags{display:flex;flex-wrap:wrap;gap:6px}
   .flags button{border:1px solid var(--line);background:rgba(251,249,245,.6);border-radius:999px;padding:6px 13px 6px 10px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;gap:7px;align-items:center;transition:background .3s var(--ease),border-color .3s,color .3s,opacity .3s}
   .flags button:hover{border-color:var(--faint);color:var(--ink)}
   .flags button.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
@@ -196,9 +205,11 @@
     .wrap{padding:0 18px}
     .hero{padding-top:36px}
     .grid,.picks,.check-list{grid-template-columns:1fr}
-    .filters{position:static}
-    .filters .wrap{gap:8px}
-    .seg{overflow-x:auto;max-width:100%}
+    .fpanel{grid-template-columns:1fr;padding:16px 16px 0;gap:14px}
+    .frow{flex-direction:column;align-items:flex-start;gap:6px}
+    .frow>.lab{width:auto}
+    .seg{flex-wrap:wrap;border-radius:20px;overflow:visible}
+    .seg button{padding:7px 10px;font-size:13.5px}
     .weeknav select{font-size:13px;padding:0 2px}
     .weeknav button{width:28px;height:28px}
     .brand{font-size:15px}
@@ -229,13 +240,14 @@
     <div class="marquee rise d4" id="marquee" aria-hidden="true"></div>
   </section>
 
-  <nav class="filters" id="filters" aria-label="필터">
-    <div class="wrap">
-      <div class="seg" id="f-category" role="group" aria-label="카테고리"></div>
-      <div class="seg" id="f-platform" role="group" aria-label="플랫폼"></div>
-      <div class="seg" id="f-field" role="group" aria-label="분야"></div>
-      <div class="seg" id="f-timing" role="group" aria-label="타이밍"></div>
-      <div class="flags" id="f-country" role="group" aria-label="국가"></div>
+  <nav class="filters wrap" id="filters" aria-label="필터">
+    <div class="fpanel">
+      <div class="frow"><span class="lab">카테고리</span><div class="seg" id="f-category" role="group" aria-label="카테고리"></div></div>
+      <div class="frow"><span class="lab">플랫폼</span><div class="seg" id="f-platform" role="group" aria-label="플랫폼"></div></div>
+      <div class="frow"><span class="lab">분야</span><div class="seg" id="f-field" role="group" aria-label="분야"></div></div>
+      <div class="frow"><span class="lab">타이밍</span><div class="seg" id="f-timing" role="group" aria-label="타이밍"></div></div>
+      <div class="frow full"><span class="lab">국가</span><div class="flags" id="f-country" role="group" aria-label="국가"></div></div>
+      <div class="ffoot"><span class="now">지금 보이는 트렌드 <b id="f-count">0</b>개</span><button class="reset" id="f-reset">필터 초기화 ↺</button></div>
     </div>
   </nav>
 
@@ -275,14 +287,15 @@
 <script>
 const CATEGORIES=[["all","전체"],["meme","밈"],["challenge","챌린지"],["viral","바이럴"]];
 const CAT_COLOR={meme:"var(--meme)",challenge:"var(--challenge)",viral:"var(--viral)"};
-const PLATFORMS=[["all","전체 플랫폼"],["tiktok","틱톡"],["reels","릴스"],["shorts","쇼츠"]];
+const PLATFORMS=[["all","전체"],["tiktok","틱톡"],["reels","릴스"],["shorts","쇼츠"]];
 const COUNTRIES=[["KR","한국"],["US","미국"],["SG","싱가포르"],["TH","태국"],["JP","일본"],["TW","대만"],["AU","호주"]];
-const FIELDS=[["all","전체 분야"],["beauty","피부·뷰티"],["general","일반"]];
+const FIELDS=[["all","전체"],["beauty","피부·뷰티"],["general","일반"]];
 const PLATFORM_NAME={tiktok:"틱톡",reels:"릴스",shorts:"쇼츠",x:"X",douyin:"더우인",xhs:"샤오훙수",other:"기타",youtube:"유튜브"};
 const SRC={official:"공식",article:"기사 기준",observed:"직접 확인"};
 const TIMING={go:"지금 올리기 좋아요",hurry:"빨리 올려야 해요",over:"지금은 늦었어요"};
 const VERDICT=TIMING;
-const TIMINGS=[["all","전체 타이밍"],["go","지금 좋아요"],["hurry","서둘러요"],["over","늦었어요"]];
+const TIMINGS=[["all","전체"],["go","지금 좋아요"],["hurry","서둘러요"],["over","늦었어요"]];
+const DOT={meme:"var(--meme)",challenge:"var(--challenge)",viral:"var(--viral)",go:"var(--go)",hurry:"var(--late)",over:"var(--over)"};
 const tbadge=(k,note)=>TIMING[k]?`<div class="timing-row"><span class="tbadge ${k}"><i></i>${TIMING[k]}</span>${note?`<span class="tnote">${esc(note)}</span>`:""}</div>`:"";
 const cName=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c])[1];
 const flag=(c,lg)=>/^[A-Z]{2}$/.test(c)?`<img class="flag${lg?" lg":""}" src="https://flagcdn.com/w80/${c.toLowerCase()}.png" alt="" loading="lazy">`:"";
@@ -336,13 +349,13 @@ function hero(){
 function buildSeg(id,opts,key,withDot){
   const el=document.getElementById(id);
   el.innerHTML=`<span class="ind"></span>`+opts.map(([k,n])=>{
-    const dot=withDot&&k!=="all"?`<i class="dot" style="background:${CAT_COLOR[k]}"></i>`:"";
+    const dot=withDot&&k!=="all"?`<i class="dot" style="background:${DOT[k]}"></i>`:"";
     return `<button data-k="${k}">${dot}${n}<span class="n"></span></button>`}).join("");
   el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||state[key]===b.dataset.k)return;state[key]=b.dataset.k;updateFilters();swapBody()});
 }
 function buildFlags(){
   const el=document.getElementById("f-country");
-  el.innerHTML=`<button data-k="all">전체 국가</button>`+COUNTRIES.map(([k,n])=>`<button data-k="${k}">${flag(k)}${n}</button>`).join("");
+  el.innerHTML=`<button data-k="all">전체</button>`+COUNTRIES.map(([k,n])=>`<button data-k="${k}">${flag(k)}${n}</button>`).join("");
   el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||state.country===b.dataset.k)return;
     state.country=b.dataset.k;b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");updateFilters();swapBody()});
 }
@@ -350,7 +363,8 @@ function moveInd(seg){
   const on=seg.querySelector("button.on"),ind=seg.querySelector(".ind");
   if(!on||!ind)return;
   ind.style.width=on.offsetWidth+"px";
-  ind.style.transform=`translateX(${on.offsetLeft}px)`;
+  ind.style.height=on.offsetHeight+"px";
+  ind.style.transform=`translate(${on.offsetLeft}px,${on.offsetTop}px)`;
 }
 function updateSeg(id,key,opts){
   const el=document.getElementById(id),items=weekItems().filter(i=>passes(i,key));
@@ -370,7 +384,10 @@ function updateFilters(){
     b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);
     if(k!=="all")b.dataset.empty=items.some(i=>i.country===k)?0:1;
   });
+  document.getElementById("f-count").textContent=weekItems().filter(i=>passes(i)).length;
+  document.getElementById("f-reset").classList.toggle("show",["category","platform","field","timing","country"].some(k=>state[k]!=="all"));
 }
+document.getElementById("f-reset").onclick=()=>{Object.assign(state,{category:"all",platform:"all",field:"all",timing:"all",country:"all"});updateFilters();swapBody()};
 function readySegs(){document.querySelectorAll(".seg").forEach(s=>{moveInd(s);requestAnimationFrame(()=>s.classList.add("ready"))})}
 window.addEventListener("resize",()=>document.querySelectorAll(".seg").forEach(moveInd));
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>document.querySelectorAll(".seg").forEach(moveInd));
@@ -469,12 +486,10 @@ function renderAll(){weekNav();hero();updateFilters();renderBody()}
 buildSeg("f-category",CATEGORIES,"category",true);
 buildSeg("f-platform",PLATFORMS,"platform",false);
 buildSeg("f-field",FIELDS,"field",false);
-buildSeg("f-timing",TIMINGS,"timing",false);
+buildSeg("f-timing",TIMINGS,"timing",true);
 buildFlags();
 renderAll();checks();observe();readySegs();
 
-const bar=document.getElementById("filters");
-new IntersectionObserver(([e])=>bar.classList.toggle("stuck",e.intersectionRatio<1),{threshold:[1],rootMargin:"-1px 0px 0px 0px"}).observe(bar);
 </script>
 </body>
 </html>
