@@ -20,15 +20,19 @@ try {
     $Prompt = "CLAUDE.md의 '주간 수집 절차'를 처음부터 끝까지 수행해. 오늘은 $(Get-Date -Format 'yyyy-MM-dd dddd')이야. 질문하지 말고 끝까지 진행하고, 마지막에 국가별 개수만 짧게 보고해."
     $Allowed = "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash(python scripts/merge_week.py:*),Bash(py scripts/merge_week.py:*)"
 
+    # 웹에서 바뀐 내용(디자인, 영상 체크 결과)을 먼저 받아 오기
+    git pull --rebase --autostash
+
     Write-Host "== Claude Code 수집 시작: $(Get-Date)"
     & $Claude -p $Prompt --allowedTools $Allowed
     if ($LASTEXITCODE -ne 0) { throw "Claude Code가 오류 코드 $LASTEXITCODE 로 끝났습니다." }
 
     # 데이터가 바뀌었으면 GitHub에 올리기
-    $Changes = git status --porcelain -- data
+    $Changes = git status --porcelain
     if ($Changes) {
-        git add data
+        git add -A
         git commit -m "주간 트렌드 업데이트 $(Get-Date -Format 'yyyy-MM-dd')"
+        git pull --rebase
         git push
         Write-Host "== GitHub에 게시 완료"
     } else {

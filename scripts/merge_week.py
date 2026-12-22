@@ -9,6 +9,12 @@ import re
 import sys
 from pathlib import Path
 
+# 윈도우 콘솔(cp949)에서도 한글·특수문자 출력이 깨지지 않게
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 ROOT = Path(__file__).resolve().parent.parent
 TRENDS_JS = ROOT / "data" / "trends.js"
 PREFIX = "window.TRENDS = "
@@ -18,6 +24,7 @@ COUNTRIES = {"KR", "US", "SG", "TH", "JP", "TW", "AU"}
 FIELDS = {"beauty", "general"}
 PLATFORMS = {"tiktok", "reels", "shorts", "x", "douyin", "xhs", "other"}
 SOURCE_TYPES = {"official", "article", "observed"}
+TIMINGS = {"go", "hurry", "over"}
 
 
 def load_trends():
@@ -65,6 +72,8 @@ def validate(week):
         for p in it.get("platforms", []):
             if p not in PLATFORMS:
                 errs.append(f"{tag}: 알 수 없는 platform '{p}'")
+        if it.get("timing") not in TIMINGS:
+            errs.append(f"{tag}: timing은 {sorted(TIMINGS)} 중 하나 (필수)")
         m = it.get("metric")
         if m:
             if not m.get("text"):
@@ -90,7 +99,7 @@ def main():
     week = json.loads(path.read_text(encoding="utf-8"))
     errs = validate(week)
     if errs:
-        print("검증 실패 — trends.js는 바뀌지 않았습니다:")
+        print("검증 실패: trends.js는 바뀌지 않았습니다:")
         for e in errs:
             print(" -", e)
         sys.exit(1)
@@ -100,7 +109,7 @@ def main():
     by_country = {}
     for it in week["items"]:
         by_country[it["country"]] = by_country.get(it["country"], 0) + 1
-    print(f"OK: {week['id']} ({week['label']}) {len(week['items'])}개 합침 — 국가별 {by_country}")
+    print(f"OK: {week['id']} ({week['label']}) {len(week['items'])}개 합침, 국가별 {by_country}")
 
 
 if __name__ == "__main__":
