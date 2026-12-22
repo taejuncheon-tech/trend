@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>주간 SNS 트렌드 아카이브</title>
+<title>SNS 트렌드 아카이브</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
@@ -15,6 +15,8 @@
     --gold:#B08D57; --gold-soft:#E9DCC4;
     --night:#2C2722; --night-ink:#F1EBE1; --night-sub:#B3A898;
     --meme:#7C6BB5; --challenge:#C25B7A; --viral:#3E8E86;
+    --go:#2F7D6F; --late:#B7791F; --over:#8E8478;
+    --ease:cubic-bezier(.22,.8,.24,1);
     --serif:"Noto Serif KR","Noto Serif CJK KR",serif;
     --sans:Pretendard,"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   }
@@ -30,13 +32,18 @@
   .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
   button{font:inherit;color:inherit}
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+  img.flag{display:inline-block;width:20px;height:14px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px rgba(43,38,32,.08);vertical-align:-2px;flex:none}
+  img.flag.lg{width:30px;height:21px;border-radius:4px}
 
   /* top bar */
-  .topbar{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px}
-  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.02em}
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:26px;padding-bottom:26px}
+  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.02em;white-space:nowrap}
   .brand small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--faint);letter-spacing:.04em;margin-top:2px}
+  .top-right{display:flex;align-items:center;gap:14px}
+  .toplink{font-size:14px;color:var(--sub);text-decoration:none;padding:8px 4px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
+  .toplink:hover{color:var(--ink);border-color:var(--gold)}
   .weeknav{display:flex;align-items:center;gap:6px;background:rgba(251,249,245,.7);border:1px solid var(--line);border-radius:999px;padding:4px}
-  .weeknav button{border:0;background:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:16px;color:var(--sub)}
+  .weeknav button{border:0;background:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:16px;color:var(--sub);transition:background .2s}
   .weeknav button:hover:not(:disabled){background:var(--sand);color:var(--ink)}
   .weeknav button:disabled{opacity:.3;cursor:default}
   .weeknav select{appearance:none;border:0;background:none;font:inherit;font-size:14px;font-weight:600;padding:0 6px;cursor:pointer;color:var(--ink)}
@@ -45,39 +52,48 @@
   .hero{position:relative;padding:64px 0 40px;overflow:hidden}
   .hero .week{font-size:14px;color:var(--gold);font-weight:600;margin:0 0 18px;display:flex;align-items:center;gap:12px}
   .hero .week::before{content:"";width:36px;height:1px;background:var(--gold)}
-  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,68px);line-height:1.22;letter-spacing:-.02em;margin:0;max-width:12em}
-  .hero p.lede{font-size:17px;color:var(--sub);max-width:34em;margin:22px 0 0}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,68px);line-height:1.22;letter-spacing:-.02em;margin:0}
+  .hero p.lede{font-size:17px;color:var(--sub);margin:22px 0 0;white-space:nowrap}
   .hero p.lede b{color:var(--ink);font-weight:600}
   .marquee{position:relative;margin-top:56px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
   .marquee-row{display:flex;gap:14px;width:max-content;animation:drift 70s linear infinite}
   .marquee-row.rev{animation-direction:reverse;animation-duration:85s;margin-top:14px}
   .marquee:hover .marquee-row{animation-play-state:paused}
-  .pill{display:flex;align-items:center;gap:10px;white-space:nowrap;background:rgba(251,249,245,.85);border:1px solid var(--line);border-radius:999px;padding:10px 18px 10px 12px;font-size:14.5px;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+  .pill{display:flex;align-items:center;gap:10px;white-space:nowrap;background:rgba(251,249,245,.85);border:1px solid var(--line);border-radius:999px;padding:10px 18px 10px 14px;font-size:14.5px;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
   .pill:hover{border-color:var(--gold);background:var(--paper)}
-  .pill .flag{font-size:18px}
   .pill .dot{width:7px;height:7px;border-radius:50%}
   @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
   /* filter bar */
   .filters{position:sticky;top:0;z-index:5;background:rgba(245,241,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
   .filters.stuck{border-bottom-color:var(--line)}
-  .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;padding-top:14px;padding-bottom:14px}
-  .seg{display:flex;gap:4px;background:var(--sand);border-radius:999px;padding:4px}
-  .seg button{border:0;background:none;border-radius:999px;padding:7px 15px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;align-items:center;gap:7px;transition:background .2s,color .2s}
-  .seg button .dot{width:7px;height:7px;border-radius:50%}
-  .seg button.on{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(43,38,32,.08)}
-  .seg button .n{font-size:12px;color:var(--faint);font-weight:500}
-  .flags{display:flex;flex-wrap:wrap;gap:6px}
-  .flags button{border:1px solid var(--line);background:rgba(251,249,245,.6);border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;gap:6px;align-items:center;transition:all .2s}
-  .flags button:hover{border-color:var(--faint)}
+  .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding-top:14px;padding-bottom:14px}
+  .seg{position:relative;display:flex;gap:2px;background:var(--sand);border-radius:999px;padding:4px}
+  .seg .ind{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--paper);box-shadow:0 1px 3px rgba(43,38,32,.12)}
+  .seg.ready .ind{transition:transform .42s var(--ease),width .42s var(--ease)}
+  .seg button{position:relative;z-index:1;border:0;background:none;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;align-items:center;gap:7px;white-space:nowrap;transition:color .3s}
+  .seg button:hover{color:var(--ink)}
+  .seg button .dot{width:7px;height:7px;border-radius:50%;transition:transform .3s var(--ease)}
+  .seg button.on{color:var(--ink);font-weight:600}
+  .seg button.on .dot{transform:scale(1.35)}
+  .seg button .n{font-size:12px;color:var(--faint);font-weight:500;font-variant-numeric:tabular-nums}
+  .flags{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+  .flags button{border:1px solid var(--line);background:rgba(251,249,245,.6);border-radius:999px;padding:6px 13px 6px 10px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;gap:7px;align-items:center;transition:background .3s var(--ease),border-color .3s,color .3s,opacity .3s}
+  .flags button:hover{border-color:var(--faint);color:var(--ink)}
   .flags button.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
   .flags button[data-empty="1"]:not(.on){opacity:.45}
+  .flags button.pop{animation:pop .38s var(--ease)}
+  @keyframes pop{0%{transform:scale(1)}35%{transform:scale(.93)}100%{transform:scale(1)}}
+
+  /* swapping content */
+  .swap{transition:opacity .18s ease,transform .18s ease}
+  .swap.out{opacity:0;transform:translateY(8px)}
 
   /* beauty band */
   .band{background:var(--night);color:var(--night-ink);margin:56px 0 0;padding:80px 0}
   .band h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,40px);line-height:1.3;margin:0 0 10px}
-  .band .sub{color:var(--night-sub);margin:0 0 40px;max-width:44em}
-  .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:rgba(241,235,225,.12);border:1px solid rgba(241,235,225,.12);border-radius:18px;overflow:hidden}
+  .band .sub{color:var(--night-sub);margin:0 0 40px}
+  .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:rgba(241,235,225,.12);border:1px solid rgba(241,235,225,.12);border-radius:18px;overflow:hidden}
   .pick{background:var(--night);padding:26px 26px 24px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:background .25s}
   .pick:hover{background:#352F29}
   .pick .meta{font-size:13px;color:var(--night-sub);display:flex;gap:8px;align-items:center}
@@ -86,17 +102,16 @@
 
   /* list */
   .list{padding-top:72px;padding-bottom:40px}
-  .list-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
-  .list-head h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0}
-  .list-head span{color:var(--sub);font-size:14px}
+  .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
+  .sec-head h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0}
+  .sec-head span{color:var(--sub);font-size:14px}
   .group{margin-top:44px}
   .group-title{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid var(--line)}
-  .group-title .flag{font-size:26px;line-height:1}
   .group-title h3{font-family:var(--serif);font-weight:600;font-size:22px;margin:0}
   .group-title .count{margin-left:auto;font-size:13.5px;color:var(--sub)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
-  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 24px 20px;display:flex;flex-direction:column;gap:11px;position:relative;transition:border-color .25s,box-shadow .25s,transform .25s}
-  .card:hover{border-color:var(--gold-soft);box-shadow:0 14px 34px -18px rgba(43,38,32,.28);transform:translateY(-2px)}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 24px 20px;display:flex;flex-direction:column;gap:11px;position:relative;transition:border-color .25s,box-shadow .25s,transform .25s,opacity .7s var(--ease)}
+  .card:hover{border-color:var(--gold-soft);box-shadow:0 14px 34px -18px rgba(43,38,32,.28)}
   .card.flash{border-color:var(--gold);box-shadow:0 0 0 4px var(--gold-soft)}
   .kind{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--sub)}
   .kind .cat{display:flex;align-items:center;gap:6px;font-weight:600}
@@ -113,11 +128,47 @@
   .summary{margin:0;font-size:15.5px;color:#4A4239;line-height:1.75}
   .idea{font-size:14.5px;line-height:1.7;background:#F6EEDF;border-radius:12px;padding:12px 14px;color:#5E4A2A}
   .idea b{color:#8A6A33;font-weight:700;margin-right:4px}
-  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
   .links a{font-size:13px;color:var(--sub);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s,border-color .2s}
   .links a:hover{color:var(--ink);border-color:var(--gold)}
-  .empty{text-align:center;padding:72px 20px;color:var(--sub);border:1px dashed var(--line);border-radius:20px;background:rgba(251,249,245,.5)}
+  .empty{text-align:center;padding:64px 20px;color:var(--sub);border:1px dashed var(--line);border-radius:20px;background:rgba(251,249,245,.5)}
   .empty b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:6px;font-weight:600}
+
+  /* timing badge */
+  .tbadge{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;border-radius:999px;padding:5px 12px 5px 10px;align-self:flex-start}
+  .tbadge i{width:8px;height:8px;border-radius:50%;background:currentColor;position:relative}
+  .tbadge.go{background:#E0F0EC;color:var(--go)}
+  .tbadge.hurry{background:#F7EAD3;color:var(--late)}
+  .tbadge.over{background:#ECE8E2;color:var(--over)}
+  .tbadge.go i::after{content:"";position:absolute;inset:0;border-radius:50%;background:currentColor;animation:ping 1.8s var(--ease) infinite}
+  @keyframes ping{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(2.6);opacity:0}}
+  .tnote{font-size:12.5px;color:var(--faint);font-weight:500;margin-left:2px}
+  .timing-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .pick .tbadge{font-size:12px;padding:3px 10px 3px 8px}
+  .pick .tbadge.go{background:rgba(224,240,236,.12);color:#8FD1C3}
+  .pick .tbadge.hurry{background:rgba(247,234,211,.12);color:#EBC27A}
+  .pick .tbadge.over{background:rgba(236,232,226,.1);color:#B3A898}
+
+  /* video checks */
+  .checks{padding-top:88px;padding-bottom:40px}
+  .checks .lead{color:var(--sub);margin:6px 0 32px}
+  .checks .lead code{font-family:var(--sans);background:var(--sand);border-radius:6px;padding:2px 8px;color:var(--ink);font-weight:600}
+  .check-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:18px}
+  .check{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+  .verdict{display:flex;align-items:center;gap:12px;padding:18px 24px;color:#fff}
+  .verdict.go{background:var(--go)}.verdict.hurry{background:var(--late)}.verdict.over{background:var(--over)}
+  .verdict strong{font-family:var(--serif);font-size:20px;font-weight:600}
+  .verdict span{margin-left:auto;font-size:12.5px;opacity:.85}
+  .check-body{padding:20px 24px 22px;display:flex;flex-direction:column;gap:12px}
+  .check-body h4{font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.45;margin:0}
+  .check-body h4 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+  .check-body h4 a:hover{border-color:var(--gold)}
+  .headline{margin:0;font-size:15.5px;font-weight:600;line-height:1.7}
+  .facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0;font-size:14.5px;line-height:1.65}
+  .facts dt{color:var(--faint);font-weight:600}
+  .facts dd{margin:0;color:#4A4239}
+  .matched{display:flex;flex-wrap:wrap;gap:6px}
+  .matched span{font-size:12.5px;background:var(--sand);border-radius:999px;padding:3px 10px;color:var(--sub)}
 
   footer{padding:40px 0 70px;color:var(--sub);font-size:13.5px;line-height:1.8}
   footer .fin{border-top:1px solid var(--line);padding-top:28px}
@@ -128,34 +179,43 @@
   /* reveal */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
+  .card.reveal.in:hover{transform:translateY(-2px)}
   .hero .rise{opacity:0;transform:translateY(14px);animation:rise .9s ease forwards}
   .hero .rise.d2{animation-delay:.12s}.hero .rise.d3{animation-delay:.24s}.hero .rise.d4{animation-delay:.4s}
   @keyframes rise{to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){
     .marquee-row{animation:none}
     .reveal,.hero .rise{opacity:1;transform:none;animation:none;transition:none}
-    .card:hover{transform:none}
+    .seg.ready .ind,.swap{transition:none}
+    .flags button.pop{animation:none}
+    .tbadge.go i::after{animation:none}
+    .card.reveal.in:hover{transform:none}
   }
+  @media (max-width:900px){ .hero p.lede{white-space:normal} }
   @media (max-width:720px){
     .wrap{padding:0 18px}
     .hero{padding-top:36px}
-    .grid,.picks{grid-template-columns:1fr}
+    .grid,.picks,.check-list{grid-template-columns:1fr}
+    .filters{position:static}
     .filters .wrap{gap:8px}
     .seg{overflow-x:auto;max-width:100%}
     .weeknav select{font-size:13px;padding:0 2px}
     .weeknav button{width:28px;height:28px}
-    .brand{font-size:15px;white-space:nowrap}
-    .filters{position:static}
+    .brand{font-size:15px}
+    .toplink{display:none}
   }
 </style>
 </head>
 <body>
 <header class="wrap topbar">
   <div class="brand">SNS 트렌드 아카이브<small>매주 월요일 오전 업데이트</small></div>
-  <div class="weeknav" aria-label="주차 선택">
-    <button id="prev" aria-label="이전 주">‹</button>
-    <select id="week" aria-label="주차"></select>
-    <button id="next" aria-label="다음 주">›</button>
+  <div class="top-right">
+    <a class="toplink" href="#checks">영상 체크</a>
+    <div class="weeknav" aria-label="주차 선택">
+      <button id="prev" aria-label="이전 주">‹</button>
+      <select id="week" aria-label="주차"></select>
+      <button id="next" aria-label="다음 주">›</button>
+    </div>
   </div>
 </header>
 
@@ -171,13 +231,15 @@
 
   <nav class="filters" id="filters" aria-label="필터">
     <div class="wrap">
-      <div class="seg" id="f-category"></div>
-      <div class="seg" id="f-field"></div>
-      <div class="flags" id="f-country"></div>
+      <div class="seg" id="f-category" role="group" aria-label="카테고리"></div>
+      <div class="seg" id="f-platform" role="group" aria-label="플랫폼"></div>
+      <div class="seg" id="f-field" role="group" aria-label="분야"></div>
+      <div class="seg" id="f-timing" role="group" aria-label="타이밍"></div>
+      <div class="flags" id="f-country" role="group" aria-label="국가"></div>
     </div>
   </nav>
 
-  <section class="band" id="band" hidden>
+  <section class="band swap" id="band" hidden>
     <div class="wrap">
       <h2 class="reveal">이번 주 뷰티 픽</h2>
       <p class="sub reveal">피부·미용 트렌드만 모았어요. 우리 계정에 어떻게 옮길지 아이디어를 함께 적어 뒀어요.</p>
@@ -186,8 +248,14 @@
   </section>
 
   <section class="list wrap">
-    <div class="list-head"><h2 id="list-title">전체 트렌드</h2><span id="list-count"></span></div>
-    <div id="groups"></div>
+    <div class="sec-head"><h2 id="list-title">전체 트렌드</h2><span id="list-count"></span></div>
+    <div id="groups" class="swap"></div>
+  </section>
+
+  <section class="checks wrap" id="checks">
+    <div class="sec-head"><h2>영상 체크</h2><span id="check-count"></span></div>
+    <p class="lead">채팅에서 <code>영상 체크 + 링크</code>로 요청하면, 지금 만들기 좋은지 분석한 결과가 여기에 쌓여요.</p>
+    <div class="check-list" id="check-list"></div>
   </section>
 </main>
 
@@ -203,28 +271,36 @@
 </footer>
 
 <script src="data/trends.js"></script>
+<script src="data/checks.js"></script>
 <script>
 const CATEGORIES=[["all","전체"],["meme","밈"],["challenge","챌린지"],["viral","바이럴"]];
 const CAT_COLOR={meme:"var(--meme)",challenge:"var(--challenge)",viral:"var(--viral)"};
-const COUNTRIES=[["KR","한국","🇰🇷"],["US","미국","🇺🇸"],["SG","싱가포르","🇸🇬"],["TH","태국","🇹🇭"],["JP","일본","🇯🇵"],["TW","대만","🇹🇼"],["AU","호주","🇦🇺"]];
+const PLATFORMS=[["all","전체 플랫폼"],["tiktok","틱톡"],["reels","릴스"],["shorts","쇼츠"]];
+const COUNTRIES=[["KR","한국"],["US","미국"],["SG","싱가포르"],["TH","태국"],["JP","일본"],["TW","대만"],["AU","호주"]];
 const FIELDS=[["all","전체 분야"],["beauty","피부·뷰티"],["general","일반"]];
-const PLATFORM={tiktok:"틱톡",reels:"릴스",shorts:"쇼츠",x:"X",douyin:"더우인",xhs:"샤오훙수",other:"기타"};
+const PLATFORM_NAME={tiktok:"틱톡",reels:"릴스",shorts:"쇼츠",x:"X",douyin:"더우인",xhs:"샤오훙수",other:"기타",youtube:"유튜브"};
 const SRC={official:"공식",article:"기사 기준",observed:"직접 확인"};
-const cName=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c,"🌐"])[1];
-const cFlag=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c,"🌐"])[2];
+const TIMING={go:"지금 올리기 좋아요",hurry:"빨리 올려야 해요",over:"지금은 늦었어요"};
+const VERDICT=TIMING;
+const TIMINGS=[["all","전체 타이밍"],["go","지금 좋아요"],["hurry","서둘러요"],["over","늦었어요"]];
+const tbadge=(k,note)=>TIMING[k]?`<div class="timing-row"><span class="tbadge ${k}"><i></i>${TIMING[k]}</span>${note?`<span class="tnote">${esc(note)}</span>`:""}</div>`:"";
+const cName=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c])[1];
+const flag=(c,lg)=>/^[A-Z]{2}$/.test(c)?`<img class="flag${lg?" lg":""}" src="https://flagcdn.com/w80/${c.toLowerCase()}.png" alt="" loading="lazy">`:"";
 const catName=k=>(CATEGORIES.find(x=>x[0]===k)||[k,k])[1];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const DATA=(window.TRENDS&&Array.isArray(window.TRENDS.weeks))?window.TRENDS:{weeks:[]};
+const CHECKS=(window.CHECKS&&Array.isArray(window.CHECKS.checks))?window.CHECKS.checks:[];
 const weeks=[...DATA.weeks].sort((a,b)=>b.date.localeCompare(a.date));
-const state={week:weeks[0]?weeks[0].id:null,category:"all",field:"all",country:"all"};
+const state={week:weeks[0]?weeks[0].id:null,category:"all",platform:"all",field:"all",timing:"all",country:"all"};
 const curWeek=()=>weeks.find(w=>w.id===state.week);
 const weekItems=()=>{const w=curWeek();return w?w.items:[]};
-const passes=(it,skip)=>(skip==="category"||state.category==="all"||it.category===state.category)
-  &&(skip==="field"||state.field==="all"||it.field===state.field)
-  &&(skip==="country"||state.country==="all"||it.country===state.country);
+const has=(it,k,v)=>k==="platform"?(it.platforms||[]).includes(v):it[k]===v;
+const passes=(it,skip)=>["category","platform","field","timing","country"].every(k=>k===skip||state[k]==="all"||has(it,k,state[k]));
 
+/* ---------- week nav ---------- */
 function weekNav(){
   const sel=document.getElementById("week");
   sel.innerHTML=weeks.length?weeks.map(w=>`<option value="${esc(w.id)}">${esc(w.label)}</option>`).join(""):`<option>첫 수집 대기 중</option>`;
@@ -237,17 +313,18 @@ document.getElementById("week").onchange=e=>{state.week=e.target.value;renderAll
 document.getElementById("prev").onclick=()=>{const i=weeks.findIndex(w=>w.id===state.week);if(i<weeks.length-1){state.week=weeks[i+1].id;renderAll()}};
 document.getElementById("next").onclick=()=>{const i=weeks.findIndex(w=>w.id===state.week);if(i>0){state.week=weeks[i-1].id;renderAll()}};
 
+/* ---------- hero ---------- */
 function hero(){
   const w=curWeek(),items=weekItems();
   document.getElementById("hero-week").textContent=w?`${w.label} · ${w.date} 마감`:"첫 수집을 기다리는 중";
   const countries=new Set(items.map(i=>i.country)).size;
   const beauty=items.filter(i=>i.field==="beauty").length;
   document.getElementById("hero-lede").innerHTML=w
-    ?`<b>${countries}개국</b>에서 찾은 <b>${items.length}개</b>의 밈·챌린지·바이럴. 그중 피부·뷰티 트렌드는 <b>${beauty}개</b>예요.`
-    :"매주 월요일 오전, 한국·미국·싱가포르·태국·일본·대만·호주의 릴스·틱톡 트렌드가 이곳에 쌓여요.";
+    ?`<b>${countries}개국</b>에서 찾은 <b>${items.length}개</b>의 밈·챌린지·바이럴, 그중 피부·뷰티는 <b>${beauty}개</b>예요.`
+    :"매주 월요일 오전, 7개국의 릴스·틱톡·쇼츠 트렌드가 이곳에 쌓여요.";
   const m=document.getElementById("marquee");
   if(!items.length){m.innerHTML="";return}
-  const pill=it=>`<span class="pill" data-id="${esc(it.id)}"><span class="flag">${cFlag(it.country)}</span><span class="dot" style="background:${CAT_COLOR[it.category]}"></span>${esc(it.title)}</span>`;
+  const pill=it=>`<span class="pill" data-id="${esc(it.id)}">${flag(it.country)}<span class="dot" style="background:${CAT_COLOR[it.category]}"></span>${esc(it.title)}</span>`;
   const half=Math.ceil(items.length/2);
   const rowA=items.slice(0,half),rowB=items.slice(half).length?items.slice(half):items;
   const row=(arr,cls)=>{let a=arr;while(a.length<8)a=a.concat(arr);return `<div class="marquee-row ${cls}">${a.map(pill).join("")}${a.map(pill).join("")}</div>`};
@@ -255,39 +332,64 @@ function hero(){
   m.querySelectorAll(".pill").forEach(p=>p.onclick=()=>jumpTo(p.dataset.id));
 }
 
-function filters(){
-  const items=weekItems();
-  const segC=document.getElementById("f-category"),segF=document.getElementById("f-field"),fl=document.getElementById("f-country");
-  const baseC=items.filter(i=>passes(i,"category"));
-  segC.innerHTML=CATEGORIES.map(([k,n])=>{
-    const cnt=k==="all"?baseC.length:baseC.filter(i=>i.category===k).length;
-    const dot=k==="all"?"":`<i class="dot" style="background:${CAT_COLOR[k]}"></i>`;
-    return `<button data-k="${k}" class="${state.category===k?"on":""}" aria-pressed="${state.category===k}">${dot}${n}<span class="n">${cnt}</span></button>`}).join("");
-  segF.innerHTML=FIELDS.map(([k,n])=>`<button data-k="${k}" class="${state.field===k?"on":""}" aria-pressed="${state.field===k}">${n}</button>`).join("");
-  const baseN=items.filter(i=>passes(i,"country"));
-  fl.innerHTML=`<button data-k="all" class="${state.country==="all"?"on":""}">전체</button>`+COUNTRIES.map(([k,n,f])=>{
-    const cnt=baseN.filter(i=>i.country===k).length;
-    return `<button data-k="${k}" data-empty="${cnt?0:1}" class="${state.country===k?"on":""}" aria-pressed="${state.country===k}">${f} ${n}</button>`}).join("");
-  segC.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.category=b.dataset.k;renderBody()});
-  segF.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.field=b.dataset.k;renderBody()});
-  fl.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.country=b.dataset.k;renderBody()});
+/* ---------- filters (built once, updated in place so the indicator can glide) ---------- */
+function buildSeg(id,opts,key,withDot){
+  const el=document.getElementById(id);
+  el.innerHTML=`<span class="ind"></span>`+opts.map(([k,n])=>{
+    const dot=withDot&&k!=="all"?`<i class="dot" style="background:${CAT_COLOR[k]}"></i>`:"";
+    return `<button data-k="${k}">${dot}${n}<span class="n"></span></button>`}).join("");
+  el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||state[key]===b.dataset.k)return;state[key]=b.dataset.k;updateFilters();swapBody()});
 }
+function buildFlags(){
+  const el=document.getElementById("f-country");
+  el.innerHTML=`<button data-k="all">전체 국가</button>`+COUNTRIES.map(([k,n])=>`<button data-k="${k}">${flag(k)}${n}</button>`).join("");
+  el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||state.country===b.dataset.k)return;
+    state.country=b.dataset.k;b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");updateFilters();swapBody()});
+}
+function moveInd(seg){
+  const on=seg.querySelector("button.on"),ind=seg.querySelector(".ind");
+  if(!on||!ind)return;
+  ind.style.width=on.offsetWidth+"px";
+  ind.style.transform=`translateX(${on.offsetLeft}px)`;
+}
+function updateSeg(id,key,opts){
+  const el=document.getElementById(id),items=weekItems().filter(i=>passes(i,key));
+  el.querySelectorAll("button").forEach(b=>{
+    const k=b.dataset.k,on=state[key]===k;
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);
+    const n=b.querySelector(".n");
+    if(n)n.textContent=k==="all"?items.length:items.filter(i=>has(i,key,k)).length;
+  });
+  moveInd(el);
+}
+function updateFilters(){
+  updateSeg("f-category","category");updateSeg("f-platform","platform");updateSeg("f-field","field");updateSeg("f-timing","timing");
+  const items=weekItems().filter(i=>passes(i,"country"));
+  document.querySelectorAll("#f-country button").forEach(b=>{
+    const k=b.dataset.k,on=state.country===k;
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);
+    if(k!=="all")b.dataset.empty=items.some(i=>i.country===k)?0:1;
+  });
+}
+function readySegs(){document.querySelectorAll(".seg").forEach(s=>{moveInd(s);requestAnimationFrame(()=>s.classList.add("ready"))})}
+window.addEventListener("resize",()=>document.querySelectorAll(".seg").forEach(moveInd));
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>document.querySelectorAll(".seg").forEach(moveInd));
 
+/* ---------- body ---------- */
 function band(){
-  const picks=weekItems().filter(i=>i.field==="beauty"&&(state.country==="all"||i.country===state.country));
+  const picks=weekItems().filter(i=>i.field==="beauty"&&passes(i,"field"));
   const el=document.getElementById("band");
   el.hidden=!picks.length;
   document.getElementById("picks").innerHTML=picks.slice(0,6).map(it=>`
     <article class="pick reveal" data-id="${esc(it.id)}" tabindex="0">
-      <div class="meta">${cFlag(it.country)} ${esc(cName(it.country))} · ${esc(catName(it.category))}</div>
-      <h3>${esc(it.title)}</h3>
+      <div class="meta">${flag(it.country)} ${esc(cName(it.country))} · ${esc(catName(it.category))}</div>
+      ${tbadge(it.timing)}<h3>${esc(it.title)}</h3>
       ${it.idea?`<div class="pick-idea">${esc(it.idea)}</div>`:""}
     </article>`).join("");
   el.querySelectorAll(".pick").forEach(p=>{p.onclick=()=>jumpTo(p.dataset.id);p.onkeydown=e=>{if(e.key==="Enter")jumpTo(p.dataset.id)}});
 }
-
 function card(it){
-  const plats=(it.platforms||[]).map(p=>PLATFORM[p]||p).join(" · ");
+  const plats=(it.platforms||[]).filter(p=>p!=="other").map(p=>PLATFORM_NAME[p]||p).join(" · ");
   const metric=it.metric&&it.metric.text?`<div class="metric">${esc(it.metric.text)}<em class="${esc(it.metric.source_type)}">${esc(SRC[it.metric.source_type]||"")}</em></div>`:"";
   const idea=it.idea?`<div class="idea"><b>우리 계정 응용</b>${esc(it.idea)}</div>`:"";
   const links=(it.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label||"출처")} ↗</a>`).join("");
@@ -295,25 +397,46 @@ function card(it){
     <div class="kind"><span class="cat" style="color:${CAT_COLOR[it.category]}"><i style="background:${CAT_COLOR[it.category]}"></i>${esc(catName(it.category))}</span>
       ${it.field==="beauty"?`<span class="beauty">피부·뷰티</span>`:""}${it.continuing?`<span class="cont">지속 트렌드</span>`:""}
       <span class="plat">${esc(plats)}</span></div>
-    <h4>${esc(it.title)}</h4>${metric}<p class="summary">${esc(it.summary)}</p>${idea}<div class="links">${links}</div></article>`;
+    ${tbadge(it.timing,it.timing_note)}<h4>${esc(it.title)}</h4>${metric}<p class="summary">${esc(it.summary)}</p>${idea}<div class="links">${links}</div></article>`;
 }
-
 function list(){
   const items=weekItems().filter(i=>passes(i));
   const g=document.getElementById("groups");
-  const label=[state.category!=="all"?catName(state.category):"",state.field==="beauty"?"피부·뷰티":state.field==="general"?"일반":"",state.country!=="all"?cName(state.country):""].filter(Boolean);
+  const label=[state.category!=="all"?catName(state.category):"",state.platform!=="all"?PLATFORM_NAME[state.platform]:"",
+    state.field==="beauty"?"피부·뷰티":state.field==="general"?"일반":"",state.timing!=="all"?TIMING[state.timing]:"",state.country!=="all"?cName(state.country):""].filter(Boolean);
   document.getElementById("list-title").textContent=label.length?label.join(" · "):"전체 트렌드";
   document.getElementById("list-count").textContent=`${items.length}개`;
   if(!weeks.length){g.innerHTML=`<div class="empty"><b>아직 수집된 트렌드가 없어요</b>첫 수집이 끝나면 이 자리에 국가별 트렌드가 채워져요.</div>`;return}
-  if(!items.length){g.innerHTML=`<div class="empty"><b>이 조건의 트렌드는 이번 주에 없어요</b>국가나 분야를 '전체'로 바꾸거나 지난주를 골라 보세요.</div>`;return}
-  g.innerHTML=COUNTRIES.filter(([k])=>items.some(i=>i.country===k)).map(([k,n,f])=>{
-    const arr=items.filter(i=>i.country===k);
-    return `<section class="group"><div class="group-title reveal"><span class="flag">${f}</span><h3>${n}</h3><span class="count">${arr.length}개</span></div><div class="grid">${arr.map(card).join("")}</div></section>`}).join("");
+  if(!items.length){g.innerHTML=`<div class="empty"><b>이 조건의 트렌드는 이번 주에 없어요</b>필터 하나를 '전체'로 바꾸거나 지난주를 골라 보세요.</div>`;return}
+  g.innerHTML=COUNTRIES.filter(([k])=>items.some(i=>i.country===k)).map(([k,n])=>{
+    const order={go:0,hurry:1,over:2};
+    const arr=items.filter(i=>i.country===k).sort((a,b)=>(order[a.timing]??3)-(order[b.timing]??3));
+    return `<section class="group"><div class="group-title reveal">${flag(k,true)}<h3>${n}</h3><span class="count">${arr.length}개</span></div><div class="grid">${arr.map(card).join("")}</div></section>`}).join("");
+}
+function checks(){
+  const el=document.getElementById("check-list");
+  const arr=[...CHECKS].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  document.getElementById("check-count").textContent=arr.length?`${arr.length}개`:"";
+  if(!arr.length){el.innerHTML=`<div class="empty" style="grid-column:1/-1"><b>아직 체크한 영상이 없어요</b>채팅에서 '영상 체크'와 링크를 보내 보세요.</div>`;return}
+  el.innerHTML=arr.map(c=>{
+    const facts=[["포맷",c.format],["후킹",c.hook],["음원",c.audio],["유행 시점",c.timing]].filter(f=>f[1]).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+    const matched=(c.matched||[]).length?`<div class="matched">${c.matched.map(m=>`<span>${esc(m)}</span>`).join("")}</div>`:"";
+    const links=(c.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label||"출처")} ↗</a>`).join("");
+    return `<article class="check reveal">
+      <div class="verdict ${esc(c.verdict)}"><strong>${esc(VERDICT[c.verdict]||"")}</strong><span>${esc(PLATFORM_NAME[c.platform]||c.platform||"")} · ${esc(c.date)} 체크</span></div>
+      <div class="check-body">
+        <h4><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
+        <p class="headline">${esc(c.headline)}</p>
+        ${facts?`<dl class="facts">${facts}</dl>`:""}
+        ${matched}
+        ${c.idea?`<div class="idea"><b>우리 계정 응용</b>${esc(c.idea)}</div>`:""}
+        ${links?`<div class="links">${links}</div>`:""}
+      </div></article>`}).join("");
 }
 
 function jumpTo(id){
   let el=document.getElementById("c-"+id);
-  if(!el){state.category="all";state.field="all";state.country="all";renderBody();el=document.getElementById("c-"+id)}
+  if(!el){Object.assign(state,{category:"all",platform:"all",field:"all",timing:"all",country:"all"});updateFilters();renderBody();el=document.getElementById("c-"+id)}
   if(!el)return;
   el.classList.add("in");
   el.scrollIntoView({behavior:"smooth",block:"center"});
@@ -324,15 +447,34 @@ let io;
 function observe(){
   if(io)io.disconnect();
   if(!("IntersectionObserver" in window)){document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in"));return}
-  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
-  document.querySelectorAll(".reveal:not(.in)").forEach((e,i)=>{e.style.transitionDelay=`${(i%3)*70}ms`;io.observe(e)});
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px"});
+  let n=0;
+  document.querySelectorAll(".reveal:not(.in)").forEach(e=>{
+    const r=e.getBoundingClientRect();
+    e.style.transitionDelay=r.top<innerHeight?`${Math.min(n++,8)*55}ms`:"0ms";
+    io.observe(e);
+  });
 }
-function renderBody(){filters();band();list();observe()}
-function renderAll(){weekNav();hero();renderBody()}
+function renderBody(){band();list();observe()}
+let swapT;
+function swapBody(){
+  const parts=[document.getElementById("groups"),document.getElementById("band")];
+  if(reduce){renderBody();return}
+  parts.forEach(p=>p.classList.add("out"));
+  clearTimeout(swapT);
+  swapT=setTimeout(()=>{renderBody();requestAnimationFrame(()=>parts.forEach(p=>p.classList.remove("out")))},180);
+}
+function renderAll(){weekNav();hero();updateFilters();renderBody()}
+
+buildSeg("f-category",CATEGORIES,"category",true);
+buildSeg("f-platform",PLATFORMS,"platform",false);
+buildSeg("f-field",FIELDS,"field",false);
+buildSeg("f-timing",TIMINGS,"timing",false);
+buildFlags();
+renderAll();checks();observe();readySegs();
 
 const bar=document.getElementById("filters");
 new IntersectionObserver(([e])=>bar.classList.toggle("stuck",e.intersectionRatio<1),{threshold:[1],rootMargin:"-1px 0px 0px 0px"}).observe(bar);
-renderAll();
 </script>
 </body>
 </html>
