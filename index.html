@@ -4,170 +4,335 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주간 SNS 트렌드 아카이브</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
   :root{
-    --bg:#f6f5f2; --card:#fff; --ink:#1b1b1f; --sub:#6b6b74; --line:#e6e4df;
-    --accent:#e2574c; --accent-soft:#fdecea;
-    --meme:#7a5af8; --challenge:#e2574c; --viral:#0e9f6e;
-    --beauty:#d6457a; --general:#5b6472;
+    --ivory:#F5F1EA; --paper:#FBF9F5; --sand:#EDE6DA; --line:#E2D9CA;
+    --ink:#2B2620; --sub:#7A7064; --faint:#A79C8E;
+    --gold:#B08D57; --gold-soft:#E9DCC4;
+    --night:#2C2722; --night-ink:#F1EBE1; --night-sub:#B3A898;
+    --meme:#7C6BB5; --challenge:#C25B7A; --viral:#3E8E86;
+    --serif:"Noto Serif KR","Noto Serif CJK KR",serif;
+    --sans:Pretendard,"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55}
-  .wrap{max-width:1180px;margin:0 auto;padding:32px 20px 80px}
-  header .eyebrow{font-size:12px;letter-spacing:.14em;color:var(--sub);font-weight:600}
-  header h1{margin:6px 0 4px;font-size:30px;letter-spacing:-.02em}
-  header p{margin:0;color:var(--sub)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
-  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-  .stat b{display:block;font-size:22px;letter-spacing:-.02em}
-  .stat span{font-size:12px;color:var(--sub)}
-  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:20px}
-  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-  .row + .row{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
-  .row .label{width:64px;font-size:12px;font-weight:700;color:var(--sub)}
-  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
-  .chip:hover{border-color:#c9c6bf}
-  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
-  .chip .n{opacity:.55;margin-left:4px;font-size:12px}
-  select.chip{appearance:none;padding-right:30px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%236b6b74'/%3E%3C/svg%3E") no-repeat right 12px center}
-  .result-head{display:flex;justify-content:space-between;align-items:baseline;margin:4px 2px 12px}
-  .result-head h2{margin:0;font-size:18px}
-  .result-head span{color:var(--sub);font-size:13px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .tag{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:6px;background:#f1f0ec;color:var(--sub)}
-  .tag.meme{background:#f0ecff;color:var(--meme)} .tag.challenge{background:var(--accent-soft);color:var(--challenge)} .tag.viral{background:#e6f6f0;color:var(--viral)}
-  .tag.beauty{background:#fbe9f0;color:var(--beauty)}
-  .tag.cont{background:#fff4dc;color:#a86b00}
-  .card h3{margin:0;font-size:17px;letter-spacing:-.01em}
-  .metric{font-size:13px;font-weight:700}
-  .metric small{font-weight:600;margin-left:6px;padding:2px 6px;border-radius:5px;font-size:11px}
-  .metric small.official{background:#e6f6f0;color:var(--viral)}
-  .metric small.article{background:#f1f0ec;color:var(--sub)}
-  .metric small.observed{background:#eaf1ff;color:#2f6bd8}
-  .summary{margin:0;font-size:14px;color:#33333a}
-  .idea{font-size:13px;background:#fff7f9;border-left:3px solid var(--beauty);padding:8px 10px;border-radius:0 8px 8px 0}
-  .idea b{color:var(--beauty)}
-  .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
-  .links a{font-size:12.5px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:4px 9px}
-  .links a:hover{border-color:var(--ink)}
-  .meta{font-size:11.5px;color:var(--sub)}
-  .empty{background:var(--card);border:1px dashed #cfccc4;border-radius:16px;padding:40px 20px;text-align:center;color:var(--sub)}
-  footer{margin-top:40px;font-size:12px;color:var(--sub)}
-  @media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)} .row .label{width:100%}}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(176,141,87,.16), transparent 60%),
+      radial-gradient(700px 500px at -10% 30%, rgba(194,91,122,.07), transparent 60%),
+      radial-gradient(800px 600px at 50% 110%, rgba(62,142,134,.07), transparent 60%);}
+  main,header,footer,nav{position:relative;z-index:1}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  button{font:inherit;color:inherit}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+  /* top bar */
+  .topbar{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px}
+  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.02em}
+  .brand small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--faint);letter-spacing:.04em;margin-top:2px}
+  .weeknav{display:flex;align-items:center;gap:6px;background:rgba(251,249,245,.7);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .weeknav button{border:0;background:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:16px;color:var(--sub)}
+  .weeknav button:hover:not(:disabled){background:var(--sand);color:var(--ink)}
+  .weeknav button:disabled{opacity:.3;cursor:default}
+  .weeknav select{appearance:none;border:0;background:none;font:inherit;font-size:14px;font-weight:600;padding:0 6px;cursor:pointer;color:var(--ink)}
+
+  /* hero */
+  .hero{position:relative;padding:64px 0 40px;overflow:hidden}
+  .hero .week{font-size:14px;color:var(--gold);font-weight:600;margin:0 0 18px;display:flex;align-items:center;gap:12px}
+  .hero .week::before{content:"";width:36px;height:1px;background:var(--gold)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,68px);line-height:1.22;letter-spacing:-.02em;margin:0;max-width:12em}
+  .hero p.lede{font-size:17px;color:var(--sub);max-width:34em;margin:22px 0 0}
+  .hero p.lede b{color:var(--ink);font-weight:600}
+  .marquee{position:relative;margin-top:56px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .marquee-row{display:flex;gap:14px;width:max-content;animation:drift 70s linear infinite}
+  .marquee-row.rev{animation-direction:reverse;animation-duration:85s;margin-top:14px}
+  .marquee:hover .marquee-row{animation-play-state:paused}
+  .pill{display:flex;align-items:center;gap:10px;white-space:nowrap;background:rgba(251,249,245,.85);border:1px solid var(--line);border-radius:999px;padding:10px 18px 10px 12px;font-size:14.5px;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+  .pill:hover{border-color:var(--gold);background:var(--paper)}
+  .pill .flag{font-size:18px}
+  .pill .dot{width:7px;height:7px;border-radius:50%}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* filter bar */
+  .filters{position:sticky;top:0;z-index:5;background:rgba(245,241,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .filters.stuck{border-bottom-color:var(--line)}
+  .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;padding-top:14px;padding-bottom:14px}
+  .seg{display:flex;gap:4px;background:var(--sand);border-radius:999px;padding:4px}
+  .seg button{border:0;background:none;border-radius:999px;padding:7px 15px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;align-items:center;gap:7px;transition:background .2s,color .2s}
+  .seg button .dot{width:7px;height:7px;border-radius:50%}
+  .seg button.on{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(43,38,32,.08)}
+  .seg button .n{font-size:12px;color:var(--faint);font-weight:500}
+  .flags{display:flex;flex-wrap:wrap;gap:6px}
+  .flags button{border:1px solid var(--line);background:rgba(251,249,245,.6);border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;color:var(--sub);display:flex;gap:6px;align-items:center;transition:all .2s}
+  .flags button:hover{border-color:var(--faint)}
+  .flags button.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+  .flags button[data-empty="1"]:not(.on){opacity:.45}
+
+  /* beauty band */
+  .band{background:var(--night);color:var(--night-ink);margin:56px 0 0;padding:80px 0}
+  .band h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,40px);line-height:1.3;margin:0 0 10px}
+  .band .sub{color:var(--night-sub);margin:0 0 40px;max-width:44em}
+  .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:rgba(241,235,225,.12);border:1px solid rgba(241,235,225,.12);border-radius:18px;overflow:hidden}
+  .pick{background:var(--night);padding:26px 26px 24px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:background .25s}
+  .pick:hover{background:#352F29}
+  .pick .meta{font-size:13px;color:var(--night-sub);display:flex;gap:8px;align-items:center}
+  .pick h3{font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.45;margin:0}
+  .pick-idea{font-size:14.5px;color:#E5D3B3;line-height:1.7;border-left:2px solid var(--gold);padding-left:12px;margin-top:4px}
+
+  /* list */
+  .list{padding-top:72px;padding-bottom:40px}
+  .list-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
+  .list-head h2{font-family:var(--serif);font-weight:600;font-size:28px;margin:0}
+  .list-head span{color:var(--sub);font-size:14px}
+  .group{margin-top:44px}
+  .group-title{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+  .group-title .flag{font-size:26px;line-height:1}
+  .group-title h3{font-family:var(--serif);font-weight:600;font-size:22px;margin:0}
+  .group-title .count{margin-left:auto;font-size:13.5px;color:var(--sub)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 24px 20px;display:flex;flex-direction:column;gap:11px;position:relative;transition:border-color .25s,box-shadow .25s,transform .25s}
+  .card:hover{border-color:var(--gold-soft);box-shadow:0 14px 34px -18px rgba(43,38,32,.28);transform:translateY(-2px)}
+  .card.flash{border-color:var(--gold);box-shadow:0 0 0 4px var(--gold-soft)}
+  .kind{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--sub)}
+  .kind .cat{display:flex;align-items:center;gap:6px;font-weight:600}
+  .kind .cat i{width:8px;height:8px;border-radius:50%;display:block}
+  .kind .beauty{color:var(--gold);font-weight:600}
+  .kind .cont{background:var(--gold-soft);color:#7A5E2E;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:600}
+  .kind .plat{margin-left:auto;color:var(--faint);font-size:12.5px}
+  .card h4{font-family:var(--serif);font-weight:600;font-size:19.5px;line-height:1.45;margin:2px 0 0;letter-spacing:-.01em}
+  .metric{font-size:14px;font-weight:600;color:var(--ink);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .metric em{font-style:normal;font-size:11.5px;font-weight:600;border-radius:5px;padding:2px 7px}
+  .metric em.official{background:#E1EEEB;color:#2F6F68}
+  .metric em.article{background:var(--sand);color:var(--sub)}
+  .metric em.observed{background:#EAE6F4;color:#5C4E94}
+  .summary{margin:0;font-size:15.5px;color:#4A4239;line-height:1.75}
+  .idea{font-size:14.5px;line-height:1.7;background:#F6EEDF;border-radius:12px;padding:12px 14px;color:#5E4A2A}
+  .idea b{color:#8A6A33;font-weight:700;margin-right:4px}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+  .links a{font-size:13px;color:var(--sub);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s,border-color .2s}
+  .links a:hover{color:var(--ink);border-color:var(--gold)}
+  .empty{text-align:center;padding:72px 20px;color:var(--sub);border:1px dashed var(--line);border-radius:20px;background:rgba(251,249,245,.5)}
+  .empty b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:6px;font-weight:600}
+
+  footer{padding:40px 0 70px;color:var(--sub);font-size:13.5px;line-height:1.8}
+  footer .fin{border-top:1px solid var(--line);padding-top:28px}
+  footer dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0 0 12px}
+  footer dt{font-weight:600;color:var(--ink)}
+  footer dd{margin:0}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  .hero .rise{opacity:0;transform:translateY(14px);animation:rise .9s ease forwards}
+  .hero .rise.d2{animation-delay:.12s}.hero .rise.d3{animation-delay:.24s}.hero .rise.d4{animation-delay:.4s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    .marquee-row{animation:none}
+    .reveal,.hero .rise{opacity:1;transform:none;animation:none;transition:none}
+    .card:hover{transform:none}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 18px}
+    .hero{padding-top:36px}
+    .grid,.picks{grid-template-columns:1fr}
+    .filters .wrap{gap:8px}
+    .seg{overflow-x:auto;max-width:100%}
+    .weeknav select{font-size:13px;padding:0 2px}
+    .weeknav button{width:28px;height:28px}
+    .brand{font-size:15px;white-space:nowrap}
+    .filters{position:static}
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="eyebrow">WEEKLY SNS TREND ARCHIVE · 매주 월요일 업데이트</div>
-    <h1>주간 SNS 트렌드 아카이브</h1>
-    <p>인스타 릴스 · 틱톡 중심 — 밈 · 챌린지 · 바이럴 콘텐츠를 국가별, 뷰티/일반으로</p>
-  </header>
+<header class="wrap topbar">
+  <div class="brand">SNS 트렌드 아카이브<small>매주 월요일 오전 업데이트</small></div>
+  <div class="weeknav" aria-label="주차 선택">
+    <button id="prev" aria-label="이전 주">‹</button>
+    <select id="week" aria-label="주차"></select>
+    <button id="next" aria-label="다음 주">›</button>
+  </div>
+</header>
 
-  <section class="stats" id="stats"></section>
-
-  <section class="panel" id="filters">
-    <div class="row"><span class="label">주차</span><select class="chip" id="week"></select></div>
-    <div class="row" id="f-category"><span class="label">카테고리</span></div>
-    <div class="row" id="f-country"><span class="label">국가</span></div>
-    <div class="row" id="f-field"><span class="label">분야</span></div>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="week rise" id="hero-week"></p>
+      <h1 class="rise d2">이번 주,<br>피드를 움직인 것들</h1>
+      <p class="lede rise d3" id="hero-lede"></p>
+    </div>
+    <div class="marquee rise d4" id="marquee" aria-hidden="true"></div>
   </section>
 
-  <div class="result-head"><h2 id="result-title"></h2><span id="result-count"></span></div>
-  <section class="grid" id="cards"></section>
+  <nav class="filters" id="filters" aria-label="필터">
+    <div class="wrap">
+      <div class="seg" id="f-category"></div>
+      <div class="seg" id="f-field"></div>
+      <div class="flags" id="f-country"></div>
+    </div>
+  </nav>
 
-  <footer>
-    수치 표시: <b>공식</b> = 플랫폼이 직접 공개한 순위·수치(예: TikTok 크리에이티브 센터) · <b>기사 기준</b> = 기사·게시물에 적힌 수치를 수집 시점에 옮긴 것 · <b>직접 확인</b> = 담당자가 앱에서 본 것. 수치는 수집 시점 기준이며 실시간이 아닙니다. 중요한 수치는 출처 링크로 확인하세요.
-  </footer>
-</div>
+  <section class="band" id="band" hidden>
+    <div class="wrap">
+      <h2 class="reveal">이번 주 뷰티 픽</h2>
+      <p class="sub reveal">피부·미용 트렌드만 모았어요. 우리 계정에 어떻게 옮길지 아이디어를 함께 적어 뒀어요.</p>
+      <div class="picks" id="picks"></div>
+    </div>
+  </section>
+
+  <section class="list wrap">
+    <div class="list-head"><h2 id="list-title">전체 트렌드</h2><span id="list-count"></span></div>
+    <div id="groups"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><div class="fin">
+    <dl>
+      <dt>공식</dt><dd>플랫폼이 직접 공개한 순위·수치 (TikTok 크리에이티브 센터 등)</dd>
+      <dt>기사 기준</dt><dd>기사나 게시물에 적힌 수치를 수집 시점에 옮긴 것</dd>
+      <dt>직접 확인</dt><dd>담당자가 앱에서 보고 추가한 것</dd>
+    </dl>
+    수치는 실시간이 아니라 수집 시점 기준이에요. 중요한 수치는 출처 링크로 확인해 주세요.
+  </div></div>
+</footer>
 
 <script src="data/trends.js"></script>
 <script>
-const CATEGORIES=[["all","전체"],["meme","밈"],["challenge","챌린지"],["viral","바이럴 콘텐츠"]];
-const COUNTRIES=[["all","전체"],["KR","한국"],["US","미국"],["SG","싱가포르"],["TH","태국"],["JP","일본"],["TW","대만"],["AU","호주"]];
-const FIELDS=[["all","전체"],["beauty","피부·미용·뷰티"],["general","일반"]];
+const CATEGORIES=[["all","전체"],["meme","밈"],["challenge","챌린지"],["viral","바이럴"]];
+const CAT_COLOR={meme:"var(--meme)",challenge:"var(--challenge)",viral:"var(--viral)"};
+const COUNTRIES=[["KR","한국","🇰🇷"],["US","미국","🇺🇸"],["SG","싱가포르","🇸🇬"],["TH","태국","🇹🇭"],["JP","일본","🇯🇵"],["TW","대만","🇹🇼"],["AU","호주","🇦🇺"]];
+const FIELDS=[["all","전체 분야"],["beauty","피부·뷰티"],["general","일반"]];
 const PLATFORM={tiktok:"틱톡",reels:"릴스",shorts:"쇼츠",x:"X",douyin:"더우인",xhs:"샤오훙수",other:"기타"};
 const SRC={official:"공식",article:"기사 기준",observed:"직접 확인"};
-const label=(arr,k)=>(arr.find(a=>a[0]===k)||[k,k])[1];
-
-const DATA=(window.TRENDS&&Array.isArray(window.TRENDS.weeks))?window.TRENDS:{weeks:[]};
-const weeks=[...DATA.weeks].sort((a,b)=>b.date.localeCompare(a.date));
-const state={week:weeks[0]?weeks[0].id:"all",category:"all",country:"all",field:"all"};
-
+const cName=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c,"🌐"])[1];
+const cFlag=c=>(COUNTRIES.find(x=>x[0]===c)||[c,c,"🌐"])[2];
+const catName=k=>(CATEGORIES.find(x=>x[0]===k)||[k,k])[1];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
 
-function itemsOf(weekId){
-  const ws=weekId==="all"?weeks:weeks.filter(w=>w.id===weekId);
-  return ws.flatMap(w=>w.items.map(it=>({...it,_week:w})));
-}
-function match(it,skip){
-  return (skip==="category"||state.category==="all"||it.category===state.category)
-      && (skip==="country"||state.country==="all"||it.country===state.country)
-      && (skip==="field"||state.field==="all"||it.field===state.field);
-}
-function chips(rowId,arr,key){
-  const row=document.getElementById(rowId);
-  row.querySelectorAll(".chip").forEach(c=>c.remove());
-  const base=itemsOf(state.week).filter(it=>match(it,key));
-  arr.forEach(([k,name])=>{
-    const n=k==="all"?base.length:base.filter(it=>it[key]===k).length;
-    const b=document.createElement("button");
-    b.className="chip"+(state[key]===k?" on":"");
-    b.innerHTML=`${esc(name)}<span class="n">${n}</span>`;
-    b.onclick=()=>{state[key]=k;render()};
-    row.appendChild(b);
-  });
-}
-function renderStats(){
-  const all=itemsOf("all");
-  const latest=weeks[0];
-  const countries=new Set(all.map(i=>i.country)).size;
-  document.getElementById("stats").innerHTML=[
-    [weeks.length+"주","아카이브 주차"],
-    [all.length+"개","누적 트렌드"],
-    [latest?latest.date:"-","최근 업데이트"],
-    [countries+"개","커버 국가"]
-  ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
-}
-function renderWeek(){
+const DATA=(window.TRENDS&&Array.isArray(window.TRENDS.weeks))?window.TRENDS:{weeks:[]};
+const weeks=[...DATA.weeks].sort((a,b)=>b.date.localeCompare(a.date));
+const state={week:weeks[0]?weeks[0].id:null,category:"all",field:"all",country:"all"};
+const curWeek=()=>weeks.find(w=>w.id===state.week);
+const weekItems=()=>{const w=curWeek();return w?w.items:[]};
+const passes=(it,skip)=>(skip==="category"||state.category==="all"||it.category===state.category)
+  &&(skip==="field"||state.field==="all"||it.field===state.field)
+  &&(skip==="country"||state.country==="all"||it.country===state.country);
+
+function weekNav(){
   const sel=document.getElementById("week");
-  sel.innerHTML=`<option value="all">전체 주차</option>`+weeks.map(w=>`<option value="${esc(w.id)}">${esc(w.label)} (${esc(w.date)})</option>`).join("");
-  sel.value=state.week;
-  sel.onchange=()=>{state.week=sel.value;render()};
+  sel.innerHTML=weeks.length?weeks.map(w=>`<option value="${esc(w.id)}">${esc(w.label)}</option>`).join(""):`<option>첫 수집 대기 중</option>`;
+  if(state.week)sel.value=state.week;
+  const i=weeks.findIndex(w=>w.id===state.week);
+  document.getElementById("prev").disabled=i<0||i>=weeks.length-1;
+  document.getElementById("next").disabled=i<=0;
 }
+document.getElementById("week").onchange=e=>{state.week=e.target.value;renderAll()};
+document.getElementById("prev").onclick=()=>{const i=weeks.findIndex(w=>w.id===state.week);if(i<weeks.length-1){state.week=weeks[i+1].id;renderAll()}};
+document.getElementById("next").onclick=()=>{const i=weeks.findIndex(w=>w.id===state.week);if(i>0){state.week=weeks[i-1].id;renderAll()}};
+
+function hero(){
+  const w=curWeek(),items=weekItems();
+  document.getElementById("hero-week").textContent=w?`${w.label} · ${w.date} 마감`:"첫 수집을 기다리는 중";
+  const countries=new Set(items.map(i=>i.country)).size;
+  const beauty=items.filter(i=>i.field==="beauty").length;
+  document.getElementById("hero-lede").innerHTML=w
+    ?`<b>${countries}개국</b>에서 찾은 <b>${items.length}개</b>의 밈·챌린지·바이럴. 그중 피부·뷰티 트렌드는 <b>${beauty}개</b>예요.`
+    :"매주 월요일 오전, 한국·미국·싱가포르·태국·일본·대만·호주의 릴스·틱톡 트렌드가 이곳에 쌓여요.";
+  const m=document.getElementById("marquee");
+  if(!items.length){m.innerHTML="";return}
+  const pill=it=>`<span class="pill" data-id="${esc(it.id)}"><span class="flag">${cFlag(it.country)}</span><span class="dot" style="background:${CAT_COLOR[it.category]}"></span>${esc(it.title)}</span>`;
+  const half=Math.ceil(items.length/2);
+  const rowA=items.slice(0,half),rowB=items.slice(half).length?items.slice(half):items;
+  const row=(arr,cls)=>{let a=arr;while(a.length<8)a=a.concat(arr);return `<div class="marquee-row ${cls}">${a.map(pill).join("")}${a.map(pill).join("")}</div>`};
+  m.innerHTML=row(rowA,"")+row(rowB,"rev");
+  m.querySelectorAll(".pill").forEach(p=>p.onclick=()=>jumpTo(p.dataset.id));
+}
+
+function filters(){
+  const items=weekItems();
+  const segC=document.getElementById("f-category"),segF=document.getElementById("f-field"),fl=document.getElementById("f-country");
+  const baseC=items.filter(i=>passes(i,"category"));
+  segC.innerHTML=CATEGORIES.map(([k,n])=>{
+    const cnt=k==="all"?baseC.length:baseC.filter(i=>i.category===k).length;
+    const dot=k==="all"?"":`<i class="dot" style="background:${CAT_COLOR[k]}"></i>`;
+    return `<button data-k="${k}" class="${state.category===k?"on":""}" aria-pressed="${state.category===k}">${dot}${n}<span class="n">${cnt}</span></button>`}).join("");
+  segF.innerHTML=FIELDS.map(([k,n])=>`<button data-k="${k}" class="${state.field===k?"on":""}" aria-pressed="${state.field===k}">${n}</button>`).join("");
+  const baseN=items.filter(i=>passes(i,"country"));
+  fl.innerHTML=`<button data-k="all" class="${state.country==="all"?"on":""}">전체</button>`+COUNTRIES.map(([k,n,f])=>{
+    const cnt=baseN.filter(i=>i.country===k).length;
+    return `<button data-k="${k}" data-empty="${cnt?0:1}" class="${state.country===k?"on":""}" aria-pressed="${state.country===k}">${f} ${n}</button>`}).join("");
+  segC.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.category=b.dataset.k;renderBody()});
+  segF.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.field=b.dataset.k;renderBody()});
+  fl.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.country=b.dataset.k;renderBody()});
+}
+
+function band(){
+  const picks=weekItems().filter(i=>i.field==="beauty"&&(state.country==="all"||i.country===state.country));
+  const el=document.getElementById("band");
+  el.hidden=!picks.length;
+  document.getElementById("picks").innerHTML=picks.slice(0,6).map(it=>`
+    <article class="pick reveal" data-id="${esc(it.id)}" tabindex="0">
+      <div class="meta">${cFlag(it.country)} ${esc(cName(it.country))} · ${esc(catName(it.category))}</div>
+      <h3>${esc(it.title)}</h3>
+      ${it.idea?`<div class="pick-idea">${esc(it.idea)}</div>`:""}
+    </article>`).join("");
+  el.querySelectorAll(".pick").forEach(p=>{p.onclick=()=>jumpTo(p.dataset.id);p.onkeydown=e=>{if(e.key==="Enter")jumpTo(p.dataset.id)}});
+}
+
 function card(it){
-  const tags=[
-    `<span class="tag ${esc(it.category)}">${esc(label(CATEGORIES,it.category))}</span>`,
-    `<span class="tag">${esc(label(COUNTRIES,it.country))}</span>`,
-    it.field==="beauty"?`<span class="tag beauty">뷰티</span>`:"",
-    ...(it.platforms||[]).map(p=>`<span class="tag">${esc(PLATFORM[p]||p)}</span>`),
-    it.continuing?`<span class="tag cont">지속 트렌드</span>`:""
-  ].join("");
-  const m=it.metric&&it.metric.text?`<div class="metric">${esc(it.metric.text)}<small class="${esc(it.metric.source_type)}">${esc(SRC[it.metric.source_type]||"")}</small></div>`:"";
-  const idea=it.idea?`<div class="idea"><b>우리 계정 응용</b> · ${esc(it.idea)}</div>`:"";
+  const plats=(it.platforms||[]).map(p=>PLATFORM[p]||p).join(" · ");
+  const metric=it.metric&&it.metric.text?`<div class="metric">${esc(it.metric.text)}<em class="${esc(it.metric.source_type)}">${esc(SRC[it.metric.source_type]||"")}</em></div>`:"";
+  const idea=it.idea?`<div class="idea"><b>우리 계정 응용</b>${esc(it.idea)}</div>`:"";
   const links=(it.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label||"출처")} ↗</a>`).join("");
-  const meta=state.week==="all"?`<div class="meta">${esc(it._week.label)}</div>`:"";
-  return `<article class="card"><div class="tags">${tags}</div><h3>${esc(it.title)}</h3>${m}<p class="summary">${esc(it.summary)}</p>${idea}<div class="links">${links}</div>${meta}</article>`;
+  return `<article class="card reveal" id="c-${esc(it.id)}">
+    <div class="kind"><span class="cat" style="color:${CAT_COLOR[it.category]}"><i style="background:${CAT_COLOR[it.category]}"></i>${esc(catName(it.category))}</span>
+      ${it.field==="beauty"?`<span class="beauty">피부·뷰티</span>`:""}${it.continuing?`<span class="cont">지속 트렌드</span>`:""}
+      <span class="plat">${esc(plats)}</span></div>
+    <h4>${esc(it.title)}</h4>${metric}<p class="summary">${esc(it.summary)}</p>${idea}<div class="links">${links}</div></article>`;
 }
-function render(){
-  renderWeek();
-  chips("f-category",CATEGORIES,"category");
-  chips("f-country",COUNTRIES,"country");
-  chips("f-field",FIELDS,"field");
-  const list=itemsOf(state.week).filter(it=>match(it));
-  const w=weeks.find(x=>x.id===state.week);
-  document.getElementById("result-title").textContent=
-    `${w?w.label:"전체 주차"} · ${label(CATEGORIES,state.category)} · ${label(COUNTRIES,state.country)} · ${label(FIELDS,state.field)}`;
-  document.getElementById("result-count").textContent=`${list.length}개`;
-  const el=document.getElementById("cards");
-  if(!weeks.length){el.innerHTML=`<div class="empty">아직 데이터가 없어요. 첫 수집이 끝나면 여기에 트렌드가 표시돼요.</div>`;return}
-  el.innerHTML=list.length?list.map(card).join(""):`<div class="empty">이 조건에 해당하는 트렌드가 이번 주에는 없어요.<br>국가나 분야를 '전체'로 바꾸거나 다른 주차를 골라 보세요.</div>`;
+
+function list(){
+  const items=weekItems().filter(i=>passes(i));
+  const g=document.getElementById("groups");
+  const label=[state.category!=="all"?catName(state.category):"",state.field==="beauty"?"피부·뷰티":state.field==="general"?"일반":"",state.country!=="all"?cName(state.country):""].filter(Boolean);
+  document.getElementById("list-title").textContent=label.length?label.join(" · "):"전체 트렌드";
+  document.getElementById("list-count").textContent=`${items.length}개`;
+  if(!weeks.length){g.innerHTML=`<div class="empty"><b>아직 수집된 트렌드가 없어요</b>첫 수집이 끝나면 이 자리에 국가별 트렌드가 채워져요.</div>`;return}
+  if(!items.length){g.innerHTML=`<div class="empty"><b>이 조건의 트렌드는 이번 주에 없어요</b>국가나 분야를 '전체'로 바꾸거나 지난주를 골라 보세요.</div>`;return}
+  g.innerHTML=COUNTRIES.filter(([k])=>items.some(i=>i.country===k)).map(([k,n,f])=>{
+    const arr=items.filter(i=>i.country===k);
+    return `<section class="group"><div class="group-title reveal"><span class="flag">${f}</span><h3>${n}</h3><span class="count">${arr.length}개</span></div><div class="grid">${arr.map(card).join("")}</div></section>`}).join("");
 }
-renderStats();render();
+
+function jumpTo(id){
+  let el=document.getElementById("c-"+id);
+  if(!el){state.category="all";state.field="all";state.country="all";renderBody();el=document.getElementById("c-"+id)}
+  if(!el)return;
+  el.classList.add("in");
+  el.scrollIntoView({behavior:"smooth",block:"center"});
+  el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600);
+}
+
+let io;
+function observe(){
+  if(io)io.disconnect();
+  if(!("IntersectionObserver" in window)){document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in"));return}
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".reveal:not(.in)").forEach((e,i)=>{e.style.transitionDelay=`${(i%3)*70}ms`;io.observe(e)});
+}
+function renderBody(){filters();band();list();observe()}
+function renderAll(){weekNav();hero();renderBody()}
+
+const bar=document.getElementById("filters");
+new IntersectionObserver(([e])=>bar.classList.toggle("stuck",e.intersectionRatio<1),{threshold:[1],rootMargin:"-1px 0px 0px 0px"}).observe(bar);
+renderAll();
 </script>
 </body>
 </html>
