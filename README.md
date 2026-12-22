@@ -1,6 +1,6 @@
 # 주간 SNS 트렌드 아카이브 — 윈도우 설치 가이드
 
-매주 월요일 오전 10시에 Claude Code가 지난주(월~일) 밈·챌린지·바이럴 콘텐츠를
+매주 월요일·목요일 오전 10시에 Claude Code가(월: 지난주 최종본, 목: 이번 주 중간 집계) 밈·챌린지·바이럴 콘텐츠를
 7개국(한국·미국·싱가포르·태국·일본·대만·호주) × 뷰티/일반으로 정리해
 GitHub Pages 대시보드에 올립니다.
 
@@ -73,7 +73,7 @@ powershell -ExecutionPolicy Bypass -File scripts\run_weekly.ps1
 powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1
 ```
 
-- 매주 **월요일 10:00**에 실행돼요.
+- 매주 **월요일·목요일 10:00**에 실행돼요.
 - 그 시간에 PC가 꺼져 있었으면 **다음에 켜질 때 바로** 실행돼요.
 - 확인/해제: 시작 메뉴 → "작업 스케줄러" → 작업 스케줄러 라이브러리 → `SNS Trend Weekly`
 

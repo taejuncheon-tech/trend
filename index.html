@@ -219,7 +219,7 @@
 </head>
 <body>
 <header class="wrap topbar">
-  <div class="brand">SNS 트렌드 아카이브<small>매주 월요일 오전 업데이트</small></div>
+  <div class="brand">SNS 트렌드 아카이브<small>매주 월·목요일 오전 업데이트</small></div>
   <div class="top-right">
     <a class="toplink" href="#checks">영상 체크</a>
     <div class="weeknav" aria-label="주차 선택">
@@ -329,12 +329,12 @@ document.getElementById("next").onclick=()=>{const i=weeks.findIndex(w=>w.id===s
 /* ---------- hero ---------- */
 function hero(){
   const w=curWeek(),items=weekItems();
-  document.getElementById("hero-week").textContent=w?`${w.label} · ${w.date} 마감`:"첫 수집을 기다리는 중";
+  document.getElementById("hero-week").textContent=w?(w.partial?`${w.label} · ${w.date}까지 집계, 월요일에 최종본으로 바뀌어요`:`${w.label} · ${w.date} 마감`):"첫 수집을 기다리는 중";
   const countries=new Set(items.map(i=>i.country)).size;
   const beauty=items.filter(i=>i.field==="beauty").length;
   document.getElementById("hero-lede").innerHTML=w
     ?`<b>${countries}개국</b>에서 찾은 <b>${items.length}개</b>의 밈·챌린지·바이럴, 그중 피부·뷰티는 <b>${beauty}개</b>예요.`
-    :"매주 월요일 오전, 7개국의 릴스·틱톡·쇼츠 트렌드가 이곳에 쌓여요.";
+    :"매주 월·목요일 오전, 7개국의 릴스·틱톡·쇼츠 트렌드가 이곳에 쌓여요.";
   const m=document.getElementById("marquee");
   if(!items.length){m.innerHTML="";return}
   const pill=it=>`<span class="pill" data-id="${esc(it.id)}">${flag(it.country)}<span class="dot" style="background:${CAT_COLOR[it.category]}"></span>${esc(it.title)}</span>`;
