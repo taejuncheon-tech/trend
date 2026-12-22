@@ -20,8 +20,12 @@ try {
     $Prompt = "CLAUDE.md의 '주간 수집 절차'를 처음부터 끝까지 수행해. 오늘은 $(Get-Date -Format 'yyyy-MM-dd dddd')이야. 질문하지 말고 끝까지 진행하고, 마지막에 국가별 개수만 짧게 보고해."
     $Allowed = "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash(python scripts/merge_week.py:*),Bash(py scripts/merge_week.py:*)"
 
-    # 웹에서 바뀐 내용(디자인, 영상 체크 결과)을 먼저 받아 오기
-    git pull --rebase --autostash
+    # GitHub(웹에서 고친 디자인·영상 체크 등)을 기준으로 맞추기
+    # 중간에 꼬인 상태가 있어도 정리하고 시작한다
+    cmd /c "git rebase --abort >nul 2>&1"
+    cmd /c "git merge --abort >nul 2>&1"
+    git fetch origin
+    git reset --hard origin/main
 
     Write-Host "== Claude Code 수집 시작: $(Get-Date)"
     & $Claude -p $Prompt --allowedTools $Allowed
@@ -31,9 +35,16 @@ try {
     $Changes = git status --porcelain
     if ($Changes) {
         git add -A
-        git commit -m "주간 트렌드 업데이트 $(Get-Date -Format 'yyyy-MM-dd')"
-        git pull --rebase
-        git push
+        git commit -m "트렌드 업데이트 $(Get-Date -Format 'yyyy-MM-dd HH:mm')"
+        git push origin main
+        if ($LASTEXITCODE -ne 0) {
+            # 그사이 웹에서 바뀐 게 있으면 받아서 다시 올리기
+            git fetch origin
+            git rebase origin/main
+            if ($LASTEXITCODE -ne 0) { cmd /c "git rebase --abort >nul 2>&1"; throw "GitHub 올리기 충돌. 데이터는 PC에 남아 있습니다." }
+            git push origin main
+            if ($LASTEXITCODE -ne 0) { throw "GitHub 올리기 실패" }
+        }
         Write-Host "== GitHub에 게시 완료"
     } else {
         Write-Host "== 바뀐 데이터가 없어 게시하지 않았습니다."
