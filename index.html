@@ -282,8 +282,10 @@
   </div></div>
 </footer>
 
-<script src="data/trends.js"></script>
-<script src="data/checks.js"></script>
+<script>
+  // 매번 최신 데이터를 받도록 캐시를 피해서 불러오기
+  (function(){var v=Date.now();document.write('<script src="data/trends.js?v='+v+'"><\/script><script src="data/checks.js?v='+v+'"><\/script>');})();
+</script>
 <script>
 const CATEGORIES=[["all","전체"],["meme","밈"],["challenge","챌린지"],["viral","바이럴"]];
 const CAT_COLOR={meme:"var(--meme)",challenge:"var(--challenge)",viral:"var(--viral)"};
