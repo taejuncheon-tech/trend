@@ -1,1 +1,28 @@
-{}
+{
+ "_token": {
+  "checked": "2026-12-24T16:00:09.575125+09:00",
+  "valid": true,
+  "expires_at": "never",
+  "publish_permission": true,
+  "accounts": [
+   "dol.and.mun",
+   "otenaclinic.cn",
+   "otenaclinic.en",
+   "otenaclinic.jp",
+   "otenaclinic.th",
+   "otenaclinic.tw",
+   "otenaclinic_en",
+   "otenaclinic_th",
+   "otenaclinic_tw",
+   "xenia.clinic",
+   "xenia_shinjuku",
+   "xenia_shinjuku_en",
+   "xenia_shinjuku_tw",
+   "xeniaclinic.global",
+   "xeniaclinic.th",
+   "xeniaclinic.tw",
+   "xeniaclinic_eng",
+   "xeniaclinic_jp"
+  ]
+ }
+}
