@@ -4,33 +4,42 @@ window.TRENDS = {
    "id": "2026-W52",
    "label": "2026년 12월 4주 (중간)",
    "date": "2026-12-23",
-   "collected_at": "2026-12-24T10:11:50+09:00",
+   "collected_at": "2026-12-24T11:32:00+09:00",
    "partial": true,
    "items": [
     {
      "id": "2026-W52-KR-01",
-     "category": "challenge",
+     "category": "meme",
      "country": "KR",
      "field": "general",
      "platforms": [
-      "reels"
+      "shorts"
      ],
-     "title": "핑클 '화이트' 챌린지 (Fin.K.L WHITE)",
-     "timing": "hurry",
-     "timing_note": "12/21 공개, 겨울 시즌송이라 연말까지",
+     "title": "안대 쓰고 정체 맞히기 (유병재 '뉘쇼' → 강형욱 '누구개' 패러디)",
+     "timing": "go",
+     "timing_note": "12/3 원본 예고, 12/22 패러디 622만",
      "metric": {
-      "text": "공개 약 15시간 만에 조회수 250만 회, 좋아요 7만 개",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 6,220,651 · 좋아요 62,453",
+      "source_type": "platform"
      },
-     "summary": "핑클 네 멤버가 빨간 체크 목도리를 하고 '화이트' 안무를 추는 짧은 영상을 공식 인스타그램에 올렸다. 여러 아이돌 그룹이 먼저 하던 챌린지에 원곡 가수가 직접 나서면서 화제가 됐다. 겨울 소품을 하고 여럿이 함께 포인트 안무를 추는 형식이다.",
+     "summary": "진행자가 안대를 쓰고 목소리와 단서만으로 상대의 정체를 맞히는 포맷이다. 유병재의 '뉘쇼'를 강형욱이 강아지 버전 '누구개'로 패러디한 쇼츠가 이번 주 크게 퍼졌다. 안대, 질문, 추리, 정체 공개 순서라 맞힐 대상만 바꾸면 된다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/RlvzylBDey0",
+       "platform": "shorts",
+       "creator": "강형욱의 보듬TV",
+       "views": "조회 6,220,651",
+       "note": "강아지 버전 패러디 (12/22)"
+      }
+     ],
      "sources": [
       {
-       "label": "톱스타뉴스 (2026-12-22)",
-       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306892"
+       "label": "인사이트 '누구개' (2026-12-18)",
+       "url": "https://www.insight.co.kr/news/586665"
       },
       {
-       "label": "스타뉴스 (2026-12-21)",
-       "url": "https://www.starnewskorea.com/star/2026/12/21/2026122120542785232"
+       "label": "인사이트 '뉘쇼' (2026-12-04)",
+       "url": "https://www.insight.co.kr/news/584863"
       }
      ]
     },
@@ -40,34 +49,68 @@ window.TRENDS = {
      "country": "KR",
      "field": "general",
      "platforms": [
-      "reels"
+      "shorts",
+      "tiktok"
      ],
-     "title": "서점 신년운세 (책 한 줄로 보는 2027년 운세)",
-     "timing": "go",
-     "timing_note": "12/23 '확산 중' 소개, 신년까지",
-     "summary": "서점에서 아무 책이나 골라 무작위로 펼친 한 줄을 2027년 운세로 읽는 놀이다. 새해를 앞두고 인스타그램에서 퍼지고 있다고 소개됐다. 책을 고르고, 펼치고, 문장을 공개하는 순서라 따라 하기 쉽다.",
+     "title": "아일릿 '체포하겠어' 챌린지 (ILLIT You're Under Arrest)",
+     "timing": "hurry",
+     "timing_note": "10월 시작, 12/20 방송 뒤 다시 화제",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 3,940,148 · 좋아요 76,044",
+      "source_type": "platform"
+     },
+     "summary": "아일릿 '체포하겠어'의 포인트 안무를 따라 추는 챌린지다. 10월에 시작됐지만 12월 20일 '냉장고를 부탁해'에서 장윤정이 멤버들과 함께 춘 뒤 관련 쇼츠가 다시 크게 퍼졌다. 여럿이 짧은 안무를 함께 추는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/Amd5zq8ZsW4",
+       "platform": "shorts",
+       "creator": "ILLIT",
+       "views": "조회 3,940,148",
+       "note": "'냉장고를 부탁해' 버전 (12/21)"
+      },
+      {
+       "url": "https://www.tiktok.com/@illit_official/video/7693766615405481223",
+       "platform": "tiktok",
+       "creator": "@illit_official",
+       "views": "",
+       "note": "공식 틱톡 영상 (10월)"
+      }
+     ],
      "sources": [
       {
-       "label": "캐릿 마이크로 트렌드 (2026-12-23)",
-       "url": "https://www.careet.net/MicroTrend"
+       "label": "헤럴드경제 (2026-12-20)",
+       "url": "https://biz.heraldcorp.com/article/10975286"
       }
      ]
     },
     {
      "id": "2026-W52-KR-03",
-     "category": "meme",
+     "category": "challenge",
      "country": "KR",
      "field": "general",
      "platforms": [
-      "other"
+      "reels"
      ],
-     "title": "더빙 게임 (역할 나눠 명장면 더빙하기)",
+     "title": "서점 신년운세 (책 한 줄로 뽑는 새해 운세)",
      "timing": "go",
-     "timing_note": "12/23 소개, 근거 약함",
-     "summary": "여럿이 배역을 나눠 애니메이션이나 영화 장면을 직접 더빙하는 놀이다. 유튜브에서 크리에이터들이 각자의 버전을 만들고 있다고 소개됐다. 원본 장면에 새 목소리를 입혀 웃음을 주는 형식이다.",
+     "timing_note": "12월 중순 릴스, 신년까지 활용 가능",
+     "metric": {
+      "text": "인스타그램 릴스 좋아요 13,671개 · 댓글 40개",
+      "source_type": "platform"
+     },
+     "summary": "책을 무작위로 뽑아 쪽수와 줄 번호를 고르고, 그 줄의 문장을 새해 운세로 읽는 놀이다. 새해를 앞두고 확산 중인 마이크로 트렌드로 소개됐다. 구역 고르기, 책 뽑기, 문장 공개 순서라 친구나 동료와 찍기 쉽다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhAKXqEzacs/",
+       "platform": "reels",
+       "creator": "@chlijinah",
+       "views": "",
+       "note": "운세 뽑는 순서를 설명한 릴스"
+      }
+     ],
      "sources": [
       {
-       "label": "캐릿 마이크로 트렌드 (2026-12-23)",
+       "label": "캐릿 마이크로 트렌드 (2026-12-22~24)",
        "url": "https://www.careet.net/MicroTrend"
       }
      ]
@@ -76,26 +119,66 @@ window.TRENDS = {
      "id": "2026-W52-KR-04",
      "category": "challenge",
      "country": "KR",
-     "field": "general",
+     "field": "beauty",
      "platforms": [
       "tiktok"
      ],
-     "title": "아일릿 '체포하겠어' 댄스 (ILLIT You're Under Arrest)",
+     "title": "\"나를 사랑하냐고 묻네\" 메이크업 전환 (She Say Do You Love Me Makeup Transition)",
      "timing": "hurry",
-     "timing_note": "10월 시작, 12/23 차트에서 다시 급증",
+     "timing_note": "주간 7→12명 상승, 규모 작아 근거 약함",
      "metric": {
-      "text": "틱톡 새 영상 하루 7.1K개, 최근 7일 대비 ▲563% (12/23 차트, 글로벌)",
+      "text": "최근 7일 크리에이터 12명(전주 7명), 글로벌 집계",
       "source_type": "article"
      },
-     "summary": "아일릿 '체포하겠어'에 맞춰 하늘 찌르기, 손가락 총, 무릎 들기, 호루라기 동작을 하는 댄스다. 10월에 나온 곡이지만 12월 23일 일간 차트에서 상승 단계로 다시 올라왔다. 세 명이 함께 추는 구성으로 소개된다.",
-     "sources": [
+     "summary": "편한 모습으로 시작해 박자에 맞춰 완성된 메이크업으로 바뀌는 전환 영상이다. 드레이크 노래를 섞은 음원에 립싱크한다. NCT 공식 틱톡 영상이 대표 예시로 꼽혔고, 해외 메이크업 크리에이터도 참여했다.",
+     "idea": "직원이 편한 차림에서 박자에 맞춰 근무 복장으로 바뀌는 전환 영상을 만들고, 마지막에 쥬베룩 상담 때 확인하는 항목을 자막으로 안내한다.",
+     "videos": [
       {
-       "label": "MakeTrend AI 일간 차트 (2026-12-23)",
-       "url": "https://maketrendai.com/tiktok-trends/2026-12-23"
+       "url": "https://www.tiktok.com/@camilapudim/video/7720774885374512390",
+       "platform": "tiktok",
+       "creator": "@camilapudim",
+       "views": "조회 1.2M",
+       "note": "해외 메이크업 크리에이터 버전"
       },
       {
-       "label": "MakeTrend AI 해설 (2026-11-15)",
-       "url": "https://maketrendai.com/blog/under-arrest-dance-trend"
+       "url": "https://www.tiktok.com/@official_nct/video/7720929417874115892",
+       "platform": "tiktok",
+       "creator": "@official_nct",
+       "views": "조회 521K",
+       "note": "한국 아이돌 버전"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Virlo (2026-12-23 업데이트)",
+       "url": "https://virlo.ai/trends/she-say-do-you-love-me-makeup-transition"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-KR-05",
+     "category": "viral",
+     "country": "KR",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "미녀의 특징이 된 '원숭이 귀' (요정귀·엘프귀)",
+     "timing": "over",
+     "timing_note": "귀 유행은 5월 이전 시작, 영상은 12/22",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,423,466 · 좋아요 11,456",
+      "source_type": "platform"
+     },
+     "summary": "옆으로 드러나는 귀가 요즘 미인의 특징으로 꼽힌다고 다룬 쇼츠다. 귀 테이프와 귀 필러가 함께 언급되며 이번 주 142만 회를 넘겼다. 외모 유행을 짧게 해설하는 형식인데, 유행 자체는 이미 몇 달 지났다.",
+     "idea": "유행을 권하는 대신 의료진이 귀 필러 상담 전에 확인할 점과 주의점을 짧게 답하는 Q&A 영상으로 만든다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/k-n8spPDl8g",
+       "platform": "shorts",
+       "creator": "패션탐정냥",
+       "views": "조회 1,423,466",
+       "note": "유행 해설 쇼츠 (12/22)"
       }
      ]
     },
@@ -105,22 +188,40 @@ window.TRENDS = {
      "country": "US",
      "field": "general",
      "platforms": [
-      "tiktok",
-      "reels"
+      "tiktok"
      ],
-     "title": "\"이 마을에서 나랑 내 친구들만 빼고\" 허스 밈 (In this town, everybody's easy except me and my bros)",
+     "title": "유니콘 치약 빛나는 입 효과 (Unicorn Toothpaste Glow Effect)",
      "timing": "go",
-     "timing_note": "이번 주 시작, 크리에이터 0→203명",
+     "timing_note": "12/13 시작, 주간 64→141명 증가",
      "metric": {
-      "text": "최근 7일 크리에이터 203명(전주 0명), 총 조회 8.9M",
+      "text": "최근 7일 크리에이터 141명(전주 64명, +120%), 글로벌 집계",
       "source_type": "article"
      },
-     "summary": "\"이 마을 사람은 다 그런데 나와 친구들만 예외\"라는 음성과 '허스' 구호에 맞춰 친구들 사진이나 영상을 넣는 밈이다. 지난주 소개한 '이 마을은 어떤 마을임?' 밈과 허스 사운드에서 나온 새 변형이다. 캡컷 템플릿으로 사진만 바꿔 만드는 경우가 많다.",
-     "continuing": true,
+     "summary": "립싱크하면 입안이 파스텔빛으로 환하게 빛나는 틱톡 필터 영상이다. 12월 중순에 시작돼 참여 크리에이터가 한 주 사이 두 배 넘게 늘었다. 필터 하나로 바로 찍을 수 있는 짧은 립싱크 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.tiktok.com/@itsbaba83.official/video/7719162879018126625",
+       "platform": "tiktok",
+       "creator": "@itsbaba83.official",
+       "views": "조회 9.5M",
+       "note": "조회수가 가장 높은 예시"
+      },
+      {
+       "url": "https://www.tiktok.com/@baileyhomer/video/7718925798001986829",
+       "platform": "tiktok",
+       "creator": "@baileyhomer",
+       "views": "조회 2.5M",
+       "note": "미국 크리에이터 (프로필에 SoCal 표기)"
+      }
+     ],
      "sources": [
       {
        "label": "Virlo (2026-12-24 업데이트)",
-       "url": "https://virlo.ai/trends/in-this-town-everybodys-easy-except-me-and"
+       "url": "https://virlo.ai/trends/unicorn-toothpaste-glow-effect"
+      },
+      {
+       "label": "Meme.com 해설 (2026-12-18)",
+       "url": "https://meme.com/memes/unicorn-toothpaste-glow-effect"
       }
      ]
     },
@@ -130,129 +231,78 @@ window.TRENDS = {
      "country": "US",
      "field": "general",
      "platforms": [
-      "tiktok",
-      "reels"
+      "tiktok"
      ],
-     "title": "유니콘 치약 빛나는 입 효과 (Unicorn Toothpaste Glow Effect)",
-     "timing": "go",
-     "timing_note": "주간 크리에이터 64→172명 증가",
+     "title": "둠스데이 인터뷰 \"Not Really\" 반응 밈 (Doomsday movie interview meme)",
+     "timing": "hurry",
+     "timing_note": "주간 245→312명, '정점' 표시",
      "metric": {
-      "text": "최근 7일 크리에이터 172명(전주 64명), 총 조회 84.5M",
+      "text": "최근 7일 크리에이터 312명(전주 245명, +27%), 글로벌 집계",
       "source_type": "article"
      },
-     "summary": "높은 음의 노래에 맞춰 립싱크하면 입안이 환하게 빛나는 필터 영상이다. 자막에 적는 브랜드나 맛을 바꿔 가며 변형한다. 필터 하나로 바로 찍을 수 있는 짧은 립싱크 형식이다.",
+     "summary": "영화 인터뷰 음성을 립싱크하며, 내가 푹 빠진 것에 남들은 시큰둥한 상황을 보여 주는 밈이다. 지난주에 이어 참여자가 늘었지만 정점 단계로 표시됐다. 자막으로 상황만 바꾸면 되는 짧은 립싱크 형식이다.",
+     "continuing": true,
+     "videos": [
+      {
+       "url": "https://www.tiktok.com/@selahmolden/video/7720057642781117727",
+       "platform": "tiktok",
+       "creator": "@selahmolden",
+       "views": "조회 3.1M",
+       "note": "조회수가 가장 높은 예시"
+      },
+      {
+       "url": "https://www.tiktok.com/@charlidamelio/video/7719353249165315342",
+       "platform": "tiktok",
+       "creator": "@charlidamelio",
+       "views": "조회 2.4M",
+       "note": "미국 크리에이터 버전"
+      }
+     ],
      "sources": [
       {
-       "label": "Virlo (2026-12-23 업데이트)",
-       "url": "https://virlo.ai/trends/unicorn-toothpaste-glow-effect"
+       "label": "Virlo (2026-12-24 업데이트)",
+       "url": "https://virlo.ai/trends/doomsday-movie-interview-meme"
       }
      ]
     },
     {
      "id": "2026-W52-US-03",
-     "category": "meme",
-     "country": "US",
-     "field": "general",
-     "platforms": [
-      "tiktok",
-      "reels"
-     ],
-     "title": "고죠 '허식 자' 보라색 구체 효과 (Gojo Hollow Purple)",
-     "timing": "go",
-     "timing_note": "주간 크리에이터 1→200명 급증",
-     "metric": {
-      "text": "최근 7일 크리에이터 200명(전주 1명), 총 조회 107.9M",
-      "source_type": "article"
-     },
-     "summary": "애니메이션 '주술회전' 고죠 사토루의 기술 대사를 립싱크하며 손에서 보라색 에너지 구체를 만드는 밈이다. 필터가 구체를 그려 주고, 필터 없이 비슷한 동작으로 변형하기도 한다. 대사와 효과가 터지는 순간을 맞추는 형식이다.",
-     "sources": [
-      {
-       "label": "Virlo (2026-12-23 업데이트)",
-       "url": "https://virlo.ai/trends/gojo-hollow-purple-imaginary-mass"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-US-04",
-     "category": "meme",
-     "country": "US",
-     "field": "general",
-     "platforms": [
-      "tiktok"
-     ],
-     "title": "둠스데이 인터뷰 \"Not Really\" 반응 밈 (Doomsday movie interview meme)",
-     "timing": "hurry",
-     "timing_note": "아직 늘지만 주간 목록은 '정점' 표시",
-     "metric": {
-      "text": "최근 7일 크리에이터 469명(전주 234명), 총 조회 222.7M",
-      "source_type": "article"
-     },
-     "summary": "로버트 다우니 주니어의 인터뷰 음성을 립싱크하며, 내가 푹 빠진 것에 남들은 시큰둥한 상황을 보여 주는 밈이다. 지난주에 이어 이번 주에도 참여 크리에이터가 늘었다. 자막으로 상황만 바꾸면 되는 짧은 립싱크 형식이다.",
-     "continuing": true,
-     "sources": [
-      {
-       "label": "Virlo (2026-12-23 업데이트)",
-       "url": "https://virlo.ai/trends/doomsday-movie-interview-meme"
-      },
-      {
-       "label": "Virlo 주간 목록 (2026-12-24 업데이트)",
-       "url": "https://virlo.ai/trends"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-US-05",
-     "category": "challenge",
-     "country": "US",
-     "field": "general",
-     "platforms": [
-      "tiktok"
-     ],
-     "title": "붐 클랩 색종이 터뜨리기 (Boom Clap Confetti)",
-     "timing": "hurry",
-     "timing_note": "9월 말 첫 포착, 12/23 차트 1위",
-     "metric": {
-      "text": "틱톡 새 영상 하루 109.9K개, 최근 7일 대비 ▲62% (12/23 차트 1위, 글로벌)",
-      "source_type": "article"
-     },
-     "summary": "찰리 XCX의 'Boom Clap'을 립싱크하다가 박자에 맞춰 색종이를 터뜨리는 영상이다. 9월 말부터 있던 포맷이지만 12월 23일 일간 차트 1위에 올랐다. 친구와 둘이 찍거나, 색종이가 제대로 터지지 않는 실패 장면으로 웃기기도 한다.",
-     "sources": [
-      {
-       "label": "MakeTrend AI 일간 차트 (2026-12-23)",
-       "url": "https://maketrendai.com/tiktok-trends/2026-12-23"
-      },
-      {
-       "label": "Virlo (2026-12-24 업데이트)",
-       "url": "https://virlo.ai/trends/boom-clap-confetti-pop"
-      },
-      {
-       "label": "Virlo 12월 목록 (2026-12-23 업데이트)",
-       "url": "https://virlo.ai/trends/2026-12"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-US-06",
      "category": "challenge",
      "country": "US",
      "field": "beauty",
      "platforms": [
-      "tiktok",
-      "reels"
+      "shorts",
+      "tiktok"
      ],
-     "title": "\"나를 사랑하냐고 묻네\" 메이크업 전환 (She Say Do You Love Me Makeup Transition)",
-     "timing": "hurry",
-     "timing_note": "주간 7→12명 상승, 규모 작아 근거 약함",
+     "title": "\"다들 날 얕보지\" 반전 메이크업 (Everyone Underestimates Me)",
+     "timing": "over",
+     "timing_note": "10월 핼러윈 유행, 두 달 넘게 지남",
      "metric": {
-      "text": "최근 7일 크리에이터 12명(전주 7명), 총 조회 28.3M",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 775,532 · 좋아요 4,914",
+      "source_type": "platform"
      },
-     "summary": "맨얼굴이나 편한 차림으로 시작해 박자에 맞춰 풀 메이크업으로 바뀌는 영상이다. 드레이크의 'God's Plan'과 'Love Me'를 섞은 음원을 립싱크한다. 참여 규모는 작지만 이번 주 소폭 늘었다.",
-     "idea": "편한 차림의 직원이 박자에 맞춰 상담 준비를 마친 모습으로 바뀌는 전환 영상으로 만들고, 마지막에 쥬베룩 상담에서 확인하는 항목을 자막으로 안내한다.",
+     "summary": "\"다들 나를 얕본다\"는 음성을 립싱크하다가 '부!' 하는 순간 강렬한 분장으로 바뀌는 전환 영상이다. 핼러윈 때 퍼진 포맷이지만 이번 주 올라온 쇼츠도 77만 회를 넘겼다. 손동작과 컷 전환을 맞추는 형식이다.",
+     "idea": "분장 대신 '선크림을 얕보면' 같은 자막으로 시작해, 전환 뒤 의료진이 올바른 사용 순서를 알려 주는 영상으로 바꾼다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/JA6kxkuEQ90",
+       "platform": "shorts",
+       "creator": "Wizzy Shorts",
+       "views": "조회 775,532",
+       "note": "이번 주 올라온 쇼츠 (12/22)"
+      },
+      {
+       "url": "https://www.tiktok.com/@nataliireynoldss/video/7695591150383680799",
+       "platform": "tiktok",
+       "creator": "@nataliireynoldss",
+       "views": "",
+       "note": "10월 유행 당시 예시"
+      }
+     ],
      "sources": [
       {
-       "label": "Virlo (2026-12-23 업데이트)",
-       "url": "https://virlo.ai/trends/she-say-do-you-love-me-makeup-transition"
+       "label": "Trends by Masterhooks",
+       "url": "https://www.trendsbymasterhooks.com/trends/everyone-underestimates-me-horror-makeup-reveal-trend"
       }
      ]
     },
@@ -262,204 +312,248 @@ window.TRENDS = {
      "country": "SG",
      "field": "general",
      "platforms": [
-      "tiktok"
+      "shorts"
      ],
-     "title": "머리에 큰 가방을 이고 휴대폰 보는 탐피니스 행인 (Tampines balancing bag)",
-     "timing": "over",
-     "timing_note": "일회성 목격 영상, 따라 만들기 어려움",
+     "title": "아이폰 대신 초콜릿을 고른 사람들 (They Picked Chocolate Over an iPhone?)",
+     "timing": "hurry",
+     "timing_note": "12/22 공개 744만, 확산 근거 약함",
      "metric": {
-      "text": "조회 117,000회 이상, 반응 12,300개",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 7,441,035 · 좋아요 96,793",
+      "source_type": "platform"
      },
-     "summary": "탐피니스 길가에서 큰 가방을 머리에 인 채 휴대폰을 보며 신호를 기다리는 사람을 찍은 영상이다. 흔들림 없는 균형 감각에 감탄하는 댓글이 달리며 화제가 됐다. 차 안에서 찍은 짧은 목격 영상이라 포맷으로 쓰기는 어렵다.",
-     "sources": [
+     "summary": "싱가포르 채널 AimRun이 올린 거리 인터뷰 쇼츠로, 초콜릿과 아이폰 중 무엇을 고르는지를 소재로 삼았다. 뜻밖의 선택을 앞세운 제목으로 공개 직후 744만 회를 넘겼다. 두 가지를 놓고 고르게 하는 구성이라 소재를 바꿔 응용할 수 있다.",
+     "videos": [
       {
-       "label": "Stomp (2026-12-22)",
-       "url": "https://www.stomp.sg/trending-now/power-woman-balancing-large-bag-her-head-while-scrolling-her-phone-tampines"
+       "url": "https://www.youtube.com/shorts/OVoY2wb7KJA",
+       "platform": "shorts",
+       "creator": "AimRun",
+       "views": "조회 7,441,035",
+       "note": "원본 (12/22)"
       }
      ]
     },
     {
      "id": "2026-W52-TH-01",
-     "category": "meme",
+     "category": "viral",
      "country": "TH",
-     "field": "general",
+     "field": "beauty",
      "platforms": [
-      "other"
+      "shorts"
      ],
-     "title": "유행어 '첵끌리여우' (เช็คเกลียว)",
+     "title": "공주가 공주 메이크업을 맡는 상황극 (Farida Beauty EP.12)",
      "timing": "hurry",
-     "timing_note": "2026년 말 유행어로 소개, 근거 약함",
+     "timing_note": "12/23 공개, 단일 영상이라 근거 약함",
      "metric": {
-      "text": "인게이지먼트 8,664,095회, 메시지 52,531건 (1/1~12/15 집계)",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 139,481",
+      "source_type": "platform"
      },
-     "summary": "한 배우의 인터뷰에 나온 '선을 넘는다'는 뜻의 표현(ปีนเกลียว)에서 나온 태국 유행어다. 상대의 배짱을 떠보거나 친구를 놀릴 때 농담으로 쓴다. 연말에 떠오른 말로 소개됐지만, 정해진 영상 형식은 확인되지 않았다.",
-     "sources": [
+     "summary": "공주가 자기 자신의 메이크업을 맡게 된다는 설정의 태국 뷰티 상황극 쇼츠다. 회차가 이어지는 연재물로, 이번 12화는 공개 직후 13만 회를 넘겼다. 제품을 이야기 속에 넣어 보여 주는 형식이다.",
+     "idea": "직원이 손님과 상담자 1인 2역을 맡는 연재 상황극으로, 소프웨이브 상담 때 자주 나오는 질문을 한 편에 하나씩 다룬다.",
+     "videos": [
       {
-       "label": "Marketing Oops / Wisesight (2026-12-21)",
-       "url": "https://www.marketingoops.com/news/biz-news/top-10-vocab-on-social-2569/"
-      },
-      {
-       "label": "The Standard (2026-12-22)",
-       "url": "https://thestandard.co/top-viral-slang-words-2026/"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-TH-02",
-     "category": "meme",
-     "country": "TH",
-     "field": "general",
-     "platforms": [
-      "other"
-     ],
-     "title": "'퓨즈 나갔다' 립싱크 밈 (สลิ้งแตก)",
-     "timing": "over",
-     "timing_note": "연간 결산 유행어, 시작 시점 불명·근거 약함",
-     "metric": {
-      "text": "인게이지먼트 28,634,461회, 메시지 149,651건 (1/1~12/15 집계)",
-      "source_type": "article"
-     },
-     "summary": "갑자기 화가 폭발하거나 자제력을 잃은 상태를 뜻하는 태국 유행어다. 바이럴 콘텐츠와 립싱크 영상, 밈으로 퍼졌고 12월 하순 발표된 올해의 유행어 목록에서 인게이지먼트 3위에 올랐다. 회사 일이나 짜증 나는 일이 겹친 상황을 과장해 보여 주는 식으로 쓴다.",
-     "sources": [
-      {
-       "label": "Marketing Oops / Wisesight (2026-12-21)",
-       "url": "https://www.marketingoops.com/news/biz-news/top-10-vocab-on-social-2569/"
-      },
-      {
-       "label": "The Standard (2026-12-22)",
-       "url": "https://thestandard.co/top-viral-slang-words-2026/"
+       "url": "https://www.youtube.com/shorts/5arUX8Y23dE",
+       "platform": "shorts",
+       "creator": "Farida Beauty",
+       "views": "조회 139,481",
+       "note": "12화 (12/23)"
       }
      ]
     },
     {
      "id": "2026-W52-JP-01",
-     "category": "challenge",
+     "category": "meme",
      "country": "JP",
      "field": "general",
      "platforms": [
+      "shorts",
       "tiktok"
      ],
-     "title": "에비단 'Yes! 도쿄' 댄스 (EBiDAN Yes！東京)",
-     "timing": "over",
-     "timing_note": "7월 공개 곡, 증가 여부 근거 약함",
-     "metric": {
-      "text": "최근 7일간 27개 계정이 음원 사용 (YoTrends 12/22 집계)",
-      "source_type": "article"
-     },
-     "summary": "EBiDAN의 15주년 곡 'Yes! 도쿄'에 맞춰 춤추는 영상이다. 야외에서 혼자 추는 버전부터 여럿이 줄지어 추는 버전, 어린이용 쉬운 안무 버전까지 있다. 혼자면 전신이, 여럿이면 대형이 보이게 찍는 것이 요령으로 소개됐다.",
-     "sources": [
-      {
-       "label": "FOMO² (2026-12-24)",
-       "url": "https://fomo-fomo.com/sns/trend/ebidan-yes-tokyo-tiktok-dance/"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-TW-01",
-     "category": "viral",
-     "country": "TW",
-     "field": "beauty",
-     "platforms": [
-      "other"
-     ],
-     "title": "복고풍 물결 머리띠 스타일링 (復古波浪髮箍)",
+     "title": "'덧없는 여자' 밈 (儚い女, ハ。─儚すぎる○○について─)",
      "timing": "hurry",
-     "timing_note": "해외는 여름 시작, 대만 화제는 근거 약함",
-     "summary": "헤일리 비버와 트와이스 모모 등이 착용한 물결 모양 머리띠를 저렴한 제품으로 따라 하는 스타일링이다. 대만에서는 Threads에서 화제라고 소개됐고, 드러그스토어 바오야(寶雅)의 39위안짜리 제품이 함께 언급됐다. 빗살이 바깥을 향하게 뒤집어 쓰고 정수리를 살짝 띄워 볼륨을 주는 요령을 보여 준다.",
-     "idea": "직원이 물결 머리띠로 머리를 넘기며 세안과 피부 상담 준비 순서를 보여 주고, 끝에 소프웨이브 상담 과정을 짧게 소개한다.",
-     "sources": [
+     "timing_note": "10월 시작, 이번 주도 123만 조회",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,230,397 · 좋아요 13,686",
+      "source_type": "platform"
+     },
+     "summary": "전혀 덧없지 않은 사람이 \"어딜 봐도 덧없잖아!\"라고 우기는 유튜버 아조(あぞ)의 영상에서 나온 밈이다. 10월에 크게 퍼졌고, 이번 주에도 '너무 덧없는 자제심', '너무 덧없는 소녀 마음' 같은 변형이 올라와 조회수를 모았다. '덧없는 ○○' 자리에 공감 소재를 넣는 형식이다.",
+     "videos": [
       {
-       "label": "TVBS 女人我最大 (2026-12-23)",
-       "url": "https://woman.tvbs.com.tw/beauty/69294"
+       "url": "https://www.youtube.com/shorts/S2XypLRAiRs",
+       "platform": "shorts",
+       "creator": "ミームの虫",
+       "views": "조회 1,230,397",
+       "note": "자제심 편 (12/21)"
       },
       {
-       "label": "ELLE India (2026-07-31)",
-       "url": "https://elle.in/trending/hailey-bieber-zigzag-headband-trend-12214518"
+       "url": "https://www.youtube.com/shorts/s1QMnYNiX5U",
+       "platform": "shorts",
+       "creator": "ミームの虫",
+       "views": "조회 493,653",
+       "note": "소녀 마음 편 (12/22)"
+      },
+      {
+       "url": "https://www.tiktok.com/@meme_no_mushi/video/7707836287645928724",
+       "platform": "tiktok",
+       "creator": "@meme_no_mushi",
+       "views": "",
+       "note": "'덧없는 여자' 편"
+      }
+     ],
+     "sources": [
+      {
+       "label": "zawatto 해설 (2026-10-14)",
+       "url": "https://zawatto.com/meme/hakanai-onna/"
+      },
+      {
+       "label": "FOMO² 해설 (2026-10-22)",
+       "url": "https://fomo-fomo.com/sns/trend/hakanai-onna-meme-2026/"
       }
      ]
     },
     {
-     "id": "2026-W52-TW-02",
-     "category": "meme",
-     "country": "TW",
-     "field": "general",
+     "id": "2026-W52-JP-02",
+     "category": "viral",
+     "country": "JP",
+     "field": "beauty",
      "platforms": [
-      "other"
+      "shorts"
      ],
-     "title": "ChatGPT 동물상 테스트 사진 (ChatGPT 動物系長相測驗)",
-     "timing": "go",
-     "timing_note": "12/23 기사에 '최근 화제', 근거 약함",
-     "summary": "셀카를 올리면 ChatGPT가 고양이상·여우상·수달상 등을 골라 닮은 동물과 함께 있는 화보를 만들어 주는 놀이다. 대만 매체가 최근 소셜에서 화제라며 복사해 쓸 수 있는 프롬프트를 소개했다. 결과 사진을 공유하는 형식이며, 얼굴 사진을 올리므로 개인정보에 주의해야 한다.",
+     "title": "네일 선생님의 겨울 공감 순위 (1位は冬のあるあるなアレ)",
+     "timing": "hurry",
+     "timing_note": "12/21 공개, 겨울 소재·근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 484,525 · 좋아요 7,526",
+      "source_type": "platform"
+     },
+     "summary": "네일 분야 크리에이터가 공감 소재를 순위로 풀고, 1위로 겨울에 흔한 일을 꼽는 쇼츠다. 계절 공감과 순위 공개가 맞물려 48만 회를 넘겼다. 전문가가 현장 이야기를 역순으로 공개하는 형식이다.",
+     "idea": "의료진이 '겨울 피부 상담에서 자주 듣는 말 TOP 3'를 역순으로 공개하고, 1위에서 보습 습관을 짧게 안내한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/3O4mH04Bai0",
+       "platform": "shorts",
+       "creator": "おかば先生",
+       "views": "조회 484,525",
+       "note": "원본 (12/21)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-JP-03",
+     "category": "challenge",
+     "country": "JP",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "아라시쿠로바네 분장 메이크업 (アラシクロバネ風メイク, 코비토즈칸)",
+     "timing": "over",
+     "timing_note": "2024년부터 있던 소재, 재확산 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 553,103 · 좋아요 12,311",
+      "source_type": "platform"
+     },
+     "summary": "그림책 '코비토즈칸'의 검은 날개 캐릭터를 메이크업으로 재현하는 영상이다. 2024년에도 화제였던 소재인데, 이번 주 처음 도전했다는 쇼츠가 55만 회를 넘겼다. 맨얼굴에서 캐릭터로 바뀌는 과정을 보여 주는 형식이다.",
+     "idea": "캐릭터 분장을 끝낸 뒤 진한 메이크업을 자극 적게 지우는 순서를 의료진이 보여 주는 클렌징 영상으로 바꾼다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/DkVYcOMPULA",
+       "platform": "shorts",
+       "creator": "みく",
+       "views": "조회 553,103",
+       "note": "첫 도전 영상 (12/21)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/c52oKOJu8oU",
+       "platform": "shorts",
+       "creator": "ももみぃふぁみりー",
+       "views": "",
+       "note": "가족이 함께한 분장 버전"
+      }
+     ],
      "sources": [
       {
-       "label": "udn 女子漾 (2026-12-23)",
-       "url": "https://woman.udn.com/woman/story/123164/9957048"
+       "label": "ねとらぼ (2024-11-22)",
+       "url": "https://nlab.itmedia.co.jp/cont/articles/3389672/"
       }
      ]
     },
     {
      "id": "2026-W52-AU-01",
-     "category": "viral",
+     "category": "challenge",
      "country": "AU",
      "field": "general",
      "platforms": [
-      "tiktok",
-      "reels"
+      "shorts",
+      "tiktok"
      ],
-     "title": "에이브릴 라빈 \"I'm With You\" 슬로모션 (호주 음원 1위)",
+     "title": "붐 클랩 색종이 터뜨리기 (Boom Clap Confetti)",
      "timing": "hurry",
-     "timing_note": "호주는 상승, 해외 포맷 지표는 감소",
+     "timing_note": "11월 확산, 이번 주 62→67명 소폭 증가",
      "metric": {
-      "text": "Tokchart 호주 1위 · 하루 영상 +33,850개 · 7일 증가율 +69.7%",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 11,089,647 · 좋아요 44,198",
+      "source_type": "platform"
      },
-     "summary": "에이브릴 라빈의 'I'm With You'에 맞춰 일상의 한순간을 슬로모션으로 보여 주는 영상이다. 지난주 미국 항목으로 소개했고, 이번 주에는 호주 틱톡 음원 차트 1위에 올랐다. 다만 해외 집계에서는 이 포맷을 올리는 크리에이터가 줄고 있어 서둘러야 한다.",
-     "continuing": true,
+     "summary": "찰리 XCX의 'Boom Clap'을 립싱크하다가 박자에 맞춰 색종이를 터뜨리는 영상이다. 미국 등에서 먼저 퍼졌고, 이번 주 호주 채널 Double Trouble Squad의 쇼츠가 1,108만 회를 넘겼다. 연말 축하 분위기에 맞는 짧은 립싱크 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/G_m_6JRjQ_k",
+       "platform": "shorts",
+       "creator": "Double Trouble Squad",
+       "views": "조회 11,089,647",
+       "note": "호주 채널 버전 (12/21)"
+      },
+      {
+       "url": "https://www.tiktok.com/@marianamiamorch/video/7720326531607760134",
+       "platform": "tiktok",
+       "creator": "@marianamiamorch",
+       "views": "조회 1.1M",
+       "note": "틱톡 예시"
+      },
+      {
+       "url": "https://www.tiktok.com/@nataliireynoldss/video/7708876969953250574",
+       "platform": "tiktok",
+       "creator": "@nataliireynoldss",
+       "views": "",
+       "note": "11월에 크게 퍼진 버전"
+      }
+     ],
      "sources": [
       {
-       "label": "Tokchart 호주 (2026-12-23)",
-       "url": "https://tokchart.com/tiktok-trending-songs/australia"
-      },
-      {
-       "label": "Virlo 주간 목록 (2026-12-24 업데이트)",
-       "url": "https://virlo.ai/trends"
-      },
-      {
-       "label": "New Engen Instagram Trends (2026-12-18 업데이트)",
-       "url": "https://newengen.com/insights/instagram-trends/"
+       "label": "Virlo (2026-12-24 업데이트)",
+       "url": "https://virlo.ai/trends/boom-clap-confetti-pop"
       }
      ]
     },
     {
      "id": "2026-W52-AU-02",
-     "category": "challenge",
+     "category": "meme",
      "country": "AU",
      "field": "general",
      "platforms": [
-      "tiktok"
+      "shorts"
      ],
-     "title": "DOD 듀오 댄스 (JT \"DOD\")",
+     "title": "'나 홀로 집에' 패러디 영상 (Home Alone)",
      "timing": "hurry",
-     "timing_note": "10월 말 확산, 음원은 정점 표시",
+     "timing_note": "크리스마스까지, 시즌 소재",
      "metric": {
-      "text": "Tokchart 호주 6위 · 하루 영상 +48,883개 · 7일 증가율 +58.0%",
-      "source_type": "article"
+      "text": "유튜브 쇼츠 조회 6,701,742 · 좋아요 42,194",
+      "source_type": "platform"
      },
-     "summary": "JT의 'DOD'에 맞춰 두 사람이 번갈아 춤추다가 나란히 서서 마무리하는 짧은 댄스다. 미국 중심으로 퍼졌고 이번 주 호주 음원 차트에서도 늘고 있다. 원곡 가사가 거칠어 병원 계정에 쓰려면 가사 확인이 필요하다.",
-     "sources": [
+     "summary": "크리스마스 영화 '나 홀로 집에'를 소재로 한 짧은 코미디 영상이다. 호주 채널은 비슷한 영상을 만들 수 있는 링크를 댓글로 안내하며 670만 회를 넘겼고, 미국에서도 '현실적인 나 홀로 집에' 쇼츠가 퍼졌다. 유명한 장면을 비트는 시즌 패러디 형식이다.",
+     "videos": [
       {
-       "label": "Tokchart 호주 (2026-12-23)",
-       "url": "https://tokchart.com/tiktok-trending-songs/australia"
+       "url": "https://www.youtube.com/shorts/ICjQ5SxoReY",
+       "platform": "shorts",
+       "creator": "Unknown Smug",
+       "views": "조회 6,759,581",
+       "note": "미국 버전 (12/21)"
       },
       {
-       "label": "SocialPilot (2026-12-15~25)",
-       "url": "https://www.socialpilot.co/blog/tiktok-trends"
-      },
-      {
-       "label": "MakeViral 해설 (2026-12-05)",
-       "url": "https://www.makeviral.ai/templates/dod-dance-ai-trend"
+       "url": "https://www.youtube.com/shorts/yGhTddWQDI0",
+       "platform": "shorts",
+       "creator": "Criptix",
+       "views": "조회 6,701,742",
+       "note": "호주 채널 버전 (12/22)"
       }
      ]
     }
