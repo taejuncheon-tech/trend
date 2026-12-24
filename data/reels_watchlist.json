@@ -25,13 +25,18 @@
   "sephorasg"
  ],
  "TH": [
-  "watsonsth"
+  "watsonsth",
+  "eveandboy",
+  "kaykai_ntch",
+  "pimrypie"
  ],
  "JP": [
   "watanabenaomi703",
   "m.akari27",
   "emiri_hemmi",
-  "misa_eto_official"
+  "misa_eto_official",
+  "loft_official",
+  "cosmekitchen"
  ],
  "TW": [
   "sephoratw"
@@ -45,27 +50,13 @@
   "KR": [],
   "US": [],
   "SG": [],
-  "TH": [
-   "eveandboy",
-   "beautrium",
-   "konvy_official",
-   "kaykai_ntch",
-   "pimrypie",
-   "bebe_dnt"
-  ],
+  "TH": [],
   "JP": [
-   "atcosme_official",
-   "loft_official",
-   "plaza_official",
-   "cosmekitchen"
+   "museroom0519",
+   "chan_maru7",
+   "haruka_used"
   ],
-  "TW": [
-   "watsonstw",
-   "poyabuy",
-   "cosmed.tw",
-   "sasa_taiwan",
-   "sephora_taiwan"
-  ],
+  "TW": [],
   "AU": []
  },
  "_failed": {
@@ -84,13 +75,23 @@
    "pansa_vos",
    "film_rachanun",
    "ohm_pawat",
-   "sephorathailand"
+   "sephorathailand",
+   "beautrium",
+   "konvy_official",
+   "bebe_dnt"
   ],
   "JP": [
-   "kemio0"
+   "kemio0",
+   "atcosme_official",
+   "plaza_official"
   ],
   "TW": [
-   "watsons_tw"
+   "watsons_tw",
+   "watsonstw",
+   "poyabuy",
+   "cosmed.tw",
+   "sasa_taiwan",
+   "sephora_taiwan"
   ],
   "AU": [
    "sephoraau",

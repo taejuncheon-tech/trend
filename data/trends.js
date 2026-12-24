@@ -4,7 +4,7 @@ window.TRENDS = {
    "id": "2026-W52",
    "label": "2026년 12월 4주 (중간)",
    "date": "2026-12-23",
-   "collected_at": "2026-12-24T11:32:00+09:00",
+   "collected_at": "2026-12-24T14:05:00+09:00",
    "partial": true,
    "items": [
     {
@@ -17,9 +17,9 @@ window.TRENDS = {
      ],
      "title": "안대 쓰고 정체 맞히기 (유병재 '뉘쇼' → 강형욱 '누구개' 패러디)",
      "timing": "go",
-     "timing_note": "12/3 원본 예고, 12/22 패러디 622만",
+     "timing_note": "12/3 원본 예고, 12/22 패러디 628만",
      "metric": {
-      "text": "유튜브 쇼츠 조회 6,220,651 · 좋아요 62,453",
+      "text": "유튜브 쇼츠 조회 6,288,514 · 좋아요 63,436",
       "source_type": "platform"
      },
      "summary": "진행자가 안대를 쓰고 목소리와 단서만으로 상대의 정체를 맞히는 포맷이다. 유병재의 '뉘쇼'를 강형욱이 강아지 버전 '누구개'로 패러디한 쇼츠가 이번 주 크게 퍼졌다. 안대, 질문, 추리, 정체 공개 순서라 맞힐 대상만 바꾸면 된다.",
@@ -28,7 +28,7 @@ window.TRENDS = {
        "url": "https://www.youtube.com/shorts/RlvzylBDey0",
        "platform": "shorts",
        "creator": "강형욱의 보듬TV",
-       "views": "조회 6,220,651",
+       "views": "조회 6,288,514",
        "note": "강아지 버전 패러디 (12/22)"
       }
      ],
@@ -56,7 +56,7 @@ window.TRENDS = {
      "timing": "hurry",
      "timing_note": "10월 시작, 12/20 방송 뒤 다시 화제",
      "metric": {
-      "text": "유튜브 쇼츠 조회 3,940,148 · 좋아요 76,044",
+      "text": "유튜브 쇼츠 조회 3,972,234 · 좋아요 76,888",
       "source_type": "platform"
      },
      "summary": "아일릿 '체포하겠어'의 포인트 안무를 따라 추는 챌린지다. 10월에 시작됐지만 12월 20일 '냉장고를 부탁해'에서 장윤정이 멤버들과 함께 춘 뒤 관련 쇼츠가 다시 크게 퍼졌다. 여럿이 짧은 안무를 함께 추는 형식이다.",
@@ -65,7 +65,7 @@ window.TRENDS = {
        "url": "https://www.youtube.com/shorts/Amd5zq8ZsW4",
        "platform": "shorts",
        "creator": "ILLIT",
-       "views": "조회 3,940,148",
+       "views": "조회 3,972,234",
        "note": "'냉장고를 부탁해' 버전 (12/21)"
       },
       {
@@ -117,6 +117,74 @@ window.TRENDS = {
     },
     {
      "id": "2026-W52-KR-04",
+     "category": "viral",
+     "country": "KR",
+     "field": "beauty",
+     "platforms": [
+      "reels"
+     ],
+     "title": "인생 첫 소개팅 메이크업 해주기 (레오제이)",
+     "timing": "go",
+     "timing_note": "12/22 공개, 평소의 5.4배·단일 영상",
+     "metric": {
+      "text": "인스타그램 릴스 조회 1,457,230 · 좋아요 58,129",
+      "source_type": "platform"
+     },
+     "summary": "메이크업 아티스트 레오제이가 '인생 첫 소개팅'을 주제로 메이크업을 해 주는 릴스다. 공개 이틀 만에 145만 회를 넘겨 계정 평소 조회수의 5배 이상 나왔다. 특별한 날을 앞둔 사람을 전문가가 도와주는 사연형 구성이다.",
+     "idea": "'인생 첫 피부과 상담'처럼 사연이 있는 직원이나 지인을 주인공으로, 상담에서 무엇을 묻고 확인하는지 따라가는 영상을 만든다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhQNNRsyuLv/",
+       "platform": "reels",
+       "creator": "@leojmakeup",
+       "views": "조회 1,457,230",
+       "note": "원본 (12/22)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-KR-05",
+     "category": "challenge",
+     "country": "KR",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "색깔만 보고 화장품 이름 맞히기",
+     "timing": "go",
+     "timing_note": "12/21~22 비슷한 쇼츠 3개, 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 95,532 · 좋아요 1,146",
+      "source_type": "platform"
+     },
+     "summary": "화장품의 색만 보고 어떤 제품인지 맞히는 퀴즈 쇼츠다. 같은 시기 해외에서도 립 제품 맞히기로 보이는 짧은 쇼츠가 448만 회, 86만 회를 기록했다. 보는 사람이 함께 답하게 만드는 참여형 형식이다.",
+     "idea": "제품명을 가리고 제형이나 색만 보여 준 뒤 '이건 세안제일까, 크림일까?'를 맞히게 하고, 의료진이 사용 순서를 설명한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/m9-6BU31fLU",
+       "platform": "shorts",
+       "creator": "쉐리 SHERRY",
+       "views": "조회 95,532",
+       "note": "한국 버전 (12/22)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/tvS_t8PQwWk",
+       "platform": "shorts",
+       "creator": "Thebeautyswatch",
+       "views": "조회 4,478,065",
+       "note": "해외 버전, 4문제 맞히기 (12/21)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/4Z0N9VdCT70",
+       "platform": "shorts",
+       "creator": "Glow with kay",
+       "views": "조회 864,737",
+       "note": "해외 버전, 립글로스 짝 맞추기 (12/21)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-KR-06",
      "category": "challenge",
      "country": "KR",
      "field": "beauty",
@@ -125,9 +193,9 @@ window.TRENDS = {
      ],
      "title": "\"나를 사랑하냐고 묻네\" 메이크업 전환 (She Say Do You Love Me Makeup Transition)",
      "timing": "hurry",
-     "timing_note": "주간 7→12명 상승, 규모 작아 근거 약함",
+     "timing_note": "주간 5→12명 상승, 규모 작아 근거 약함",
      "metric": {
-      "text": "최근 7일 크리에이터 12명(전주 7명), 글로벌 집계",
+      "text": "최근 7일 크리에이터 12명(전주 5명), 글로벌 집계",
       "source_type": "article"
      },
      "summary": "편한 모습으로 시작해 박자에 맞춰 완성된 메이크업으로 바뀌는 전환 영상이다. 드레이크 노래를 섞은 음원에 립싱크한다. NCT 공식 틱톡 영상이 대표 예시로 꼽혔고, 해외 메이크업 크리에이터도 참여했다.",
@@ -150,35 +218,8 @@ window.TRENDS = {
      ],
      "sources": [
       {
-       "label": "Virlo (2026-12-23 업데이트)",
+       "label": "Virlo (2026-12-24 업데이트)",
        "url": "https://virlo.ai/trends/she-say-do-you-love-me-makeup-transition"
-      }
-     ]
-    },
-    {
-     "id": "2026-W52-KR-05",
-     "category": "viral",
-     "country": "KR",
-     "field": "beauty",
-     "platforms": [
-      "shorts"
-     ],
-     "title": "미녀의 특징이 된 '원숭이 귀' (요정귀·엘프귀)",
-     "timing": "over",
-     "timing_note": "귀 유행은 5월 이전 시작, 영상은 12/22",
-     "metric": {
-      "text": "유튜브 쇼츠 조회 1,423,466 · 좋아요 11,456",
-      "source_type": "platform"
-     },
-     "summary": "옆으로 드러나는 귀가 요즘 미인의 특징으로 꼽힌다고 다룬 쇼츠다. 귀 테이프와 귀 필러가 함께 언급되며 이번 주 142만 회를 넘겼다. 외모 유행을 짧게 해설하는 형식인데, 유행 자체는 이미 몇 달 지났다.",
-     "idea": "유행을 권하는 대신 의료진이 귀 필러 상담 전에 확인할 점과 주의점을 짧게 답하는 Q&A 영상으로 만든다.",
-     "videos": [
-      {
-       "url": "https://www.youtube.com/shorts/k-n8spPDl8g",
-       "platform": "shorts",
-       "creator": "패션탐정냥",
-       "views": "조회 1,423,466",
-       "note": "유행 해설 쇼츠 (12/22)"
       }
      ]
     },
@@ -192,9 +233,9 @@ window.TRENDS = {
      ],
      "title": "유니콘 치약 빛나는 입 효과 (Unicorn Toothpaste Glow Effect)",
      "timing": "go",
-     "timing_note": "12/13 시작, 주간 64→141명 증가",
+     "timing_note": "12/13 시작, 주간 66→144명 증가",
      "metric": {
-      "text": "최근 7일 크리에이터 141명(전주 64명, +120%), 글로벌 집계",
+      "text": "최근 7일 크리에이터 144명(전주 66명), 글로벌 집계",
       "source_type": "article"
      },
      "summary": "립싱크하면 입안이 파스텔빛으로 환하게 빛나는 틱톡 필터 영상이다. 12월 중순에 시작돼 참여 크리에이터가 한 주 사이 두 배 넘게 늘었다. 필터 하나로 바로 찍을 수 있는 짧은 립싱크 형식이다.",
@@ -237,7 +278,7 @@ window.TRENDS = {
      "timing": "hurry",
      "timing_note": "주간 245→312명, '정점' 표시",
      "metric": {
-      "text": "최근 7일 크리에이터 312명(전주 245명, +27%), 글로벌 집계",
+      "text": "최근 7일 크리에이터 312명(전주 245명), 글로벌 집계",
       "source_type": "article"
      },
      "summary": "영화 인터뷰 음성을 립싱크하며, 내가 푹 빠진 것에 남들은 시큰둥한 상황을 보여 주는 밈이다. 지난주에 이어 참여자가 늘었지만 정점 단계로 표시됐다. 자막으로 상황만 바꾸면 되는 짧은 립싱크 형식이다.",
@@ -276,19 +317,19 @@ window.TRENDS = {
      ],
      "title": "\"다들 날 얕보지\" 반전 메이크업 (Everyone Underestimates Me)",
      "timing": "over",
-     "timing_note": "10월 핼러윈 유행, 두 달 넘게 지남",
+     "timing_note": "10월 핼러윈 유행, 두 달 가까이 지남",
      "metric": {
-      "text": "유튜브 쇼츠 조회 775,532 · 좋아요 4,914",
+      "text": "유튜브 쇼츠 조회 783,448 · 좋아요 4,946",
       "source_type": "platform"
      },
-     "summary": "\"다들 나를 얕본다\"는 음성을 립싱크하다가 '부!' 하는 순간 강렬한 분장으로 바뀌는 전환 영상이다. 핼러윈 때 퍼진 포맷이지만 이번 주 올라온 쇼츠도 77만 회를 넘겼다. 손동작과 컷 전환을 맞추는 형식이다.",
+     "summary": "\"다들 나를 얕본다\"는 음성을 립싱크하다가 '부!' 하는 순간 강렬한 분장으로 바뀌는 전환 영상이다. 핼러윈 때 퍼진 포맷이지만 이번 주 올라온 쇼츠도 78만 회를 넘겼다. 손동작과 컷 전환을 맞추는 형식이다.",
      "idea": "분장 대신 '선크림을 얕보면' 같은 자막으로 시작해, 전환 뒤 의료진이 올바른 사용 순서를 알려 주는 영상으로 바꾼다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/JA6kxkuEQ90",
        "platform": "shorts",
        "creator": "Wizzy Shorts",
-       "views": "조회 775,532",
+       "views": "조회 783,448",
        "note": "이번 주 올라온 쇼츠 (12/22)"
       },
       {
@@ -308,6 +349,85 @@ window.TRENDS = {
     },
     {
      "id": "2026-W52-SG-01",
+     "category": "challenge",
+     "country": "SG",
+     "field": "general",
+     "platforms": [
+      "tiktok"
+     ],
+     "title": "BTS × 아이쇼스피드 '훌리건' 댄스 (Hooligan, ARIRANG 싱가포르 공연)",
+     "timing": "hurry",
+     "timing_note": "12/22 공연 화제, 곡은 4월 발매",
+     "metric": {
+      "text": "틱톡 싱가포르 해시태그 #bts 1위 · 게시물 38,421 · 조회 56,584,424",
+      "source_type": "official"
+     },
+     "summary": "BTS 싱가포르 공연 마지막 날 스트리머 아이쇼스피드가 깜짝 등장한 뒤, 멤버 7명과 함께 '훌리건' 안무를 춘 짧은 영상이다. 공연 기간 싱가포르 틱톡 인기 해시태그 1~3위가 모두 BTS 관련이었다. 여럿이 짧은 포인트 안무를 맞춰 추는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.tiktok.com/@bts_official_bighit/video/7722373690322636084",
+       "platform": "tiktok",
+       "creator": "@bts_official_bighit",
+       "views": "",
+       "note": "함께 춘 공식 영상"
+      },
+      {
+       "url": "https://www.tiktok.com/@straitstimes/video/7722088698094914817",
+       "platform": "tiktok",
+       "creator": "@straitstimes",
+       "views": "",
+       "note": "싱가포르 언론의 공연 현장 영상"
+      }
+     ],
+     "sources": [
+      {
+       "label": "NDTV Sports 전재 (2026-12-23)",
+       "url": "https://kiosknews.app/article/7aa8ee4218281da5"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-SG-02",
+     "category": "challenge",
+     "country": "SG",
+     "field": "general",
+     "platforms": [
+      "reels"
+     ],
+     "title": "크리스마스 12일 룩 카운트다운 (day 9 out of 12)",
+     "timing": "hurry",
+     "timing_note": "크리스마스까지, 한 계정 연재라 근거 약함",
+     "metric": {
+      "text": "인스타그램 릴스 조회 405,918 · 좋아요 15,013",
+      "source_type": "platform"
+     },
+     "summary": "크리스마스를 앞두고 12일 동안 매일 다른 콘셉트의 룩을 하나씩 공개하는 연재 릴스다. 싱가포르 크리에이터 셰린이 와인 레드, 눈의 천사, 신데렐라 같은 주제로 올리고 있다. 회차 번호와 '어때요?'라는 질문으로 다음 편을 기다리게 하는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhP7m19Kp8Q/",
+       "platform": "reels",
+       "creator": "@sherrinn_",
+       "views": "조회 405,918",
+       "note": "9일차 와인 레드 (12/22)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhFTyBqqQU6/",
+       "platform": "reels",
+       "creator": "@sherrinn_",
+       "views": "조회 179,963",
+       "note": "7일차 눈의 천사 (12/18)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhSoYa9qfsy/",
+       "platform": "reels",
+       "creator": "@sherrinn_",
+       "views": "조회 113,770",
+       "note": "10일차 신데렐라 (12/23)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-SG-03",
      "category": "viral",
      "country": "SG",
      "field": "general",
@@ -344,17 +464,17 @@ window.TRENDS = {
      "timing": "hurry",
      "timing_note": "12/23 공개, 단일 영상이라 근거 약함",
      "metric": {
-      "text": "유튜브 쇼츠 조회 139,481",
+      "text": "유튜브 쇼츠 조회 143,157 · 좋아요 895",
       "source_type": "platform"
      },
-     "summary": "공주가 자기 자신의 메이크업을 맡게 된다는 설정의 태국 뷰티 상황극 쇼츠다. 회차가 이어지는 연재물로, 이번 12화는 공개 직후 13만 회를 넘겼다. 제품을 이야기 속에 넣어 보여 주는 형식이다.",
+     "summary": "공주가 자기 자신의 메이크업을 맡게 된다는 설정의 태국 뷰티 상황극 쇼츠다. 회차가 이어지는 연재물로, 이번 12화는 공개 직후 14만 회를 넘겼다. 제품을 이야기 속에 넣어 보여 주는 형식이다.",
      "idea": "직원이 손님과 상담자 1인 2역을 맡는 연재 상황극으로, 소프웨이브 상담 때 자주 나오는 질문을 한 편에 하나씩 다룬다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/5arUX8Y23dE",
        "platform": "shorts",
        "creator": "Farida Beauty",
-       "views": "조회 139,481",
+       "views": "조회 143,157",
        "note": "12화 (12/23)"
       }
      ]
@@ -370,9 +490,9 @@ window.TRENDS = {
      ],
      "title": "'덧없는 여자' 밈 (儚い女, ハ。─儚すぎる○○について─)",
      "timing": "hurry",
-     "timing_note": "10월 시작, 이번 주도 123만 조회",
+     "timing_note": "10월 시작, 이번 주도 125만 조회",
      "metric": {
-      "text": "유튜브 쇼츠 조회 1,230,397 · 좋아요 13,686",
+      "text": "유튜브 쇼츠 조회 1,250,606 · 좋아요 14,039",
       "source_type": "platform"
      },
      "summary": "전혀 덧없지 않은 사람이 \"어딜 봐도 덧없잖아!\"라고 우기는 유튜버 아조(あぞ)의 영상에서 나온 밈이다. 10월에 크게 퍼졌고, 이번 주에도 '너무 덧없는 자제심', '너무 덧없는 소녀 마음' 같은 변형이 올라와 조회수를 모았다. '덧없는 ○○' 자리에 공감 소재를 넣는 형식이다.",
@@ -381,14 +501,14 @@ window.TRENDS = {
        "url": "https://www.youtube.com/shorts/S2XypLRAiRs",
        "platform": "shorts",
        "creator": "ミームの虫",
-       "views": "조회 1,230,397",
+       "views": "조회 1,250,606",
        "note": "자제심 편 (12/21)"
       },
       {
        "url": "https://www.youtube.com/shorts/s1QMnYNiX5U",
        "platform": "shorts",
        "creator": "ミームの虫",
-       "views": "조회 493,653",
+       "views": "조회 496,855",
        "note": "소녀 마음 편 (12/22)"
       },
       {
@@ -422,23 +542,50 @@ window.TRENDS = {
      "timing": "hurry",
      "timing_note": "12/21 공개, 겨울 소재·근거 약함",
      "metric": {
-      "text": "유튜브 쇼츠 조회 484,525 · 좋아요 7,526",
+      "text": "유튜브 쇼츠 조회 493,520 · 좋아요 7,728",
       "source_type": "platform"
      },
-     "summary": "네일 분야 크리에이터가 공감 소재를 순위로 풀고, 1위로 겨울에 흔한 일을 꼽는 쇼츠다. 계절 공감과 순위 공개가 맞물려 48만 회를 넘겼다. 전문가가 현장 이야기를 역순으로 공개하는 형식이다.",
+     "summary": "네일 분야 크리에이터가 공감 소재를 순위로 풀고, 1위로 겨울에 흔한 일을 꼽는 쇼츠다. 계절 공감과 순위 공개가 맞물려 49만 회를 넘겼다. 전문가가 현장 이야기를 순위로 공개하는 형식이다.",
      "idea": "의료진이 '겨울 피부 상담에서 자주 듣는 말 TOP 3'를 역순으로 공개하고, 1위에서 보습 습관을 짧게 안내한다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/3O4mH04Bai0",
        "platform": "shorts",
        "creator": "おかば先生",
-       "views": "조회 484,525",
+       "views": "조회 493,520",
        "note": "원본 (12/21)"
       }
      ]
     },
     {
      "id": "2026-W52-JP-03",
+     "category": "viral",
+     "country": "JP",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "뷰티 덕후들의 5천 엔 이하 선물 교환회 (美容系オタクのプレゼント交換会)",
+     "timing": "hurry",
+     "timing_note": "12/23 공개, 연말까지·단일 영상",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 445,526 · 좋아요 13,845",
+      "source_type": "platform"
+     },
+     "summary": "뷰티 크리에이터들이 5천 엔 이하 예산으로 크리스마스 선물을 교환하는 쇼츠다. 뷰티 계정답지 않은 뜻밖의 선물이 나온다는 제목으로 하루 만에 44만 회를 넘겼다. 예산 제한, 선물 공개, 반응 순서라 팀 단위로 찍기 쉽다.",
+     "idea": "병원 직원들이 정해진 예산으로 겨울 보습템을 골라 교환하고, 각자 고른 이유를 한마디씩 말하는 영상으로 만든다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/oggus-hmtVE",
+       "platform": "shorts",
+       "creator": "Muse Room",
+       "views": "조회 445,526",
+       "note": "원본 (12/23)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-JP-04",
      "category": "challenge",
      "country": "JP",
      "field": "beauty",
@@ -449,17 +596,17 @@ window.TRENDS = {
      "timing": "over",
      "timing_note": "2024년부터 있던 소재, 재확산 근거 약함",
      "metric": {
-      "text": "유튜브 쇼츠 조회 553,103 · 좋아요 12,311",
+      "text": "유튜브 쇼츠 조회 560,905 · 좋아요 12,673",
       "source_type": "platform"
      },
-     "summary": "그림책 '코비토즈칸'의 검은 날개 캐릭터를 메이크업으로 재현하는 영상이다. 2024년에도 화제였던 소재인데, 이번 주 처음 도전했다는 쇼츠가 55만 회를 넘겼다. 맨얼굴에서 캐릭터로 바뀌는 과정을 보여 주는 형식이다.",
+     "summary": "그림책 '코비토즈칸'의 검은 날개 캐릭터를 메이크업으로 재현하는 영상이다. 2024년에도 화제였던 소재인데, 이번 주 처음 도전했다는 쇼츠가 56만 회를 넘겼다. 맨얼굴에서 캐릭터로 바뀌는 과정을 보여 주는 형식이다.",
      "idea": "캐릭터 분장을 끝낸 뒤 진한 메이크업을 자극 적게 지우는 순서를 의료진이 보여 주는 클렌징 영상으로 바꾼다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/DkVYcOMPULA",
        "platform": "shorts",
        "creator": "みく",
-       "views": "조회 553,103",
+       "views": "조회 560,905",
        "note": "첫 도전 영상 (12/21)"
       },
       {
@@ -488,18 +635,18 @@ window.TRENDS = {
      ],
      "title": "붐 클랩 색종이 터뜨리기 (Boom Clap Confetti)",
      "timing": "hurry",
-     "timing_note": "11월 확산, 이번 주 62→67명 소폭 증가",
+     "timing_note": "11월 확산, 이번 주 61→72명 증가",
      "metric": {
-      "text": "유튜브 쇼츠 조회 11,089,647 · 좋아요 44,198",
+      "text": "유튜브 쇼츠 조회 11,111,025 · 좋아요 44,333",
       "source_type": "platform"
      },
-     "summary": "찰리 XCX의 'Boom Clap'을 립싱크하다가 박자에 맞춰 색종이를 터뜨리는 영상이다. 미국 등에서 먼저 퍼졌고, 이번 주 호주 채널 Double Trouble Squad의 쇼츠가 1,108만 회를 넘겼다. 연말 축하 분위기에 맞는 짧은 립싱크 형식이다.",
+     "summary": "찰리 XCX의 'Boom Clap'을 립싱크하다가 박자에 맞춰 색종이를 터뜨리는 영상이다. 미국 등에서 먼저 퍼졌고, 이번 주 호주 채널 Double Trouble Squad의 쇼츠가 1,111만 회를 넘겼다. 연말 축하 분위기에 맞는 짧은 립싱크 형식이다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/G_m_6JRjQ_k",
        "platform": "shorts",
        "creator": "Double Trouble Squad",
-       "views": "조회 11,089,647",
+       "views": "조회 11,111,025",
        "note": "호주 채널 버전 (12/21)"
       },
       {
@@ -536,24 +683,51 @@ window.TRENDS = {
      "timing": "hurry",
      "timing_note": "크리스마스까지, 시즌 소재",
      "metric": {
-      "text": "유튜브 쇼츠 조회 6,701,742 · 좋아요 42,194",
+      "text": "유튜브 쇼츠 조회 6,752,979 · 좋아요 42,360",
       "source_type": "platform"
      },
-     "summary": "크리스마스 영화 '나 홀로 집에'를 소재로 한 짧은 코미디 영상이다. 호주 채널은 비슷한 영상을 만들 수 있는 링크를 댓글로 안내하며 670만 회를 넘겼고, 미국에서도 '현실적인 나 홀로 집에' 쇼츠가 퍼졌다. 유명한 장면을 비트는 시즌 패러디 형식이다.",
+     "summary": "크리스마스 영화 '나 홀로 집에'를 소재로 한 짧은 코미디 영상이다. 호주 채널은 비슷한 영상을 만들 수 있는 링크를 댓글로 안내하며 675만 회를 넘겼고, 미국에서도 '현실적인 나 홀로 집에' 쇼츠가 퍼졌다. 유명한 장면을 비트는 시즌 패러디 형식이다.",
      "videos": [
       {
        "url": "https://www.youtube.com/shorts/ICjQ5SxoReY",
        "platform": "shorts",
        "creator": "Unknown Smug",
-       "views": "조회 6,759,581",
+       "views": "조회 6,908,394",
        "note": "미국 버전 (12/21)"
       },
       {
        "url": "https://www.youtube.com/shorts/yGhTddWQDI0",
        "platform": "shorts",
        "creator": "Criptix",
-       "views": "조회 6,701,742",
+       "views": "조회 6,752,979",
        "note": "호주 채널 버전 (12/22)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-AU-03",
+     "category": "viral",
+     "country": "AU",
+     "field": "beauty",
+     "platforms": [
+      "reels"
+     ],
+     "title": "쌍절곤처럼 돌려 섞는 액체 화장품 팁 (Nun-chuck those liquids)",
+     "timing": "go",
+     "timing_note": "12/22 공개, 평소의 2.5배·근거 약함",
+     "metric": {
+      "text": "인스타그램 릴스 조회 67,875 · 좋아요 614",
+      "source_type": "platform"
+     },
+     "summary": "호주 메이크업 크리에이터 클로이 모렐로가 층이 나뉜 액체 화장품을 섞는 방법을 알려 주는 릴스다. 댓글에 따르면 양말에 넣고 돌리는 방법으로, 계정 평소 조회수의 약 2.5배가 나왔다. 엉뚱한 동작으로 시선을 끄는 짧은 생활 팁 형식이다.",
+     "idea": "'선크림, 흔들어 써야 할까?'처럼 제품 사용법 하나를 큰 동작으로 보여 주고 의료진이 올바른 사용법을 짧게 설명한다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhPp_i3AcYc/",
+       "platform": "reels",
+       "creator": "@chloemorello",
+       "views": "조회 67,875",
+       "note": "원본 (12/22)"
       }
      ]
     }
