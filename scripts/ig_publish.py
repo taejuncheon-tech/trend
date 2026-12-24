@@ -98,7 +98,8 @@ def main():
     url = os.environ.get("QUEUE_CSV_URL", "").strip()
     token = os.environ.get("META_USER_TOKEN", "").strip()
     if not url or not token:
-        sys.exit("QUEUE_CSV_URL 또는 META_USER_TOKEN 이 없습니다.")
+        print("아직 설정 전: QUEUE_CSV_URL 또는 META_USER_TOKEN 비밀값이 없어 건너뜁니다.")
+        return
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
     now = dt.datetime.now(KST)
     due = []
