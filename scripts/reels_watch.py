@@ -1,0 +1,145 @@
+"""관찰 목록(data/reels_watchlist.json)에 있는 인스타 계정들의 최근 릴스를 가져와
+평소보다 반응이 튄 릴스(최근 바이럴)를 골라 냅니다. Instagram Graph API의 Business Discovery를 씁니다.
+
+사용법:  python scripts/reels_watch.py [최근 며칠: 기본 14]
+필요:    PC 사용자 환경 변수 META_USER_TOKEN (Graph API 탐색기에서 연장한 사용자 토큰)
+         처음 실행할 때 이 토큰으로 '만료 없는 페이지 토큰'을 받아 config/meta_page_token.json에 저장하고,
+         이후에는 그 토큰을 씁니다(config/ 폴더는 GitHub에 올라가지 않음).
+결과:    data/raw/reels_<오늘날짜>.json
+
+판정: 계정의 최근 릴스 조회수 중앙값 대비 몇 배인지(boost)를 계산합니다.
+      boost 2.5 이상이면 viral 후보로 표시합니다. 비즈니스·크리에이터 계정만 조회할 수 있습니다.
+"""
+import datetime as dt
+import json
+import os
+import statistics
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+ROOT = Path(__file__).resolve().parent.parent
+WATCHLIST = ROOT / "data" / "reels_watchlist.json"
+CACHE = ROOT / "config" / "meta_page_token.json"
+OUT_DIR = ROOT / "data" / "raw"
+GRAPH = "https://graph.facebook.com/v27.0/"
+IG_USER_ID = os.environ.get("META_IG_USER_ID", "17841480796594356")  # 조회에 쓰는 우리 계정(otenaclinic_th)
+VIRAL_BOOST = 2.5
+
+
+def env(name):
+    v = os.environ.get(name, "").strip()
+    if not v and os.name == "nt":
+        try:
+            import winreg
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as h:
+                v = str(winreg.QueryValueEx(h, name)[0]).strip()
+        except OSError:
+            v = ""
+    return v
+
+
+def get(path, token, **params):
+    params["access_token"] = token
+    url = GRAPH + path + "?" + urllib.parse.urlencode(params, safe="(){},.")
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            err = json.load(e).get("error", {})
+        except Exception:
+            err = {"message": str(e)}
+        return {"error": err}
+
+
+def page_token():
+    if CACHE.exists():
+        tok = json.loads(CACHE.read_text(encoding="utf-8")).get("token")
+        if tok:
+            return tok
+    user = env("META_USER_TOKEN")
+    if not user:
+        print("META_USER_TOKEN이 없습니다. README의 '인스타 토큰 저장'을 보세요.")
+        sys.exit(2)
+    res = get("me/accounts", user, fields="name,access_token,instagram_business_account{id}", limit=100)
+    if "error" in res:
+        print("토큰 오류:", res["error"].get("message"))
+        sys.exit(2)
+    for p in res.get("data", []):
+        if (p.get("instagram_business_account") or {}).get("id") == IG_USER_ID:
+            CACHE.parent.mkdir(parents=True, exist_ok=True)
+            CACHE.write_text(json.dumps({"page": p.get("name"), "token": p["access_token"]}), encoding="utf-8")
+            print(f"페이지 토큰 저장 완료 ({p.get('name')})")
+            return p["access_token"]
+    print("우리 인스타 계정과 연결된 페이지를 찾지 못했습니다.")
+    sys.exit(2)
+
+
+def fetch(username, token):
+    fields = ("business_discovery.username(%s){username,followers_count,media_count,"
+              "media.limit(25){media_product_type,like_count,comments_count,view_count,permalink,timestamp,caption}}" % username)
+    res = get(IG_USER_ID, token, fields=fields)
+    if "error" in res:
+        return None, res["error"].get("message", "오류")
+    return res.get("business_discovery", {}), None
+
+
+def main():
+    days = int(sys.argv[1]) if len(sys.argv) > 1 else 14
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    watch = json.loads(WATCHLIST.read_text(encoding="utf-8"))
+    token = page_token()
+    out = {"collected_at": dt.datetime.now().isoformat(timespec="minutes"), "days": days,
+           "countries": {}, "failed": []}
+    for country, users in watch.items():
+        if country.startswith("_"):
+            continue
+        reels = []
+        for u in users:
+            u = u.lstrip("@").strip()
+            if not u:
+                continue
+            acct, err = fetch(u, token)
+            time.sleep(0.4)
+            if err:
+                out["failed"].append({"country": country, "username": u, "error": err[:120]})
+                continue
+            media = [m for m in (acct.get("media") or {}).get("data", []) if m.get("media_product_type") == "REELS"]
+            views = [m.get("view_count") or 0 for m in media if m.get("view_count")]
+            med = statistics.median(views) if views else 0
+            for m in media:
+                ts = dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
+                if ts < since:
+                    continue
+                v = m.get("view_count") or 0
+                boost = round(v / med, 2) if med else None
+                reels.append({
+                    "url": m.get("permalink"), "creator": "@" + acct.get("username", u),
+                    "followers": acct.get("followers_count"), "posted": m["timestamp"][:10],
+                    "views": v, "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                    "account_median_views": med, "boost": boost,
+                    "viral": bool(boost and boost >= VIRAL_BOOST),
+                    "caption": (m.get("caption") or "")[:300],
+                })
+        reels.sort(key=lambda r: ((r["boost"] or 0), r["views"]), reverse=True)
+        out["countries"][country] = reels
+        print(f"{country}: 최근 {days}일 릴스 {len(reels)}개, 바이럴 후보 {sum(r['viral'] for r in reels)}개")
+    if out["failed"]:
+        print(f"조회 실패 {len(out['failed'])}개 계정(개인 계정이거나 아이디 오류) — 결과 파일의 failed 참고")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    path = OUT_DIR / f"reels_{dt.date.today().isoformat()}.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"저장: {path.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()
