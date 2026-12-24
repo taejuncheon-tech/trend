@@ -1,0 +1,292 @@
+{
+  "id": "2026-W52",
+  "label": "2026년 12월 4주 (중간)",
+  "date": "2026-12-23",
+  "collected_at": "2026-12-24T10:11:50+09:00",
+  "partial": true,
+  "items": [
+    {
+      "id": "2026-W52-KR-01",
+      "category": "challenge",
+      "country": "KR",
+      "field": "general",
+      "platforms": ["reels"],
+      "title": "핑클 '화이트' 챌린지 (Fin.K.L WHITE)",
+      "timing": "hurry",
+      "timing_note": "12/21 공개, 겨울 시즌송이라 연말까지",
+      "metric": { "text": "공개 약 15시간 만에 조회수 250만 회, 좋아요 7만 개", "source_type": "article" },
+      "summary": "핑클 네 멤버가 빨간 체크 목도리를 하고 '화이트' 안무를 추는 짧은 영상을 공식 인스타그램에 올렸다. 여러 아이돌 그룹이 먼저 하던 챌린지에 원곡 가수가 직접 나서면서 화제가 됐다. 겨울 소품을 하고 여럿이 함께 포인트 안무를 추는 형식이다.",
+      "sources": [
+        { "label": "톱스타뉴스 (2026-12-22)", "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306892" },
+        { "label": "스타뉴스 (2026-12-21)", "url": "https://www.starnewskorea.com/star/2026/12/21/2026122120542785232" }
+      ]
+    },
+    {
+      "id": "2026-W52-KR-02",
+      "category": "challenge",
+      "country": "KR",
+      "field": "general",
+      "platforms": ["reels"],
+      "title": "서점 신년운세 (책 한 줄로 보는 2027년 운세)",
+      "timing": "go",
+      "timing_note": "12/23 '확산 중' 소개, 신년까지",
+      "summary": "서점에서 아무 책이나 골라 무작위로 펼친 한 줄을 2027년 운세로 읽는 놀이다. 새해를 앞두고 인스타그램에서 퍼지고 있다고 소개됐다. 책을 고르고, 펼치고, 문장을 공개하는 순서라 따라 하기 쉽다.",
+      "sources": [
+        { "label": "캐릿 마이크로 트렌드 (2026-12-23)", "url": "https://www.careet.net/MicroTrend" }
+      ]
+    },
+    {
+      "id": "2026-W52-KR-03",
+      "category": "meme",
+      "country": "KR",
+      "field": "general",
+      "platforms": ["other"],
+      "title": "더빙 게임 (역할 나눠 명장면 더빙하기)",
+      "timing": "go",
+      "timing_note": "12/23 소개, 근거 약함",
+      "summary": "여럿이 배역을 나눠 애니메이션이나 영화 장면을 직접 더빙하는 놀이다. 유튜브에서 크리에이터들이 각자의 버전을 만들고 있다고 소개됐다. 원본 장면에 새 목소리를 입혀 웃음을 주는 형식이다.",
+      "sources": [
+        { "label": "캐릿 마이크로 트렌드 (2026-12-23)", "url": "https://www.careet.net/MicroTrend" }
+      ]
+    },
+    {
+      "id": "2026-W52-KR-04",
+      "category": "challenge",
+      "country": "KR",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "아일릿 '체포하겠어' 댄스 (ILLIT You're Under Arrest)",
+      "timing": "hurry",
+      "timing_note": "10월 시작, 12/23 차트에서 다시 급증",
+      "metric": { "text": "틱톡 새 영상 하루 7.1K개, 최근 7일 대비 ▲563% (12/23 차트, 글로벌)", "source_type": "article" },
+      "summary": "아일릿 '체포하겠어'에 맞춰 하늘 찌르기, 손가락 총, 무릎 들기, 호루라기 동작을 하는 댄스다. 10월에 나온 곡이지만 12월 23일 일간 차트에서 상승 단계로 다시 올라왔다. 세 명이 함께 추는 구성으로 소개된다.",
+      "sources": [
+        { "label": "MakeTrend AI 일간 차트 (2026-12-23)", "url": "https://maketrendai.com/tiktok-trends/2026-12-23" },
+        { "label": "MakeTrend AI 해설 (2026-11-15)", "url": "https://maketrendai.com/blog/under-arrest-dance-trend" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-01",
+      "category": "meme",
+      "country": "US",
+      "field": "general",
+      "platforms": ["tiktok", "reels"],
+      "title": "\"이 마을에서 나랑 내 친구들만 빼고\" 허스 밈 (In this town, everybody's easy except me and my bros)",
+      "timing": "go",
+      "timing_note": "이번 주 시작, 크리에이터 0→203명",
+      "metric": { "text": "최근 7일 크리에이터 203명(전주 0명), 총 조회 8.9M", "source_type": "article" },
+      "summary": "\"이 마을 사람은 다 그런데 나와 친구들만 예외\"라는 음성과 '허스' 구호에 맞춰 친구들 사진이나 영상을 넣는 밈이다. 지난주 소개한 '이 마을은 어떤 마을임?' 밈과 허스 사운드에서 나온 새 변형이다. 캡컷 템플릿으로 사진만 바꿔 만드는 경우가 많다.",
+      "continuing": true,
+      "sources": [
+        { "label": "Virlo (2026-12-24 업데이트)", "url": "https://virlo.ai/trends/in-this-town-everybodys-easy-except-me-and" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-02",
+      "category": "meme",
+      "country": "US",
+      "field": "general",
+      "platforms": ["tiktok", "reels"],
+      "title": "유니콘 치약 빛나는 입 효과 (Unicorn Toothpaste Glow Effect)",
+      "timing": "go",
+      "timing_note": "주간 크리에이터 64→172명 증가",
+      "metric": { "text": "최근 7일 크리에이터 172명(전주 64명), 총 조회 84.5M", "source_type": "article" },
+      "summary": "높은 음의 노래에 맞춰 립싱크하면 입안이 환하게 빛나는 필터 영상이다. 자막에 적는 브랜드나 맛을 바꿔 가며 변형한다. 필터 하나로 바로 찍을 수 있는 짧은 립싱크 형식이다.",
+      "sources": [
+        { "label": "Virlo (2026-12-23 업데이트)", "url": "https://virlo.ai/trends/unicorn-toothpaste-glow-effect" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-03",
+      "category": "meme",
+      "country": "US",
+      "field": "general",
+      "platforms": ["tiktok", "reels"],
+      "title": "고죠 '허식 자' 보라색 구체 효과 (Gojo Hollow Purple)",
+      "timing": "go",
+      "timing_note": "주간 크리에이터 1→200명 급증",
+      "metric": { "text": "최근 7일 크리에이터 200명(전주 1명), 총 조회 107.9M", "source_type": "article" },
+      "summary": "애니메이션 '주술회전' 고죠 사토루의 기술 대사를 립싱크하며 손에서 보라색 에너지 구체를 만드는 밈이다. 필터가 구체를 그려 주고, 필터 없이 비슷한 동작으로 변형하기도 한다. 대사와 효과가 터지는 순간을 맞추는 형식이다.",
+      "sources": [
+        { "label": "Virlo (2026-12-23 업데이트)", "url": "https://virlo.ai/trends/gojo-hollow-purple-imaginary-mass" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-04",
+      "category": "meme",
+      "country": "US",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "둠스데이 인터뷰 \"Not Really\" 반응 밈 (Doomsday movie interview meme)",
+      "timing": "hurry",
+      "timing_note": "아직 늘지만 주간 목록은 '정점' 표시",
+      "metric": { "text": "최근 7일 크리에이터 469명(전주 234명), 총 조회 222.7M", "source_type": "article" },
+      "summary": "로버트 다우니 주니어의 인터뷰 음성을 립싱크하며, 내가 푹 빠진 것에 남들은 시큰둥한 상황을 보여 주는 밈이다. 지난주에 이어 이번 주에도 참여 크리에이터가 늘었다. 자막으로 상황만 바꾸면 되는 짧은 립싱크 형식이다.",
+      "continuing": true,
+      "sources": [
+        { "label": "Virlo (2026-12-23 업데이트)", "url": "https://virlo.ai/trends/doomsday-movie-interview-meme" },
+        { "label": "Virlo 주간 목록 (2026-12-24 업데이트)", "url": "https://virlo.ai/trends" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-05",
+      "category": "challenge",
+      "country": "US",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "붐 클랩 색종이 터뜨리기 (Boom Clap Confetti)",
+      "timing": "hurry",
+      "timing_note": "9월 말 첫 포착, 12/23 차트 1위",
+      "metric": { "text": "틱톡 새 영상 하루 109.9K개, 최근 7일 대비 ▲62% (12/23 차트 1위, 글로벌)", "source_type": "article" },
+      "summary": "찰리 XCX의 'Boom Clap'을 립싱크하다가 박자에 맞춰 색종이를 터뜨리는 영상이다. 9월 말부터 있던 포맷이지만 12월 23일 일간 차트 1위에 올랐다. 친구와 둘이 찍거나, 색종이가 제대로 터지지 않는 실패 장면으로 웃기기도 한다.",
+      "sources": [
+        { "label": "MakeTrend AI 일간 차트 (2026-12-23)", "url": "https://maketrendai.com/tiktok-trends/2026-12-23" },
+        { "label": "Virlo (2026-12-24 업데이트)", "url": "https://virlo.ai/trends/boom-clap-confetti-pop" },
+        { "label": "Virlo 12월 목록 (2026-12-23 업데이트)", "url": "https://virlo.ai/trends/2026-12" }
+      ]
+    },
+    {
+      "id": "2026-W52-US-06",
+      "category": "challenge",
+      "country": "US",
+      "field": "beauty",
+      "platforms": ["tiktok", "reels"],
+      "title": "\"나를 사랑하냐고 묻네\" 메이크업 전환 (She Say Do You Love Me Makeup Transition)",
+      "timing": "hurry",
+      "timing_note": "주간 7→12명 상승, 규모 작아 근거 약함",
+      "metric": { "text": "최근 7일 크리에이터 12명(전주 7명), 총 조회 28.3M", "source_type": "article" },
+      "summary": "맨얼굴이나 편한 차림으로 시작해 박자에 맞춰 풀 메이크업으로 바뀌는 영상이다. 드레이크의 'God's Plan'과 'Love Me'를 섞은 음원을 립싱크한다. 참여 규모는 작지만 이번 주 소폭 늘었다.",
+      "idea": "편한 차림의 직원이 박자에 맞춰 상담 준비를 마친 모습으로 바뀌는 전환 영상으로 만들고, 마지막에 쥬베룩 상담에서 확인하는 항목을 자막으로 안내한다.",
+      "sources": [
+        { "label": "Virlo (2026-12-23 업데이트)", "url": "https://virlo.ai/trends/she-say-do-you-love-me-makeup-transition" }
+      ]
+    },
+    {
+      "id": "2026-W52-SG-01",
+      "category": "viral",
+      "country": "SG",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "머리에 큰 가방을 이고 휴대폰 보는 탐피니스 행인 (Tampines balancing bag)",
+      "timing": "over",
+      "timing_note": "일회성 목격 영상, 따라 만들기 어려움",
+      "metric": { "text": "조회 117,000회 이상, 반응 12,300개", "source_type": "article" },
+      "summary": "탐피니스 길가에서 큰 가방을 머리에 인 채 휴대폰을 보며 신호를 기다리는 사람을 찍은 영상이다. 흔들림 없는 균형 감각에 감탄하는 댓글이 달리며 화제가 됐다. 차 안에서 찍은 짧은 목격 영상이라 포맷으로 쓰기는 어렵다.",
+      "sources": [
+        { "label": "Stomp (2026-12-22)", "url": "https://www.stomp.sg/trending-now/power-woman-balancing-large-bag-her-head-while-scrolling-her-phone-tampines" }
+      ]
+    },
+    {
+      "id": "2026-W52-TH-01",
+      "category": "meme",
+      "country": "TH",
+      "field": "general",
+      "platforms": ["other"],
+      "title": "유행어 '첵끌리여우' (เช็คเกลียว)",
+      "timing": "hurry",
+      "timing_note": "2026년 말 유행어로 소개, 근거 약함",
+      "metric": { "text": "인게이지먼트 8,664,095회, 메시지 52,531건 (1/1~12/15 집계)", "source_type": "article" },
+      "summary": "한 배우의 인터뷰에 나온 '선을 넘는다'는 뜻의 표현(ปีนเกลียว)에서 나온 태국 유행어다. 상대의 배짱을 떠보거나 친구를 놀릴 때 농담으로 쓴다. 연말에 떠오른 말로 소개됐지만, 정해진 영상 형식은 확인되지 않았다.",
+      "sources": [
+        { "label": "Marketing Oops / Wisesight (2026-12-21)", "url": "https://www.marketingoops.com/news/biz-news/top-10-vocab-on-social-2569/" },
+        { "label": "The Standard (2026-12-22)", "url": "https://thestandard.co/top-viral-slang-words-2026/" }
+      ]
+    },
+    {
+      "id": "2026-W52-TH-02",
+      "category": "meme",
+      "country": "TH",
+      "field": "general",
+      "platforms": ["other"],
+      "title": "'퓨즈 나갔다' 립싱크 밈 (สลิ้งแตก)",
+      "timing": "over",
+      "timing_note": "연간 결산 유행어, 시작 시점 불명·근거 약함",
+      "metric": { "text": "인게이지먼트 28,634,461회, 메시지 149,651건 (1/1~12/15 집계)", "source_type": "article" },
+      "summary": "갑자기 화가 폭발하거나 자제력을 잃은 상태를 뜻하는 태국 유행어다. 바이럴 콘텐츠와 립싱크 영상, 밈으로 퍼졌고 12월 하순 발표된 올해의 유행어 목록에서 인게이지먼트 3위에 올랐다. 회사 일이나 짜증 나는 일이 겹친 상황을 과장해 보여 주는 식으로 쓴다.",
+      "sources": [
+        { "label": "Marketing Oops / Wisesight (2026-12-21)", "url": "https://www.marketingoops.com/news/biz-news/top-10-vocab-on-social-2569/" },
+        { "label": "The Standard (2026-12-22)", "url": "https://thestandard.co/top-viral-slang-words-2026/" }
+      ]
+    },
+    {
+      "id": "2026-W52-JP-01",
+      "category": "challenge",
+      "country": "JP",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "에비단 'Yes! 도쿄' 댄스 (EBiDAN Yes！東京)",
+      "timing": "over",
+      "timing_note": "7월 공개 곡, 증가 여부 근거 약함",
+      "metric": { "text": "최근 7일간 27개 계정이 음원 사용 (YoTrends 12/22 집계)", "source_type": "article" },
+      "summary": "EBiDAN의 15주년 곡 'Yes! 도쿄'에 맞춰 춤추는 영상이다. 야외에서 혼자 추는 버전부터 여럿이 줄지어 추는 버전, 어린이용 쉬운 안무 버전까지 있다. 혼자면 전신이, 여럿이면 대형이 보이게 찍는 것이 요령으로 소개됐다.",
+      "sources": [
+        { "label": "FOMO² (2026-12-24)", "url": "https://fomo-fomo.com/sns/trend/ebidan-yes-tokyo-tiktok-dance/" }
+      ]
+    },
+    {
+      "id": "2026-W52-TW-01",
+      "category": "viral",
+      "country": "TW",
+      "field": "beauty",
+      "platforms": ["other"],
+      "title": "복고풍 물결 머리띠 스타일링 (復古波浪髮箍)",
+      "timing": "hurry",
+      "timing_note": "해외는 여름 시작, 대만 화제는 근거 약함",
+      "summary": "헤일리 비버와 트와이스 모모 등이 착용한 물결 모양 머리띠를 저렴한 제품으로 따라 하는 스타일링이다. 대만에서는 Threads에서 화제라고 소개됐고, 드러그스토어 바오야(寶雅)의 39위안짜리 제품이 함께 언급됐다. 빗살이 바깥을 향하게 뒤집어 쓰고 정수리를 살짝 띄워 볼륨을 주는 요령을 보여 준다.",
+      "idea": "직원이 물결 머리띠로 머리를 넘기며 세안과 피부 상담 준비 순서를 보여 주고, 끝에 소프웨이브 상담 과정을 짧게 소개한다.",
+      "sources": [
+        { "label": "TVBS 女人我最大 (2026-12-23)", "url": "https://woman.tvbs.com.tw/beauty/69294" },
+        { "label": "ELLE India (2026-07-31)", "url": "https://elle.in/trending/hailey-bieber-zigzag-headband-trend-12214518" }
+      ]
+    },
+    {
+      "id": "2026-W52-TW-02",
+      "category": "meme",
+      "country": "TW",
+      "field": "general",
+      "platforms": ["other"],
+      "title": "ChatGPT 동물상 테스트 사진 (ChatGPT 動物系長相測驗)",
+      "timing": "go",
+      "timing_note": "12/23 기사에 '최근 화제', 근거 약함",
+      "summary": "셀카를 올리면 ChatGPT가 고양이상·여우상·수달상 등을 골라 닮은 동물과 함께 있는 화보를 만들어 주는 놀이다. 대만 매체가 최근 소셜에서 화제라며 복사해 쓸 수 있는 프롬프트를 소개했다. 결과 사진을 공유하는 형식이며, 얼굴 사진을 올리므로 개인정보에 주의해야 한다.",
+      "sources": [
+        { "label": "udn 女子漾 (2026-12-23)", "url": "https://woman.udn.com/woman/story/123164/9957048" }
+      ]
+    },
+    {
+      "id": "2026-W52-AU-01",
+      "category": "viral",
+      "country": "AU",
+      "field": "general",
+      "platforms": ["tiktok", "reels"],
+      "title": "에이브릴 라빈 \"I'm With You\" 슬로모션 (호주 음원 1위)",
+      "timing": "hurry",
+      "timing_note": "호주는 상승, 해외 포맷 지표는 감소",
+      "metric": { "text": "Tokchart 호주 1위 · 하루 영상 +33,850개 · 7일 증가율 +69.7%", "source_type": "article" },
+      "summary": "에이브릴 라빈의 'I'm With You'에 맞춰 일상의 한순간을 슬로모션으로 보여 주는 영상이다. 지난주 미국 항목으로 소개했고, 이번 주에는 호주 틱톡 음원 차트 1위에 올랐다. 다만 해외 집계에서는 이 포맷을 올리는 크리에이터가 줄고 있어 서둘러야 한다.",
+      "continuing": true,
+      "sources": [
+        { "label": "Tokchart 호주 (2026-12-23)", "url": "https://tokchart.com/tiktok-trending-songs/australia" },
+        { "label": "Virlo 주간 목록 (2026-12-24 업데이트)", "url": "https://virlo.ai/trends" },
+        { "label": "New Engen Instagram Trends (2026-12-18 업데이트)", "url": "https://newengen.com/insights/instagram-trends/" }
+      ]
+    },
+    {
+      "id": "2026-W52-AU-02",
+      "category": "challenge",
+      "country": "AU",
+      "field": "general",
+      "platforms": ["tiktok"],
+      "title": "DOD 듀오 댄스 (JT \"DOD\")",
+      "timing": "hurry",
+      "timing_note": "10월 말 확산, 음원은 정점 표시",
+      "metric": { "text": "Tokchart 호주 6위 · 하루 영상 +48,883개 · 7일 증가율 +58.0%", "source_type": "article" },
+      "summary": "JT의 'DOD'에 맞춰 두 사람이 번갈아 춤추다가 나란히 서서 마무리하는 짧은 댄스다. 미국 중심으로 퍼졌고 이번 주 호주 음원 차트에서도 늘고 있다. 원곡 가사가 거칠어 병원 계정에 쓰려면 가사 확인이 필요하다.",
+      "sources": [
+        { "label": "Tokchart 호주 (2026-12-23)", "url": "https://tokchart.com/tiktok-trending-songs/australia" },
+        { "label": "SocialPilot (2026-12-15~25)", "url": "https://www.socialpilot.co/blog/tiktok-trends" },
+        { "label": "MakeViral 해설 (2026-12-05)", "url": "https://www.makeviral.ai/templates/dod-dance-ai-trend" }
+      ]
+    }
+  ]
+}
