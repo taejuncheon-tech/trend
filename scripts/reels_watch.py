@@ -50,15 +50,24 @@ def env(name):
 def get(path, token, **params):
     params["access_token"] = token
     url = GRAPH + path + "?" + urllib.parse.urlencode(params, safe="(){},.")
-    try:
-        with urllib.request.urlopen(url, timeout=30) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
+    last = ""
+    for attempt in range(3):
         try:
-            err = json.load(e).get("error", {})
-        except Exception:
-            err = {"message": str(e)}
-        return {"error": err}
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            try:
+                err = json.load(e).get("error", {})
+            except Exception:
+                err = {"message": str(e)}
+            if e.code >= 500 and attempt < 2:
+                time.sleep(3 * (attempt + 1))
+                continue
+            return {"error": err}
+        except Exception as e:  # 시간 초과, 연결 끊김 등은 잠시 뒤 다시 시도
+            last = f"{type(e).__name__}: {e}"
+            time.sleep(3 * (attempt + 1))
+    return {"error": {"message": "네트워크 오류 " + last[:80], "network": True}}
 
 
 def page_token():
@@ -89,7 +98,8 @@ def fetch(username, token):
               "media.limit(25){media_product_type,like_count,comments_count,view_count,permalink,timestamp,caption}}" % username)
     res = get(IG_USER_ID, token, fields=fields)
     if "error" in res:
-        return None, res["error"].get("message", "오류")
+        msg = res["error"].get("message", "오류")
+        return None, ("[일시] " if res["error"].get("network") else "") + msg
     return res.get("business_discovery", {}), None
 
 
@@ -113,6 +123,11 @@ def main():
             time.sleep(0.4)
             if err:
                 out["failed"].append({"country": country, "username": u, "error": err[:120]})
+                if err.startswith("[일시]"):
+                    # 네트워크 문제는 계정 탓이 아니므로 목록에 그대로 둔다
+                    if u in active:
+                        keep.append(u)
+                    continue
                 failed_book.setdefault(country, [])
                 if u not in failed_book[country]:
                     failed_book[country].append(u)
