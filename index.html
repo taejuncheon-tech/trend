@@ -134,6 +134,7 @@
   .metric em.official{background:#E1EEEB;color:#2F6F68}
   .metric em.article{background:var(--sand);color:var(--sub)}
   .metric em.observed{background:#EAE6F4;color:#5C4E94}
+  .metric em.platform{background:#E1EEEB;color:#2F6F68}
   .summary{margin:0;font-size:15.5px;color:#4A4239;line-height:1.75}
   .idea{font-size:14.5px;line-height:1.7;background:#F6EEDF;border-radius:12px;padding:12px 14px;color:#5E4A2A}
   .idea b{color:#8A6A33;font-weight:700;margin-right:4px}
@@ -157,6 +158,26 @@
   .pick .tbadge.go{background:rgba(224,240,236,.12);color:#8FD1C3}
   .pick .tbadge.hurry{background:rgba(247,234,211,.12);color:#EBC27A}
   .pick .tbadge.over{background:rgba(236,232,226,.1);color:#B3A898}
+
+  /* example videos */
+  .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:2px}
+  .vid{position:relative;display:block;aspect-ratio:9/13;border-radius:14px;overflow:hidden;text-decoration:none;color:#fff;background:#222;isolation:isolate;transition:transform .3s var(--ease),box-shadow .3s}
+  .vid:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(43,38,32,.5)}
+  .vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .vid::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.7))}
+  .vid.tiktok{background:linear-gradient(150deg,#1b1b1f,#2a2a33 55%,#122a2c)}
+  .vid.reels{background:linear-gradient(150deg,#833ab4,#c13584 50%,#f77737)}
+  .vid.shorts{background:linear-gradient(150deg,#3a0d0d,#7a1616)}
+  .vid .pf{position:absolute;top:8px;left:8px;font-size:11px;font-weight:700;background:rgba(0,0,0,.45);backdrop-filter:blur(4px);border-radius:6px;padding:2px 7px}
+  .vid .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(4px);display:grid;place-items:center;transition:background .25s}
+  .vid:hover .play{background:rgba(255,255,255,.38)}
+  .vid .play::before{content:"";margin-left:3px;border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
+  .vid .who{position:absolute;left:8px;right:8px;bottom:8px;font-size:11.5px;line-height:1.35;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.4);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .vid .who span{display:block;font-weight:500;opacity:.85}
+  .novid{font-size:12.5px;color:var(--faint);background:var(--sand);border-radius:10px;padding:8px 12px}
+  .refs{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-top:auto;padding-top:6px;font-size:12.5px;color:var(--faint)}
+  .refs a{color:var(--faint);text-decoration:none;border-bottom:1px solid var(--line)}
+  .refs a:hover{color:var(--ink);border-color:var(--gold)}
 
   /* video checks */
   .checks{padding-top:88px;padding-bottom:40px}
@@ -293,7 +314,7 @@ const PLATFORMS=[["all","전체"],["tiktok","틱톡"],["reels","릴스"],["short
 const COUNTRIES=[["KR","한국"],["US","미국"],["SG","싱가포르"],["TH","태국"],["JP","일본"],["TW","대만"],["AU","호주"]];
 const FIELDS=[["all","전체"],["beauty","피부·뷰티"],["general","일반"]];
 const PLATFORM_NAME={tiktok:"틱톡",reels:"릴스",shorts:"쇼츠",x:"X",douyin:"더우인",xhs:"샤오훙수",other:"기타",youtube:"유튜브"};
-const SRC={official:"공식",article:"기사 기준",observed:"직접 확인"};
+const SRC={official:"공식",article:"기사 기준",observed:"직접 확인",platform:"영상 페이지 수치"};
 const TIMING={go:"지금 올리기 좋아요",hurry:"빨리 올려야 해요",over:"지금은 늦었어요"};
 const VERDICT=TIMING;
 const TIMINGS=[["all","전체"],["go","지금 좋아요"],["hurry","서둘러요"],["over","늦었어요"]];
@@ -312,7 +333,7 @@ const weeks=[...DATA.weeks].sort((a,b)=>b.date.localeCompare(a.date));
 const state={week:weeks[0]?weeks[0].id:null,category:"all",platform:"all",field:"all",timing:"all",country:"all"};
 const curWeek=()=>weeks.find(w=>w.id===state.week);
 const weekItems=()=>{const w=curWeek();return w?w.items:[]};
-const has=(it,k,v)=>k==="platform"?(it.platforms||[]).includes(v):it[k]===v;
+const has=(it,k,v)=>k==="platform"?((it.platforms||[]).includes(v)||(it.videos||[]).some(x=>x.platform===v)):it[k]===v;
 const passes=(it,skip)=>["category","platform","field","timing","country"].every(k=>k===skip||state[k]==="all"||has(it,k,state[k]));
 
 /* ---------- week nav ---------- */
@@ -407,16 +428,27 @@ function band(){
     </article>`).join("");
   el.querySelectorAll(".pick").forEach(p=>{p.onclick=()=>jumpTo(p.dataset.id);p.onkeydown=e=>{if(e.key==="Enter")jumpTo(p.dataset.id)}});
 }
+const PF_NAME={tiktok:"TikTok",reels:"Reels",shorts:"Shorts"};
+function ytId(u){const m=String(u).match(/(?:shorts\/|youtu\.be\/|v=)([\w-]{6,})/);return m?m[1]:null}
+function videoTile(v){
+  const yid=v.platform==="shorts"?ytId(v.url):null;
+  const img=yid?`<img src="https://i.ytimg.com/vi/${esc(yid)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:"";
+  return `<a class="vid ${esc(v.platform)}" href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener" title="${esc(v.note||"")}">${img}
+    <span class="pf">${esc(PF_NAME[v.platform]||v.platform)}</span><span class="play"></span>
+    <span class="who">${esc(v.creator||"영상 보기")}${v.views?`<span>${esc(v.views)}</span>`:""}</span></a>`;
+}
 function card(it){
   const plats=(it.platforms||[]).filter(p=>p!=="other").map(p=>PLATFORM_NAME[p]||p).join(" · ");
   const metric=it.metric&&it.metric.text?`<div class="metric">${esc(it.metric.text)}<em class="${esc(it.metric.source_type)}">${esc(SRC[it.metric.source_type]||"")}</em></div>`:"";
   const idea=it.idea?`<div class="idea"><b>우리 계정 응용</b>${esc(it.idea)}</div>`:"";
-  const links=(it.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label||"출처")} ↗</a>`).join("");
+  const refs=(it.sources||[]).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label||"기사")}</a>`).join("");
+  const vids=(it.videos||[]).slice(0,3);
+  const vidHtml=vids.length?`<div class="vids">${vids.map(videoTile).join("")}</div>`:`<div class="novid">예시 영상 없이 기사로만 수집된 항목이에요 (이전 방식)</div>`;
   return `<article class="card reveal" id="c-${esc(it.id)}">
     <div class="kind"><span class="cat" style="color:${CAT_COLOR[it.category]}"><i style="background:${CAT_COLOR[it.category]}"></i>${esc(catName(it.category))}</span>
       ${it.field==="beauty"?`<span class="beauty">피부·뷰티</span>`:""}${it.continuing?`<span class="cont">지속 트렌드</span>`:""}
       <span class="plat">${esc(plats)}</span></div>
-    ${tbadge(it.timing,it.timing_note)}<h4>${esc(it.title)}</h4>${metric}<p class="summary">${esc(it.summary)}</p>${idea}<div class="links">${links}</div></article>`;
+    ${tbadge(it.timing,it.timing_note)}<h4>${esc(it.title)}</h4>${metric}${vidHtml}<p class="summary">${esc(it.summary)}</p>${idea}${refs?`<div class="refs">참고 기사 ${refs}</div>`:""}</article>`;
 }
 function list(){
   const items=weekItems().filter(i=>passes(i));
