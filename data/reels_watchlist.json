@@ -1,20 +1,100 @@
 {
  "_설명": "나라별 관찰 계정. 처음에는 _candidates(후보)에 넣으면, 수집할 때 실제로 조회되는 계정만 나라 목록으로 올라가고 안 되는 계정은 _failed로 빠집니다. 직접 추가할 때도 _candidates에 @ 없이 넣으세요.",
- "KR": [],
- "US": [],
- "SG": [],
- "TH": [],
- "JP": [],
- "TW": [],
- "AU": [],
+ "KR": [
+  "ponysmakeup",
+  "risabae_art",
+  "leojmakeup",
+  "iamsooyounlee",
+  "oliveyoung_official"
+ ],
+ "US": [
+  "alixearle",
+  "hyram",
+  "brittany_broski",
+  "jackieaina",
+  "nikkietutorials",
+  "meredithduxbury",
+  "golloria",
+  "glowrecipe"
+ ],
+ "SG": [
+  "xiaxue",
+  "naomineo_",
+  "sherrinn_",
+  "minimoochi",
+  "sephorasg"
+ ],
+ "TH": [
+  "watsonsth"
+ ],
+ "JP": [
+  "watanabenaomi703",
+  "m.akari27",
+  "emiri_hemmi",
+  "misa_eto_official"
+ ],
+ "TW": [
+  "sephoratw"
+ ],
+ "AU": [
+  "shanigrimmond",
+  "tatendaluna",
+  "chloemorello"
+ ],
  "_candidates": {
-  "KR": ["ponysmakeup", "risabae_art", "leojmakeup", "iamsooyounlee", "ssin_makeup", "oliveyoung_official"],
-  "US": ["mikaylanogueira", "alixearle", "hyram", "brittany_broski", "jackieaina", "nikkietutorials", "dermdoctor", "meredithduxbury", "golloria", "glowrecipe"],
-  "SG": ["xiaxue", "naomineo_", "jianhao", "sherrinn_", "minimoochi", "jayleywoo", "sephorasg"],
-  "TH": ["pansa_vos", "film_rachanun", "ohm_pawat", "sephorathailand", "watsonsth"],
-  "JP": ["watanabenaomi703", "m.akari27", "emiri_hemmi", "misa_eto_official", "kemio0"],
-  "TW": ["sephoratw", "watsons_tw"],
-  "AU": ["shanigrimmond", "tatendaluna", "chloemorello", "sephoraau", "mecca"]
+  "KR": [],
+  "US": [],
+  "SG": [],
+  "TH": [
+   "eveandboy",
+   "beautrium",
+   "konvy_official",
+   "kaykai_ntch",
+   "pimrypie",
+   "bebe_dnt"
+  ],
+  "JP": [
+   "atcosme_official",
+   "loft_official",
+   "plaza_official",
+   "cosmekitchen"
+  ],
+  "TW": [
+   "watsonstw",
+   "poyabuy",
+   "cosmed.tw",
+   "sasa_taiwan",
+   "sephora_taiwan"
+  ],
+  "AU": []
  },
- "_failed": {}
+ "_failed": {
+  "KR": [
+   "ssin_makeup"
+  ],
+  "US": [
+   "mikaylanogueira",
+   "dermdoctor"
+  ],
+  "SG": [
+   "jianhao",
+   "jayleywoo"
+  ],
+  "TH": [
+   "pansa_vos",
+   "film_rachanun",
+   "ohm_pawat",
+   "sephorathailand"
+  ],
+  "JP": [
+   "kemio0"
+  ],
+  "TW": [
+   "watsons_tw"
+  ],
+  "AU": [
+   "sephoraau",
+   "mecca"
+  ]
+ }
 }
