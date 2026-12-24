@@ -21,7 +21,7 @@ jobs:
         env:
           QUEUE_CSV_URL: ${{ secrets.QUEUE_CSV_URL }}
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
-          ALLOWED_ACCOUNTS: otenaclinic_tw
+          ALLOWED_ACCOUNTS: ian.diary.tw
           CHECK_TOKEN: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python scripts/ig_publish.py
       - name: Save log
@@ -33,3 +33,4 @@ jobs:
             git commit -m "업로드 기록"
             git pull --rebase origin main && git push origin main
           fi
+
