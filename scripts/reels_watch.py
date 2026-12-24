@@ -97,22 +97,29 @@ def main():
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 14
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
     watch = json.loads(WATCHLIST.read_text(encoding="utf-8"))
+    cands = watch.setdefault("_candidates", {})
+    failed_book = watch.setdefault("_failed", {})
     token = page_token()
     out = {"collected_at": dt.datetime.now().isoformat(timespec="minutes"), "days": days,
-           "countries": {}, "failed": []}
-    for country, users in watch.items():
-        if country.startswith("_"):
-            continue
-        reels = []
-        for u in users:
-            u = u.lstrip("@").strip()
-            if not u:
-                continue
+           "countries": {}, "failed": [], "promoted": []}
+    countries = [c for c in watch if not c.startswith("_")]
+    for country in countries:
+        active = [u.lstrip("@").strip() for u in watch.get(country, []) if u.strip()]
+        trial = [u.lstrip("@").strip() for u in cands.get(country, []) if u.strip()]
+        trial = [u for u in trial if u not in active and u not in failed_book.get(country, [])]
+        keep, reels = [], []
+        for u in list(dict.fromkeys(active + trial)):
             acct, err = fetch(u, token)
             time.sleep(0.4)
             if err:
                 out["failed"].append({"country": country, "username": u, "error": err[:120]})
+                failed_book.setdefault(country, [])
+                if u not in failed_book[country]:
+                    failed_book[country].append(u)
                 continue
+            keep.append(u)
+            if u in trial:
+                out["promoted"].append({"country": country, "username": u})
             media = [m for m in (acct.get("media") or {}).get("data", []) if m.get("media_product_type") == "REELS"]
             views = [m.get("view_count") or 0 for m in media if m.get("view_count")]
             med = statistics.median(views) if views else 0
@@ -130,11 +137,14 @@ def main():
                     "viral": bool(boost and boost >= VIRAL_BOOST),
                     "caption": (m.get("caption") or "")[:300],
                 })
+        # 조회된 계정만 관찰 목록에 남기고, 검증한 후보는 후보 목록에서 지운다
+        watch[country] = keep
+        cands[country] = [u for u in cands.get(country, []) if u.lstrip("@") not in keep and u.lstrip("@") not in failed_book.get(country, [])]
         reels.sort(key=lambda r: ((r["boost"] or 0), r["views"]), reverse=True)
         out["countries"][country] = reels
-        print(f"{country}: 최근 {days}일 릴스 {len(reels)}개, 바이럴 후보 {sum(r['viral'] for r in reels)}개")
-    if out["failed"]:
-        print(f"조회 실패 {len(out['failed'])}개 계정(개인 계정이거나 아이디 오류) — 결과 파일의 failed 참고")
+        print(f"{country}: 관찰 {len(keep)}개 계정, 최근 {days}일 릴스 {len(reels)}개, 바이럴 후보 {sum(r['viral'] for r in reels)}개")
+    WATCHLIST.write_text(json.dumps(watch, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"새로 관찰 목록에 오른 계정 {len(out['promoted'])}개, 조회 안 된 계정 {len(out['failed'])}개(개인 계정이거나 아이디 오류)")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     path = OUT_DIR / f"reels_{dt.date.today().isoformat()}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
