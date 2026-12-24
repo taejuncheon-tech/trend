@@ -1,0 +1,146 @@
+"""승인된 릴스를 예약 시간에 인스타그램에 올립니다. (GitHub Actions에서 30분마다 실행)
+
+대기열: 구글 시트 '업로드 대기' 탭을 '웹에 게시'한 CSV 주소 (QUEUE_CSV_URL)
+열: id, account, video_url, caption, publish_at, status
+  - account: 인스타 아이디 (예: otenaclinic_tw)
+  - publish_at: 한국 시간 'YYYY-MM-DD HH:MM'
+  - status: approved 인 줄만 올립니다 (draft, hold 등은 건너뜀)
+토큰: META_USER_TOKEN (instagram_content_publish 권한 포함, 장기 토큰)
+기록: data/published.json 에 올린 결과를 남깁니다 (같은 id는 두 번 올리지 않음)
+"""
+import csv
+import datetime as dt
+import io
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+GRAPH = "https://graph.facebook.com/v21.0/"
+ROOT = Path(__file__).resolve().parent.parent
+LOG = ROOT / "data" / "published.json"
+KST = dt.timezone(dt.timedelta(hours=9))
+LATE_LIMIT = dt.timedelta(hours=6)   # 예약 시간이 6시간 넘게 지났으면 올리지 않고 'missed'로 남김
+ALLOWED_ACCOUNTS = {a.strip() for a in os.environ.get("ALLOWED_ACCOUNTS", "otenaclinic_tw").split(",") if a.strip()}
+
+
+def call(path, method="GET", **params):
+    data = None
+    url = GRAPH + path
+    if method == "GET":
+        url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, method=method)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            try:
+                return {"error": json.load(e).get("error", {})}
+            except Exception:
+                return {"error": {"message": str(e)}}
+        except Exception as e:  # 네트워크 오류는 잠시 뒤 다시
+            last = str(e)
+            time.sleep(5 * (attempt + 1))
+    return {"error": {"message": "network: " + last}}
+
+
+def accounts(user_token):
+    """토큰으로 관리하는 인스타 계정 -> (ig_user_id, page_token)"""
+    res = call("me/accounts", fields="access_token,instagram_business_account{id,username}",
+               limit=100, access_token=user_token)
+    if "error" in res:
+        sys.exit("토큰 오류: " + res["error"].get("message", ""))
+    out = {}
+    for p in res.get("data", []):
+        ig = p.get("instagram_business_account") or {}
+        if ig.get("username"):
+            out[ig["username"].lower()] = (ig["id"], p["access_token"])
+    return out
+
+
+def load_queue(url):
+    with urllib.request.urlopen(url, timeout=60) as r:
+        text = r.read().decode("utf-8-sig")
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def publish(ig_id, token, video_url, caption):
+    c = call(f"{ig_id}/media", "POST", media_type="REELS", video_url=video_url,
+             caption=caption, share_to_feed="true", access_token=token)
+    if "error" in c:
+        return None, "컨테이너 생성 실패: " + c["error"].get("message", "")
+    cid = c["id"]
+    for _ in range(60):  # 최대 10분 대기
+        s = call(cid, fields="status_code,status", access_token=token)
+        code = s.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            return None, f"영상 처리 실패: {s.get('status', code)}"
+        time.sleep(10)
+    else:
+        return None, "영상 처리 시간 초과"
+    p = call(f"{ig_id}/media_publish", "POST", creation_id=cid, access_token=token)
+    if "error" in p:
+        return None, "게시 실패: " + p["error"].get("message", "")
+    m = call(p["id"], fields="permalink", access_token=token)
+    return {"media_id": p["id"], "permalink": m.get("permalink")}, None
+
+
+def main():
+    url = os.environ.get("QUEUE_CSV_URL", "").strip()
+    token = os.environ.get("META_USER_TOKEN", "").strip()
+    if not url or not token:
+        sys.exit("QUEUE_CSV_URL 또는 META_USER_TOKEN 이 없습니다.")
+    log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
+    now = dt.datetime.now(KST)
+    due = []
+    for row in load_queue(url):
+        rid = (row.get("id") or "").strip()
+        if not rid or rid in log or (row.get("status") or "").strip().lower() != "approved":
+            continue
+        try:
+            at = dt.datetime.strptime(row["publish_at"].strip(), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+        except Exception:
+            log[rid] = {"result": "failed", "error": "publish_at 형식 오류", "at": now.isoformat()}
+            continue
+        if at > now:
+            continue
+        if now - at > LATE_LIMIT:
+            log[rid] = {"result": "missed", "scheduled": at.isoformat(), "at": now.isoformat()}
+            continue
+        due.append((at, rid, row))
+    if not due:
+        print("올릴 영상 없음")
+    else:
+        accs = accounts(token)
+        for at, rid, row in sorted(due):
+            acc = row["account"].strip().lstrip("@").lower()
+            if acc not in ALLOWED_ACCOUNTS:
+                log[rid] = {"result": "failed", "error": f"허용되지 않은 계정 {acc}", "at": now.isoformat()}
+                continue
+            if acc not in accs:
+                log[rid] = {"result": "failed", "error": f"토큰으로 관리하지 않는 계정 {acc}", "at": now.isoformat()}
+                continue
+            ig_id, ptoken = accs[acc]
+            res, err = publish(ig_id, ptoken, row["video_url"].strip(), row.get("caption", ""))
+            entry = {"account": acc, "scheduled": at.isoformat(), "at": dt.datetime.now(KST).isoformat()}
+            if err:
+                entry.update(result="failed", error=err[:300])
+            else:
+                entry.update(result="published", **res)
+            log[rid] = entry
+            print(rid, entry["result"], entry.get("permalink") or entry.get("error"))
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
