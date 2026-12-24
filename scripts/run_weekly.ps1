@@ -18,7 +18,7 @@ try {
     if (-not (Test-Path $Claude)) { throw "claude 실행 파일을 찾지 못했습니다. README의 설치 단계를 확인하세요." }
 
     $Prompt = "CLAUDE.md의 '주간 수집 절차'를 처음부터 끝까지 수행해. 오늘은 $(Get-Date -Format 'yyyy-MM-dd dddd')이야. 질문하지 말고 끝까지 진행하고, 마지막에 국가별 개수만 짧게 보고해."
-    $Allowed = "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash(python scripts/merge_week.py:*),Bash(py scripts/merge_week.py:*)"
+    $Allowed = "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash(python scripts/merge_week.py:*),Bash(py scripts/merge_week.py:*),Bash(python scripts/youtube_shorts.py:*),Bash(py scripts/youtube_shorts.py:*)"
 
     # GitHub(웹에서 고친 디자인·영상 체크 등)을 기준으로 맞추기
     # 중간에 꼬인 상태가 있어도 정리하고 시작한다
