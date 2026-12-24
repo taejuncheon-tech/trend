@@ -49,14 +49,12 @@
 - `beauty` 목록은 피부·미용 트렌드를 찾는 가장 좋은 재료다. 국가별 뷰티 항목은 여기서 먼저 찾는다.
 
 ### 2. 틱톡 공식 순위 (7개국 전부)
-TikTok 크리에이티브 센터에서 국가별, 최근 7일 기준으로 확인한다.
-- 인기 해시태그: `https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?countryCode=<코드>&period=7`
-- 인기 음원: `https://ads.tiktok.com/business/creativecenter/inspiration/popular/music/pc/en?countryCode=<코드>&period=7`
-- 국가 코드: 한국 KR, 미국 US, 싱가포르 SG, 태국 TH, 일본 JP, 대만 TW, 호주 AU
-- 해시태그 페이지에 업종 필터가 있으면 **Beauty & Personal Care**로도 한 번 더 본다 → `field: beauty` 후보.
-- 여기서 얻은 수치는 `source_type: official`. 숫자는 페이지에 보인 그대로 옮긴다(예: "TikTok 태국 해시태그 3위 · 게시물 1.2만").
-- 순위에 오른 해시태그·음원이 **무엇인지(어떤 밈/챌린지인지)** 모르면 웹 검색으로 맥락을 확인한 뒤에만 넣는다. 맥락을 못 찾으면 넣지 않는다.
-- 페이지가 열리지 않거나 내용이 비어 있으면 1회 재시도 후, 로그에 "크리에이티브 센터 수집 실패(국가)"를 남기고 3단계로 넘어간다.
+- `python scripts/tiktok_cc.py 7`을 실행한다. 결과는 `data/raw/tiktok_<오늘>.json`에 나라별 `hashtags`(인기 해시태그, 게시물 수·조회수·순위 변화), `songs`(인기 음원), `videos`(인기 영상, 좋아요·조회수·영상 링크)로 저장된다. 각 항목의 `raw`에 원본 데이터가 있다.
+- 실패하거나 항목이 0개면 로그에 "틱톡 크리에이티브 센터 수집 실패"를 남기고 아래 웹 검색으로 보완한다.
+- 여기 수치는 틱톡이 공개한 공식 수치다. `metric.source_type`은 `official`, 숫자는 그대로 옮긴다(예: "틱톡 태국 해시태그 3위 · 게시물 1.2만 · 7일 순위 +12").
+- 순위가 크게 오른 해시태그·음원(`rank_diff` 큰 것, 새로 진입한 것)을 우선 후보로 본다. 무엇인지 모르면 해시태그·음원명으로 틱톡 영상을 찾아 맥락을 확인한 뒤에만 넣는다.
+- `videos` 목록의 영상 링크는 그대로 `videos`에 쓸 수 있다(조회수·좋아요는 `views`에). 해시태그·음원 항목은 실제 영상 링크를 4단계에서 찾아 붙인다.
+- 업종(industry)이 뷰티·퍼스널케어인 해시태그는 `field: beauty` 후보다.
 
 ### 3. 웹 검색 (후보 찾기용)
 기사·트렌드 분석 글은 **후보를 찾는 용도로만** 쓴다. 여기서 찾은 것은 4단계에서 실제 영상을 찾지 못하면 버린다.
