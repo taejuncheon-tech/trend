@@ -102,10 +102,22 @@ def main():
         return
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
     now = dt.datetime.now(KST)
+    if os.environ.get("CHECK_TOKEN") == "1" or "_token" not in log or log["_token"].get("checked", "")[:10] != now.date().isoformat():
+        # 하루 한 번(또는 수동 실행 때) 토큰 상태와 계정 연결을 확인해 기록한다
+        info = call("debug_token", input_token=token, access_token=token).get("data", {})
+        accs_chk = accounts(token)
+        log["_token"] = {
+            "checked": now.isoformat(),
+            "valid": bool(info.get("is_valid")),
+            "expires_at": dt.datetime.fromtimestamp(info["expires_at"], KST).isoformat() if info.get("expires_at") else "never",
+            "publish_permission": "instagram_content_publish" in (info.get("scopes") or []),
+            "accounts": sorted(accs_chk),
+        }
+        print("토큰 확인:", json.dumps(log["_token"], ensure_ascii=False))
     due = []
     for row in load_queue(url):
         rid = (row.get("id") or "").strip()
-        if not rid or rid in log or (row.get("status") or "").strip().lower() != "approved":
+        if not rid or rid.startswith("_") or rid in log or (row.get("status") or "").strip().lower() != "approved":
             continue
         try:
             at = dt.datetime.strptime(row["publish_at"].strip(), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
