@@ -1,10 +1,20 @@
 {
- "_설명": "나라별로 트렌드를 빨리 타는 인스타 비즈니스·크리에이터 계정 아이디를 적어 주세요(@ 없이). 개인 계정은 조회되지 않습니다. 아래는 시작용 초안이며, 조회 실패한 계정은 결과 파일 failed에 나옵니다.",
- "KR": ["ponysmakeup", "risabae_art", "oliveyoung_official"],
- "US": ["mikaylanogueira", "alixearle", "hyram"],
- "SG": ["xiaxue"],
+ "_설명": "나라별 관찰 계정. 처음에는 _candidates(후보)에 넣으면, 수집할 때 실제로 조회되는 계정만 나라 목록으로 올라가고 안 되는 계정은 _failed로 빠집니다. 직접 추가할 때도 _candidates에 @ 없이 넣으세요.",
+ "KR": [],
+ "US": [],
+ "SG": [],
  "TH": [],
- "JP": ["watanabenaomi703"],
+ "JP": [],
  "TW": [],
- "AU": []
+ "AU": [],
+ "_candidates": {
+  "KR": ["ponysmakeup", "risabae_art", "leojmakeup", "iamsooyounlee", "ssin_makeup", "oliveyoung_official"],
+  "US": ["mikaylanogueira", "alixearle", "hyram", "brittany_broski", "jackieaina", "nikkietutorials", "dermdoctor", "meredithduxbury", "golloria", "glowrecipe"],
+  "SG": ["xiaxue", "naomineo_", "jianhao", "sherrinn_", "minimoochi", "jayleywoo", "sephorasg"],
+  "TH": ["pansa_vos", "film_rachanun", "ohm_pawat", "sephorathailand", "watsonsth"],
+  "JP": ["watanabenaomi703", "m.akari27", "emiri_hemmi", "misa_eto_official", "kemio0"],
+  "TW": ["sephoratw", "watsons_tw"],
+  "AU": ["shanigrimmond", "tatendaluna", "chloemorello", "sephoraau", "mecca"]
+ },
+ "_failed": {}
 }
