@@ -23,8 +23,10 @@ CATEGORIES = {"meme", "challenge", "viral"}
 COUNTRIES = {"KR", "US", "SG", "TH", "JP", "TW", "AU"}
 FIELDS = {"beauty", "general"}
 PLATFORMS = {"tiktok", "reels", "shorts", "x", "douyin", "xhs", "other"}
-SOURCE_TYPES = {"official", "article", "observed"}
+SOURCE_TYPES = {"official", "article", "observed", "platform"}
 TIMINGS = {"go", "hurry", "over"}
+VIDEO_PLATFORMS = {"tiktok", "shorts", "reels"}
+VIDEO_URL = re.compile(r"^https://(www\.|m\.|vm\.|vt\.)?(tiktok\.com/(@[^/]+/video/\d+|[A-Za-z0-9]+/?$)|youtube\.com/shorts/[\w-]+|youtu\.be/[\w-]+|instagram\.com/(reel|reels|p)/[\w-]+)")
 
 
 def load_trends():
@@ -57,7 +59,7 @@ def validate(week):
     seen = set()
     for i, it in enumerate(week["items"]):
         tag = f"items[{i}] '{it.get('title', '?')}'"
-        for key in ("id", "category", "country", "field", "title", "summary", "sources"):
+        for key in ("id", "category", "country", "field", "title", "summary"):
             if not it.get(key):
                 errs.append(f"{tag}: '{key}' 비어 있음")
         if it.get("id") in seen:
@@ -81,8 +83,15 @@ def validate(week):
             if m.get("source_type") not in SOURCE_TYPES:
                 errs.append(f"{tag}: metric.source_type은 {sorted(SOURCE_TYPES)} 중 하나")
         srcs = it.get("sources") or []
-        if not srcs:
-            errs.append(f"{tag}: 출처 링크가 최소 1개 필요")
+        vids = it.get("videos") or []
+        if not vids:
+            errs.append(f"{tag}: 실제 영상 링크(videos)가 최소 1개 필요")
+        for v in vids:
+            u = str(v.get("url", ""))
+            if v.get("platform") not in VIDEO_PLATFORMS:
+                errs.append(f"{tag}: videos.platform은 {sorted(VIDEO_PLATFORMS)} 중 하나")
+            if not VIDEO_URL.match(u):
+                errs.append(f"{tag}: 영상 링크 형식 오류 {u} (틱톡 /video/, 쇼츠 /shorts/, 릴스 /reel/ 주소만)")
         for s in srcs:
             if not str(s.get("url", "")).startswith(("http://", "https://")):
                 errs.append(f"{tag}: 출처 URL 오류 {s.get('url')}")
