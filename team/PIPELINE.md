@@ -29,7 +29,9 @@
 | 기획 검수팀 | agents/qa-plan.md | 훅·페르소나 일치·베끼기·중복 |
 | 현지화팀 | agents/localization.md | 원어민 작가 → 원어민 비평가 → 역번역 (3단계, 서로 다른 에이전트) |
 | 법률자문팀 | agents/legal.md | 국가별 의료광고·표기·금기 |
-| 디자인·제작팀 | agents/production.md | 프레임 → 영상 → 자막 → 썸네일 |
+| 3D 블렌더팀 | agents/blender-3d.md | 컷별 3D 프리비즈·카메라 구도·동선 |
+| 디자인·제작팀 | agents/production.md | 프레임 → 영상 → 자막 → 썸네일 (프리비즈 레퍼런스 필수) |
+| VFX팀 | agents/vfx.md | 합성·결함 수정·색 맞추기·화질 |
 | 화면 검수팀 | agents/qa-visual.md | 배경·인물 고정·의상·소품·손·컷 연결 |
 | 음성 검수팀 | agents/qa-audio.md | 대사 일치·발음·목소리 일관성·연기·음질·싱크 |
 | 자막·편집 검수팀 | agents/qa-subtitle.md | 폰트·안전 영역·오탈자·싱크·썸네일 |
@@ -51,7 +53,9 @@
    - 사용자는 채팅("전부 OK", "TW-2 수정: …", "TW-1 반려") 또는 시트 `결정` 열(승인/수정/반려)로 답한다. 둘 다 확인한다.
    - 수정 요청은 해당 편만 4단계부터 다시 하고 다시 보여준다.
    - 답이 없으면 아무것도 생성하지 않고 끝낸다.
-7. **디자인·제작팀** — 승인된 편만. 컷마다: 프레임 생성 → **화면 검수팀(프레임 단계)** 통과 → 영상(Seedance 480p 9:16) → 컷 연결.
+7. **3D 블렌더팀 + VFX팀(사전)** — 승인된 편만. 컷별 프리비즈(세트·동선·카메라)와 VFX 필요 컷 표시.
+7-1. **디자인·제작팀** — 컷마다: 프리비즈 첫 구도 캡처를 레퍼런스로 프레임 생성 → **화면 검수팀(프레임 단계, 프리비즈 구도 일치 포함)** 통과 → 해당 구간 프리비즈 영상을 레퍼런스로 영상(Seedance 480p 9:16) → 컷 연결.
+7-2. **VFX팀(후반)** — 합성·결함 수정·컬러 매칭.
 8. **화면 검수팀(영상) · 음성 검수팀** → 통과 후 자막·썸네일 → **자막·편집 검수팀**.
 9. **업스케일** — 쓰는 컷만 저렴한 업스케일로 1080p, 얼굴 클로즈업이 뭉개질 때만 Seedance 1080p 재렌더.
 10. **[승인 2] 완성본 승인** — 개발팀이 '업로드 대기' 탭에 `status=draft`로 등록하고, 완성본을 대화창에 띄워 보여준다. 사용자가 채팅 또는 시트에서 `approved`로 바꾸면 예약 시간에 GitHub Actions가 올린다. (운영 안정화 후 사용자가 원하면 이 단계를 없애고 자동 approved로 바꾼다.)
@@ -65,7 +69,7 @@
 ## 팀 현황 기록 (가상 사무실 화면용, 반드시)
 - 구글 시트 '팀 현황' 탭에 팀이 **일을 시작할 때와 끝날 때마다** 한 줄씩 추가한다(append, 기존 줄 수정 X). 사무실 화면: https://taejuncheon-tech.github.io/trend/office/
 - 열: `time`(한국 시간 'YYYY-MM-DD HH:MM:SS') | `clinic`(오테나/세니아) | `country`(TW/TH/JP/EN/CN) | `team` | `item`(예 TW-20261228-1, 국가 전체 작업이면 비움) | `status` | `message`(한국어 한 줄, 30자 이내)
-- `team` 값은 아래 중 하나만: pm(총괄), trend, planning, qa-plan, loc-writer, loc-critic, loc-back, legal, production, qa-visual, qa-audio, qa-subtitle, dev, analytics
+- `team` 값은 아래 중 하나만: pm(총괄), trend, planning, qa-plan, loc-writer, loc-critic, loc-back, legal, blender, production, vfx, qa-visual, qa-audio, qa-subtitle, dev, analytics
 - `status` 값은 아래 중 하나만: 작업중, 통과, 불합격, 승인대기, 승인, 반려, 완료, 오류
 - 승인 요청은 team=pm, status=승인대기 / 사용자 답을 받으면 pm, 승인 또는 반려. 업로드 대기 등록이 끝나면 dev, 완료.
 - 여러 줄을 한 번에 몰아 쓰지 말고 실제 진행 순서대로 그때그때 쓴다.
