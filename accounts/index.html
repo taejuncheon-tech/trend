@@ -132,7 +132,7 @@ function shown(){ return accts.filter(a => G==='all'||a.g===G); }
 function render(){
   const list = shown();
   document.getElementById('lede').innerHTML = DATA.updated
-    ? `인스타 계정 <b>${accts.length}개</b>의 팔로워와 게시물 반응을 6시간마다 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
+    ? `인스타 계정 <b>${accts.length}개</b>의 팔로워와 게시물 반응을 매일 오전 10시에 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
     : '아직 수집된 데이터가 없어요. 첫 수집이 끝나면 여기에 계정이 나타나요.';
   const sum = (f) => list.reduce((s,a)=>s+(f(a)||0),0);
   document.getElementById('sum').innerHTML = [
