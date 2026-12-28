@@ -1,6 +1,6 @@
 """우리 인스타 계정들의 프로필·게시물 성과를 모아 data/accounts.js 로 저장합니다 (계정 성과 페이지용).
 
-GitHub Actions(insights.yml)가 6시간마다 실행합니다. 필요: META_USER_TOKEN (GitHub secret)
+GitHub Actions(insights.yml)가 매일 오전 10시(한국 시간)에 맞춰 실행합니다. 필요: META_USER_TOKEN (GitHub secret)
 - 계정: 토큰이 관리하는 페이지에 연결된 인스타 비즈니스/크리에이터 계정 전부
 - 게시물: 계정마다 최근 30개 (조회·도달·좋아요·댓글·공유·저장·평균 시청 시간)
 - 팔로워 추이: 실행할 때마다 날짜별 팔로워 수를 history에 쌓습니다(최근 120일)

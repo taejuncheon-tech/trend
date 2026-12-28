@@ -35,7 +35,7 @@ COUNTRIES = {
     "TH": {"lang": "th", "beauty": "สกินแคร์|แต่งหน้า|ผิวหน้า|รีวิวเครื่องสำอาง",
            "meme": ["มีม|มีมไทย|ตลก|ฮา", "ชาเลนจ์|challenge|เทรนด์", "ชีวิตวัยทำงาน|แฟน|เพื่อนสนิท|คนไทย"]},
     "JP": {"lang": "ja", "beauty": "スキンケア|メイク|美容"},
-    "TW": {"lang": "zh-Hant", "beauty": "美妝|化妝教學|皮膚管理|保養品|韓系妝容",
+    "TW": {"lang": "zh-Hant", "beauty": ["台灣 皮膚科 醫美", "化妝教學 妝容 分享", "保養品 開箱 推薦"],
            "meme": ["迷因|梗|搞笑|爆笑", "挑戰|challenge|台灣", "上班族|情侶|閨蜜|日常"]},
     "AU": {"lang": "en", "beauty": "skincare|makeup|grwm"},
 }
@@ -89,6 +89,12 @@ def search(region, lang, since, q=None):
     return [it["id"]["videoId"] for it in call("search", **p).get("items", [])]
 
 
+def many(region, lang, since, qs):
+    """검색어가 여러 개면 각각 검색해 합친다."""
+    qs = [qs] if isinstance(qs, str) else qs
+    return list(dict.fromkeys(i for q in qs for i in search(region, lang, since, q)))
+
+
 def chart(region):
     """그 나라 인기 급상승 동영상(쇼츠 길이만 나중에 거른다)."""
     res = call("videos", part="id", chart="mostPopular", regionCode=region, maxResults=50)
@@ -133,11 +139,17 @@ def channel_countries(ids):
     return out
 
 
-SIMPLIFIED = r"[们这说个么时发还么对没吗爱车门问间话让认长东银]"
+SIMPLIFIED = r"[们说么时发还对没吗爱车门问间话让认长东银饲护医婚丧尸为剧转绎从识红动画轮杂谈这遗边视频听见观买卖乐业务专书脸双带过进远运应实现变样钱钟错题颜风飞马鱼鸟龙]"
+# 중국 플랫폼에서 퍼 온 영상 표시
+REPOST = r"DOU\+|抖音|快手|小红书|小紅書|西瓜視頻|视频号"
 
 
 def is_local(v, code):
     """그 나라 영상으로 볼 근거: 채널 국가가 같거나, 그 나라 문자를 쓰거나, 언어 코드가 맞음."""
+    if code == "TW":
+        txt0 = v["title"] + " " + v["description"] + " " + " ".join(v.get("tags") or [])
+        if re.search(SIMPLIFIED, v["title"] + " " + v["description"]) or re.search(REPOST, txt0, re.I):
+            return False  # 간체자이거나 중국 플랫폼에서 퍼 온 영상(채널 국가가 대만이어도 제외)
     if v.get("channel_country") == code:
         return True
     if code == "TW":
@@ -164,7 +176,7 @@ def main():
     for code, c in COUNTRIES.items():
         raw[code] = {}
         jobs = [("general", lambda: search(code, c["lang"], since)),
-                ("beauty", lambda: search(code, c["lang"], since, c["beauty"]))]
+                ("beauty", lambda: many(code, c["lang"], since, c["beauty"]))]
         if c.get("meme"):
             jobs.append(("meme", lambda: list(dict.fromkeys(i for q in c["meme"] for i in search(code, c["lang"], since, q)))))
             jobs.append(("chart", lambda: chart(code)))
