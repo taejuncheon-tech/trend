@@ -5,7 +5,7 @@
 - 주력 시술: 온다, 티타늄, 소프웨이브, 무통 리쥬란, 셀르디엠, 리투오, 쥬베룩.
   - 콘텐츠에서 시술 이름은 자연스러운 "서울에서 피부 관리 받는 일상" 수준으로만 등장할 수 있다. 효과·결과를 약속하지 않는다.
 - 상담 채널 (캡션·프로필 안내용)
-  - 대만: LINE @otenaclinic.tw — https://lin.ee/RJ4xkgOK
+  - 대만: 안내하지 않음 (캡션·프로필에 LINE·링크 금지)
   - 태국: LINE @otenaclinic.th — https://lin.ee/UJ1UcDp
   - 일본: LINE @otenaclinic.jp — https://lin.ee/68XAWcz
   - 영어권: WhatsApp (프로필 링크)
