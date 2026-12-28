@@ -1,6 +1,6 @@
 {
  "_token": {
-  "checked": "2026-12-28T18:00:29.954293+09:00",
+  "checked": "2026-12-28T18:46:47.935500+09:00",
   "valid": true,
   "expires_at": "never",
   "publish_permission": true,
@@ -32,7 +32,7 @@
    "ig_id": "17841474381393735",
    "problem": null,
    "allowed": true,
-   "publish_at": "2026-12-29 20:00",
+   "publish_at": "2026-12-28 20:00",
    "video_bytes": 21854126,
    "caption_start": "構ってくれないからって撃"
   },
@@ -42,9 +42,17 @@
    "ig_id": "17841471926282404",
    "problem": null,
    "allowed": true,
-   "publish_at": "2026-12-29 21:00",
+   "publish_at": "2026-12-28 21:00",
    "video_bytes": 18746301,
    "caption_start": "我說隨便，真的是隨便啊。"
   }
- ]
+ ],
+ "JP-20261229-1": {
+  "account": "yuzu.diary.jp",
+  "scheduled": "2026-12-28T20:00:00+09:00",
+  "at": "2026-12-28T20:00:12.560306+09:00",
+  "result": "published",
+  "media_id": "18108273749048550",
+  "permalink": "https://www.instagram.com/reel/DhfNuHhKve8/"
+ }
 }
