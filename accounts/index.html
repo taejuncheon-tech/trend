@@ -119,7 +119,7 @@ const accts = DATA.accounts.map(a => {
   const h = a.history||[];
   const weekAgo = h.filter(x => new Date(x.date).getTime() <= now-7*DAY).pop() || h[0];
   const recent = a.posts.filter(p => now-new Date(p.posted).getTime() <= 7*DAY);
-  const reels = a.posts.filter(p => p.type==='릴스' && p.views!=null).slice(0,10);
+  const reels = a.posts.filter(p => p.views!=null).slice(0,10);
   return {...a, g:group(a.username), c:country(a.username),
     d7: weekAgo && a.followers!=null && h.length>1 ? a.followers-weekAgo.followers : null,
     posts7: recent.length, views7: recent.reduce((s,p)=>s+(p.views||0),0),
@@ -145,8 +145,8 @@ function render(){
         <div><b>@${esc(a.username)}</b><small>${esc(a.name||'')}</small><div><span class="tag">${a.g}</span>${a.c?`<span class="tag">${a.c}</span>`:''}</div></div></div>
       <div class="nums">
         <div>팔로워<b>${fmt(a.followers)}</b>${a.d7!=null?`<span class="d ${a.d7>=0?'up':'down'}">${a.d7>=0?'+':''}${a.d7} (7일)</span>`:''}</div>
-        <div>7일 게시물<b>${a.posts7}</b></div>
-        <div>평균 조회<b>${fmt(a.avgViews)}</b><span class="d">최근 릴스</span></div>
+        <div>7일 게시물<b>${a.posts7}</b><span class="d">${a.posts.length?'최근 '+dstr(a.posts.reduce((m,p)=>p.posted>m?p.posted:m,'')):'게시물 없음'}</span></div>
+        <div>평균 조회<b>${fmt(a.avgViews)}</b><span class="d">최근 10개</span></div>
       </div>
     </button>`).join('') : '<p class="empty">이 병원에 연결된 계정이 없어요.</p>';
   document.querySelectorAll('.acct').forEach(b=>b.addEventListener('click',()=>{ sel = sel===b.dataset.u?null:b.dataset.u; render(); if(sel) document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'start'}); }));
