@@ -8,7 +8,8 @@
 - `team/brand.md` — 회사(오테나명동) 정보와 공통 금지 사항.
 - `team/agents/*.md` — 팀별 지침. 각 팀은 **별도 서브에이전트**로 실행한다.
 - `team/countries/<국가코드>.md` — 국가별 캐릭터·현지화 가이드·법규·업로드 시간.
-- 파일 주소: `https://raw.githubusercontent.com/taejuncheon-tech/trend/main/team/...` (WebFetch로 읽는다)
+- 읽는 곳: 구글 시트 '팀 지침' 탭 (1행 = 파일 이름, 2행부터 = 원문 한 줄씩). GitHub 파일을 고치면 최대 1시간 안에 자동 반영된다.
+- 트렌드 원문은 '트렌드 데이터' 탭 A열(trends.js), 업로드 기록·토큰 상태는 같은 탭 C열(published.json)에서 읽는다. WebFetch는 원문을 요약하므로 쓰지 않는다.
 
 ## 운영 중인 국가 (active)
 | 코드 | 계정 | 캐릭터 | 상태 |
