@@ -76,7 +76,8 @@ def media_insights(mid, token, is_reel):
                 vals = d.get("values") or [{}]
                 out[d["name"]] = vals[0].get("value")
             return out, None
-        last = res["error"].get("message", "")
+        e = res["error"]
+        last = e.get("error_user_title") or e.get("error_user_msg") or e.get("message", "")
     return {}, last[:120]
 
 
@@ -109,7 +110,18 @@ def main():
         posts, errors = [], []
         if "error" in media_res:
             errors.append("게시물: " + media_res["error"].get("message", "")[:120])
-        for m in media_res.get("data", []):
+        # 한 페이지에 30개보다 적게 오는 계정이 있어, 30개가 찰 때까지 다음 페이지를 읽는다
+        items, page_res = list(media_res.get("data", [])), media_res
+        for _ in range(5):
+            after = ((page_res.get("paging") or {}).get("cursors") or {}).get("after")
+            if len(items) >= POSTS or not after or not (page_res.get("paging") or {}).get("next"):
+                break
+            page_res = call(f"{ig['id']}/media", access_token=ptoken, limit=POSTS, after=after,
+                            fields="id,caption,media_type,media_product_type,permalink,thumbnail_url,media_url,timestamp,like_count,comments_count")
+            if "error" in page_res:
+                break
+            items += page_res.get("data", [])
+        for m in items[:POSTS]:
             is_reel = m.get("media_product_type") == "REELS"
             ins, err = media_insights(m["id"], ptoken, is_reel)
             if err and len(errors) < 3:
