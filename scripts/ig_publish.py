@@ -24,6 +24,8 @@ GRAPH = "https://graph.facebook.com/v21.0/"
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "data" / "published.json"
 KST = dt.timezone(dt.timedelta(hours=9))
+WAIT_AHEAD = dt.timedelta(minutes=100)  # 예약까지 이 시간 이내면 실행을 유지하고 정각까지 기다렸다 올린다 (GitHub 예약 실행이 자주 늦기 때문)
+PREFIX_ACCOUNT = {"JP": "yuzu.diary.jp", "TW": "ian.diary.tw", "TH": "praew.diary.th", "US": "tessa.diary.us"}  # 계정 뒤바뀜 방지
 LATE_LIMIT = dt.timedelta(hours=6)   # 예약 시간이 6시간 넘게 지났으면 올리지 않고 'missed'로 남김
 ALLOWED_ACCOUNTS = {a.strip() for a in os.environ.get("ALLOWED_ACCOUNTS", "otenaclinic_tw").split(",") if a.strip()}
 
@@ -71,7 +73,37 @@ def load_queue(url):
     return list(csv.DictReader(io.StringIO(text)))
 
 
-def publish(ig_id, token, video_url, caption):
+def account_problem(rid, acc):
+    """영상 번호의 나라와 계정이 다르면 이유를 돌려준다 (올리지 않음)"""
+    want = PREFIX_ACCOUNT.get(rid.split("-")[0].upper())
+    if want and acc != want:
+        return f"계정 불일치: {rid} 는 {want} 에만 올릴 수 있는데 {acc} 로 적혀 있음"
+    return None
+
+
+def still_approved(url, rid, at, row):
+    """올리기 직전에 시트를 다시 읽어, 그 사이 취소·수정된 줄은 올리지 않는다"""
+    for r in load_queue(url):
+        if (r.get("id") or "").strip() == rid:
+            return ((r.get("status") or "").strip().lower() == "approved"
+                    and (r.get("publish_at") or "").strip() == row["publish_at"].strip()
+                    and (r.get("video_url") or "").strip() == row["video_url"].strip()
+                    and (r.get("account") or "").strip() == row["account"].strip()
+                    and (r.get("caption") or "") == (row.get("caption") or ""))
+    return False
+
+
+def already_posted(ig_id, token, caption):
+    """최근 게시물에 같은 캡션이 있으면 이미 올라간 것으로 본다 (중복 게시 방지)"""
+    norm = lambda t: "".join((t or "").split())
+    res = call(f"{ig_id}/media", fields="id,caption,permalink", limit=10, access_token=token)
+    for m in res.get("data", []):
+        if norm(caption) and norm(m.get("caption")) == norm(caption):
+            return {"media_id": m["id"], "permalink": m.get("permalink"), "note": "이미 올라가 있어 다시 올리지 않음"}
+    return None
+
+
+def publish(ig_id, token, video_url, caption, at=None, recheck=None):
     c = call(f"{ig_id}/media", "POST", media_type="REELS", is_ai_generated="true", video_url=video_url,
              caption=caption, share_to_feed="true", access_token=token)
     if "error" in c:
@@ -87,6 +119,16 @@ def publish(ig_id, token, video_url, caption):
         time.sleep(10)
     else:
         return None, "영상 처리 시간 초과"
+    if at:
+        wait = (at - dt.datetime.now(KST)).total_seconds()
+        if wait > 0:
+            print(f"예약 시간까지 {int(wait)}초 기다림", flush=True)
+            time.sleep(wait)
+        if recheck and not recheck():
+            return None, "SKIP"
+        dup = already_posted(ig_id, token, caption)
+        if dup:
+            return dup, None
     p = call(f"{ig_id}/media_publish", "POST", creation_id=cid, access_token=token)
     if "error" in p:
         return None, "게시 실패: " + p["error"].get("message", "")
@@ -120,11 +162,11 @@ def main():
         if not rid or rid.startswith("_") or rid in log or (row.get("status") or "").strip().lower() != "approved":
             continue
         try:
-            at = dt.datetime.strptime(row["publish_at"].strip(), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+            at = dt.datetime.strptime(row["publish_at"].strip()[:16], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
         except Exception:
             log[rid] = {"result": "failed", "error": "publish_at 형식 오류", "at": now.isoformat()}
             continue
-        if at > now:
+        if at > now + WAIT_AHEAD:
             continue
         if now - at > LATE_LIMIT:
             log[rid] = {"result": "missed", "scheduled": at.isoformat(), "at": now.isoformat()}
@@ -136,6 +178,11 @@ def main():
         accs = accounts(token)
         for at, rid, row in sorted(due):
             acc = row["account"].strip().lstrip("@").lower()
+            bad = account_problem(rid, acc)
+            if bad:
+                log[rid] = {"result": "failed", "error": bad, "at": now.isoformat()}
+                print(rid, bad)
+                continue
             if acc not in ALLOWED_ACCOUNTS:
                 log[rid] = {"result": "failed", "error": f"허용되지 않은 계정 {acc}", "at": now.isoformat()}
                 continue
@@ -143,7 +190,11 @@ def main():
                 log[rid] = {"result": "failed", "error": f"토큰으로 관리하지 않는 계정 {acc}", "at": now.isoformat()}
                 continue
             ig_id, ptoken = accs[acc]
-            res, err = publish(ig_id, ptoken, row["video_url"].strip(), row.get("caption", ""))
+            res, err = publish(ig_id, ptoken, row["video_url"].strip(), row.get("caption", ""),
+                               at=at, recheck=lambda: still_approved(url, rid, at, row))
+            if err == "SKIP":
+                print(rid, "대기 중 시트가 바뀌어 이번에는 올리지 않음")
+                continue
             entry = {"account": acc, "scheduled": at.isoformat(), "at": dt.datetime.now(KST).isoformat()}
             if err:
                 entry.update(result="failed", error=err[:300])
