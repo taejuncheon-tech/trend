@@ -126,6 +126,7 @@ const DAY = 864e5, now = Date.now();
 
 const accts = DATA.accounts.filter(a => !ONLY_AI || AI[a.username]).map(a => {
   if(ONLY_AI && RENAMED[a.username]) a = {...a, username:RENAMED[a.username][0], name:RENAMED[a.username][1], avatar:''};
+  if(a.name==='Dol & Mun') a = {...a, name:'柊木ゆず Yuzu'}; // 인스타 이름은 2027-01-01부터 변경 가능
   const h = a.history||[];
   const weekAgo = h.filter(x => new Date(x.date).getTime() <= now-7*DAY).pop() || h[0];
   const recent = a.posts.filter(p => now-new Date(p.posted).getTime() <= 7*DAY);
