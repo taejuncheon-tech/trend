@@ -29,7 +29,7 @@
 | 기획팀 | agents/planning.md | 페르소나·회사·국적에 맞춘 기획 |
 | 기획 검수팀 | agents/qa-plan.md | 흥행 심사(현지 트렌드·예상 조회수) → 훅·페르소나 일치·베끼기·중복 |
 | 현지화팀 | agents/localization.md | 원어민 작가 → 원어민 비평가 → 역번역 (3단계, 서로 다른 에이전트) |
-| 법률자문팀 | agents/legal.md | 국가별 의료광고·표기·금기 |
+| 법률자문팀 | agents/legal.md | 해외 의료광고 규정만 (안무·음원·밈은 보지 않음) |
 | 3D 블렌더팀 | agents/blender-3d.md | 컷별 3D 프리비즈·카메라 구도·동선 |
 | 디자인·제작팀 | agents/production.md | 프레임 → 영상 → 자막 → 썸네일 (프리비즈 레퍼런스 필수) |
 | VFX팀 | agents/vfx.md | 합성·결함 수정·색 맞추기·화질 |
