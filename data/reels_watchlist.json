@@ -36,7 +36,10 @@
   "emiri_hemmi",
   "misa_eto_official",
   "loft_official",
-  "cosmekitchen"
+  "cosmekitchen",
+  "museroom0519",
+  "chan_maru7",
+  "haruka_used"
  ],
  "TW": [
   "sephoratw"
@@ -47,14 +50,16 @@
   "chloemorello"
  ],
  "_candidates": {
-  "KR": [],
+  "KR": [
+   "j._.make"
+  ],
   "US": [],
-  "SG": [],
+  "SG": [
+   "aimrunnn"
+  ],
   "TH": [],
   "JP": [
-   "museroom0519",
-   "chan_maru7",
-   "haruka_used"
+   "naru._.um"
   ],
   "TW": [],
   "AU": []
