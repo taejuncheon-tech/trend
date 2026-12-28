@@ -37,7 +37,8 @@
 | 음성 검수팀 | agents/qa-audio.md | 대사 일치·발음·목소리 일관성·연기·음질·싱크 |
 | 자막·편집 검수팀 | agents/qa-subtitle.md | 폰트·안전 영역·오탈자·싱크·썸네일 |
 | 개발팀 | agents/dev.md | 업로드 대기열·예약·토큰·실패 감시 |
-| 성과분석팀 | agents/analytics.md | 평일 성과 보고, 다음 기획에 반영 |
+| 성과분석팀 | agents/analytics.md | 평일 성과 보고, 숫자 수집·정리 |
+| 퍼포먼스 마케팅팀 | agents/performance.md | 그 숫자로 결정: 키우기·고치기·접기, 시험, 크레딧 배분, 광고 제안 |
 
 ## 독립성 원칙 (가장 중요)
 - 만든 팀과 검수하는 팀은 **반드시 다른 서브에이전트**다. 검수 에이전트에게는 결과물과 해당 지침만 주고, 만든 쪽의 의도 설명이나 자기 평가를 주지 않는다.
@@ -46,6 +47,7 @@
 
 ## 하루 순서
 1. **준비** — 이 파일, brand.md, active 국가 파일, 어제 성과(analytics 결과), `published.json` 토큰 상태를 읽는다.
+1-1. **퍼포먼스 마케팅팀** → 어제까지의 성과로 나라별 판정과 오늘의 시험 1개, 편수·크레딧 배분을 정해 트렌드팀·기획팀에 넘긴다. 게시물이 5개 미만인 계정은 판단하지 않고 시험만 정한다.
 2. **트렌드팀** → '소재 창고' 탭을 갱신해 나라마다 쓸 수 있는 소재를 10개 이상 유지하고(현지 + 한국발), 오늘 후보를 최대 6개 고른다. 그 나라 SNS에서 유행 중이라는 근거가 있는 것만.
 3. **기획팀** → 국가별 2편 기획 (후보 중 선택).
 3-1. **기획 검수팀 1단계(흥행 심사)** — 편마다 ① 그 나라 SNS에서 지금 타고 있는 소재인지 ② 예상 조회수를 직접 확인해 합격/불합격을 정한다(qa-plan.md). 불합격은 다른 트렌드로 다시 기획하고, 2번까지 합격이 없으면 그 자리는 비운다. **불합격 기획은 승인 1에 올리지 않는다.**
@@ -95,7 +97,7 @@
 ## 팀 현황 기록 (가상 사무실 화면용, 반드시)
 - 구글 시트 '팀 현황' 탭에 팀이 **일을 시작할 때와 끝날 때마다** 한 줄씩 추가한다(append, 기존 줄 수정 X). 사무실 화면: https://taejuncheon-tech.github.io/trend/office/
 - 열: `time`(한국 시간 'YYYY-MM-DD HH:MM:SS') | `clinic`(오테나/세니아) | `country`(TW/TH/JP/EN/CN) | `team` | `item`(예 TW-20261228-1, 국가 전체 작업이면 비움) | `status` | `message`(한국어 한 줄, 30자 이내)
-- `team` 값은 아래 중 하나만: pm(총괄), trend, planning, qa-plan, loc-writer, loc-critic, loc-back, legal, blender, production, vfx, qa-visual, qa-audio, qa-subtitle, dev, analytics
+- `team` 값은 아래 중 하나만: pm(총괄), trend, planning, qa-plan, loc-writer, loc-critic, loc-back, legal, blender, production, vfx, qa-visual, qa-audio, qa-subtitle, dev, analytics, performance
 - `status` 값은 아래 중 하나만: 작업중, 통과, 불합격, 승인대기, 승인, 반려, 완료, 오류
 - 승인 요청은 team=pm, status=승인대기 / 사용자 답을 받으면 pm, 승인 또는 반려. 업로드 대기 등록이 끝나면 dev, 완료.
 - 여러 줄을 한 번에 몰아 쓰지 말고 실제 진행 순서대로 그때그때 쓴다.
