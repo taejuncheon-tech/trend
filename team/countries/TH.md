@@ -1,8 +1,8 @@
 # TH — 태국
 
 상태: 준비 중 (캐릭터 이름 미정 — 이름 확정·계정 토큰 연결 후 active)
-계정: otenaclinic_th (아이디 변경 예정)
-상담: LINE @otenaclinic.th — https://lin.ee/UJ1UcDp
+계정: otenaclinic_th (아이디는 캐릭터에 맞게 변경 예정)
+상담 안내: 없음. 캡션·대사·상단문구·프로필에 LINE·WhatsApp·링크, 예약·상담 유도 문구를 넣지 않는다.
 
 ## 캐릭터 (이름 미정 — 후보 Ploy / Praew / Fah / Mint)
 - 20대 중반 여성, 방콕의 하이소(ไฮโซ) 집안 딸인데 털털한 언니 — "하이소인데 털털" 반전.
