@@ -102,7 +102,7 @@
   <section class="detail" id="detail" hidden></section>
 </div>
 
-<script src="../data/accounts.js?v=1"></script>
+<script>document.write('<script src="../data/accounts.js?v='+Date.now()+'"><\/script>');</script>
 <script>
 (() => {
 const DATA = window.ACCOUNTS || {accounts: []};
