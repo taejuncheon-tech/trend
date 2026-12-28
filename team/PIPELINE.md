@@ -62,6 +62,14 @@
 - 생성 전 반드시 estimate, 생성 후 실제 사용량 기록.
 - Seedream 이미지는 한 번에 1장만.
 
+## 팀 현황 기록 (가상 사무실 화면용, 반드시)
+- 구글 시트 '팀 현황' 탭에 팀이 **일을 시작할 때와 끝날 때마다** 한 줄씩 추가한다(append, 기존 줄 수정 X). 사무실 화면: https://taejuncheon-tech.github.io/trend/office/
+- 열: `time`(한국 시간 'YYYY-MM-DD HH:MM:SS') | `clinic`(오테나/세니아) | `country`(TW/TH/JP/EN/CN) | `team` | `item`(예 TW-20261228-1, 국가 전체 작업이면 비움) | `status` | `message`(한국어 한 줄, 30자 이내)
+- `team` 값은 아래 중 하나만: pm(총괄), trend, planning, qa-plan, loc-writer, loc-critic, loc-back, legal, production, qa-visual, qa-audio, qa-subtitle, dev, analytics
+- `status` 값은 아래 중 하나만: 작업중, 통과, 불합격, 승인대기, 승인, 반려, 완료, 오류
+- 승인 요청은 team=pm, status=승인대기 / 사용자 답을 받으면 pm, 승인 또는 반려. 업로드 대기 등록이 끝나면 dev, 완료.
+- 여러 줄을 한 번에 몰아 쓰지 말고 실제 진행 순서대로 그때그때 쓴다.
+
 ## 기록
 - '기획 승인' 탭: 기획·검수 결과·결정.
 - '업로드 대기' 탭: 완성본·예약.
