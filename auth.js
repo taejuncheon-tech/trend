@@ -3,7 +3,7 @@
  * 비밀번호는 저장하지 않는다 (PBKDF2-SHA256 해시만 저장).
  */
 (function () {
-  var AUTH_CODE = '';
+  var AUTH_CODE = 'v1:310000:W3LdlAm4Qlb/6QHcc0Ghbw==:0+PlBBawfQ00ndMnul6HA1n26hXlqpbqFaWnqDRz/mU=';
   var DAYS = 30;
   var KEY = 'trend_auth_v1';
 
