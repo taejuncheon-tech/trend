@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script src="../auth.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>계정 성과 · SNS 트렌드 아카이브</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --ivory:#FBF9F5; --paper:#FFFFFF; --sand:#F1ECE3; --line:#E6DFD3;
+    --ink:#2B2620; --sub:#7A7064; --faint:#A79C8E; --gold:#B8925A;
+    --up:#1E8A5F; --down:#C2334D;
+    --serif:'Noto Serif KR',serif; --sans:Pretendard,'Apple SD Gothic Neo',sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0 18px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:19px}
+  .brand small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--faint);margin-top:2px}
+  nav a{font-size:14px;color:var(--sub);text-decoration:none;margin-left:18px;border-bottom:1px solid transparent;padding:6px 0}
+  nav a:hover,nav a:focus-visible{color:var(--ink);border-color:var(--gold)}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.6vw,48px);line-height:1.25;margin:26px 0 8px;letter-spacing:-.01em}
+  .lede{color:var(--sub);margin:0 0 26px}
+  .lede b{color:var(--ink)}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .seg{display:inline-flex;background:var(--sand);border-radius:999px;padding:4px}
+  .seg button{font:inherit;font-size:14px;border:0;background:none;color:var(--sub);padding:7px 16px;border-radius:999px;cursor:pointer}
+  .seg button.on{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(43,38,32,.12)}
+  .seg button:focus-visible{outline:2px solid var(--gold)}
+  .plat{font-size:13px;color:var(--sub);display:flex;gap:14px}
+  .plat span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px;background:var(--up)}
+  .plat span.off::before{background:var(--faint)}
+  .sum{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
+  .sum div{padding:16px 18px;border-right:1px solid var(--line)}
+  .sum div:last-child{border-right:0}
+  .sum dt{font-size:12.5px;color:var(--sub)}
+  .sum dd{margin:2px 0 0;font-family:var(--serif);font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .acct{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .15s}
+  .acct:hover{border-color:var(--faint)}
+  .acct.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+  .acct:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .who{display:flex;gap:12px;align-items:center}
+  .who img,.who .ph{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--sand);flex:none}
+  .who b{display:block;font-size:15px}
+  .who small{color:var(--sub);font-size:12.5px}
+  .tag{display:inline-block;font-size:11.5px;color:var(--sub);background:var(--sand);border-radius:6px;padding:0 7px;margin-left:4px}
+  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+  .nums div{font-size:12px;color:var(--sub)}
+  .nums b{display:block;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .d{font-size:12px;font-weight:600}.d.up{color:var(--up)}.d.down{color:var(--down)}
+  .detail{margin:34px 0 60px}
+  .detail h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 4px}
+  .detail .meta{color:var(--sub);font-size:13.5px;margin:0 0 18px}
+  .chart{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:18px}
+  .chart h3,.tbl h3{font-size:14px;margin:0 0 8px}
+  .chart svg{width:100%;height:120px;display:block}
+  .tbl{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:820px}
+  th{font-weight:600;color:var(--sub);text-align:right;padding:8px 8px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+  th:first-child,th:nth-child(2){text-align:left}
+  th[aria-sort]::after{content:" ↓";color:var(--gold)}
+  td{padding:9px 8px;border-bottom:1px solid var(--sand);text-align:right;font-variant-numeric:tabular-nums;vertical-align:middle}
+  td.post{text-align:left;display:flex;gap:10px;align-items:center;min-width:280px}
+  td.post img,td.post .ph{width:40px;height:52px;object-fit:cover;border-radius:6px;background:var(--sand);flex:none}
+  td.post a{text-decoration:none}
+  td.post a:hover{text-decoration:underline}
+  td.date{text-align:left;color:var(--sub);white-space:nowrap}
+  .best{background:#FBF5EA}
+  .empty{color:var(--sub);padding:30px 0;text-align:center}
+  .note{font-size:12.5px;color:var(--faint);margin-top:10px}
+  .err{font-size:12.5px;color:var(--down);margin-top:8px}
+  @media (max-width:720px){.sum{grid-template-columns:repeat(2,1fr)}.sum div:nth-child(2){border-right:0}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">SNS 트렌드 아카이브<small>우리 계정 성과</small></div>
+    <nav><a href="../">트렌드</a><a href="../office/">AI영상팀</a></nav>
+  </header>
+
+  <h1>계정 성과</h1>
+  <p class="lede" id="lede">불러오는 중…</p>
+
+  <div class="bar">
+    <div class="seg" role="tablist" aria-label="병원">
+      <button role="tab" data-g="all" class="on" aria-selected="true">전체</button>
+      <button role="tab" data-g="오테나" aria-selected="false">오테나</button>
+      <button role="tab" data-g="세니아" aria-selected="false">세니아</button>
+      <button role="tab" data-g="기타" aria-selected="false">기타</button>
+    </div>
+    <div class="plat"><span>인스타그램 연결됨</span><span class="off">틱톡 연결 준비 중</span></div>
+  </div>
+
+  <dl class="sum" id="sum"></dl>
+  <div class="grid" id="grid"></div>
+  <section class="detail" id="detail" hidden></section>
+</div>
+
+<script src="../data/accounts.js?v=1"></script>
+<script>
+(() => {
+const DATA = window.ACCOUNTS || {accounts: []};
+const COUNTRY = [[/(_|\.)tw$/, '대만'], [/(_|\.)th$/, '태국'], [/(_|\.)jp$/, '일본'], [/(_|\.)en$/, '영어권'], [/(_|\.)cn$/, '중화권']];
+function group(u){ if(/^oten|^ian\./.test(u)) return '오테나'; if(/^xenia|^dol\.and\.mun/.test(u)) return '세니아'; return '기타'; }
+function country(u){ for(const [re,n] of COUNTRY) if(re.test(u)) return n; return ''; }
+const fmt = n => n==null ? '–' : n>=10000 ? (n/10000).toFixed(n>=100000?0:1).replace(/\.0$/,'')+'만' : n.toLocaleString('ko-KR');
+const kst = s => new Date(new Date(s).getTime()+9*3600e3);
+const dstr = s => { const d=kst(s); return `${d.getUTCMonth()+1}/${d.getUTCDate()}`; };
+const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const DAY = 864e5, now = Date.now();
+
+const accts = DATA.accounts.map(a => {
+  const h = a.history||[];
+  const weekAgo = h.filter(x => new Date(x.date).getTime() <= now-7*DAY).pop() || h[0];
+  const recent = a.posts.filter(p => now-new Date(p.posted).getTime() <= 7*DAY);
+  const reels = a.posts.filter(p => p.type==='릴스' && p.views!=null).slice(0,10);
+  return {...a, g:group(a.username), c:country(a.username),
+    d7: weekAgo && a.followers!=null && h.length>1 ? a.followers-weekAgo.followers : null,
+    posts7: recent.length, views7: recent.reduce((s,p)=>s+(p.views||0),0),
+    avgViews: reels.length ? Math.round(reels.reduce((s,p)=>s+p.views,0)/reels.length) : null};
+});
+
+let G='all', sel=null, sortKey='posted';
+function shown(){ return accts.filter(a => G==='all'||a.g===G); }
+
+function render(){
+  const list = shown();
+  document.getElementById('lede').innerHTML = DATA.updated
+    ? `인스타 계정 <b>${accts.length}개</b>의 팔로워와 게시물 반응을 6시간마다 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
+    : '아직 수집된 데이터가 없어요. 첫 수집이 끝나면 여기에 계정이 나타나요.';
+  const sum = (f) => list.reduce((s,a)=>s+(f(a)||0),0);
+  document.getElementById('sum').innerHTML = [
+    ['계정', list.length+'개'], ['총 팔로워', fmt(sum(a=>a.followers))],
+    ['최근 7일 게시물', sum(a=>a.posts7)+'개'], ['최근 7일 조회', fmt(sum(a=>a.views7))]
+  ].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  document.getElementById('grid').innerHTML = list.length ? list.map(a => `
+    <button class="acct${sel===a.username?' on':''}" data-u="${esc(a.username)}">
+      <div class="who">${a.avatar?`<img src="${esc(a.avatar)}" alt="" loading="lazy">`:'<span class="ph"></span>'}
+        <div><b>@${esc(a.username)}</b><small>${esc(a.name||'')}</small><div><span class="tag">${a.g}</span>${a.c?`<span class="tag">${a.c}</span>`:''}</div></div></div>
+      <div class="nums">
+        <div>팔로워<b>${fmt(a.followers)}</b>${a.d7!=null?`<span class="d ${a.d7>=0?'up':'down'}">${a.d7>=0?'+':''}${a.d7} (7일)</span>`:''}</div>
+        <div>7일 게시물<b>${a.posts7}</b></div>
+        <div>평균 조회<b>${fmt(a.avgViews)}</b><span class="d">최근 릴스</span></div>
+      </div>
+    </button>`).join('') : '<p class="empty">이 병원에 연결된 계정이 없어요.</p>';
+  document.querySelectorAll('.acct').forEach(b=>b.addEventListener('click',()=>{ sel = sel===b.dataset.u?null:b.dataset.u; render(); if(sel) document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'start'}); }));
+  renderDetail();
+}
+
+function spark(h){
+  const pts=h.filter(x=>x.followers!=null);
+  if(pts.length<2) return '<p class="note">팔로워 추이는 이틀 이상 쌓이면 보여요.</p>';
+  const W=1000,H=120,P=10, vs=pts.map(p=>p.followers), lo=Math.min(...vs), hi=Math.max(...vs), r=hi-lo||1;
+  const xy=pts.map((p,i)=>[P+i*(W-2*P)/(pts.length-1), H-P-(p.followers-lo)/r*(H-2*P)]);
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="팔로워 추이 ${lo}에서 ${vs[vs.length-1]}">
+    <polyline fill="none" stroke="#B8925A" stroke-width="2.5" vector-effect="non-scaling-stroke" points="${xy.map(p=>p.join(',')).join(' ')}"/>
+    <circle cx="${xy[xy.length-1][0]}" cy="${xy[xy.length-1][1]}" r="4" fill="#2B2620"/></svg>
+    <p class="note">${pts[0].date} ${fmt(pts[0].followers)} → ${pts[pts.length-1].date} ${fmt(vs[vs.length-1])}</p>`;
+}
+
+const COLS=[['posted','올린 날'],['caption','게시물'],['views','조회'],['reach','도달'],['likes','좋아요'],['comments','댓글'],['shares','공유'],['saved','저장'],['rate','참여율'],['avg_watch_ms','평균 시청']];
+function renderDetail(){
+  const box=document.getElementById('detail'), a=accts.find(x=>x.username===sel);
+  if(!a){ box.hidden=true; return; }
+  box.hidden=false;
+  const posts=a.posts.map(p=>({...p, rate: p.interactions!=null&&p.reach ? p.interactions/p.reach : null}));
+  posts.sort((x,y)=> sortKey==='posted' ? new Date(y.posted)-new Date(x.posted) : (y[sortKey]??-1)-(x[sortKey]??-1));
+  const maxViews=Math.max(0,...posts.map(p=>p.views||0));
+  box.innerHTML = `<h2>@${esc(a.username)}</h2>
+    <p class="meta">${esc(a.name||'')} · 팔로워 ${fmt(a.followers)} · 게시물 ${fmt(a.media_count)} · <a href="https://www.instagram.com/${esc(a.username)}/" target="_blank" rel="noopener">인스타에서 열기</a></p>
+    <div class="chart"><h3>팔로워 추이</h3>${spark(a.history||[])}</div>
+    <div class="tbl"><h3>최근 게시물 ${posts.length}개</h3>
+    ${posts.length?`<table><thead><tr>${COLS.map(([k,l])=>`<th data-k="${k}"${k===sortKey?' aria-sort="descending"':''}>${l}</th>`).join('')}</tr></thead><tbody>
+    ${posts.map(p=>`<tr class="${p.views&&p.views===maxViews?'best':''}">
+      <td class="date">${dstr(p.posted)}</td>
+      <td class="post">${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy">`:'<span class="ph"></span>'}<a href="${esc(p.url)}" target="_blank" rel="noopener"><span class="tag">${p.type}</span> ${esc((p.caption||'').slice(0,60))||'(캡션 없음)'}</a></td>
+      <td>${fmt(p.views)}</td><td>${fmt(p.reach)}</td><td>${fmt(p.likes)}</td><td>${fmt(p.comments)}</td><td>${fmt(p.shares)}</td><td>${fmt(p.saved)}</td>
+      <td>${p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'}</td><td>${p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'}</td></tr>`).join('')}
+    </tbody></table>`:'<p class="empty">게시물이 없어요.</p>'}
+    <p class="note">참여율 = 반응 수(좋아요·댓글·공유·저장) ÷ 도달. 노란 줄은 조회수가 가장 높은 게시물이에요. 제목을 누르면 정렬이 바뀌어요.</p>
+    ${a.errors&&a.errors.length?`<p class="err">일부 지표를 못 가져왔어요: ${esc(a.errors[0])}</p>`:''}</div>`;
+  box.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{ if(th.dataset.k!=='caption'){ sortKey=th.dataset.k; renderDetail(); } }));
+}
+
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  G=b.dataset.g; sel=null;
+  document.querySelectorAll('.seg button').forEach(x=>{x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b);});
+  render();
+}));
+render();
+})();
+</script>
+</body>
+</html>
