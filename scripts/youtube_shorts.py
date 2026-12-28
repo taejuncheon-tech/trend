@@ -8,6 +8,7 @@ API 키는 PC의 사용자 환경 변수 YOUTUBE_API_KEY에서 읽습니다(저�
 각 영상에 local(그 나라 영상 근거 있음), in_countries(몇 개 나라 목록에 나왔는지)가 붙습니다.
 """
 import datetime as dt
+# 대만·태국(제작 국가)은 현지어 밈 검색 3번 + 인기 급상승 목록을 더 가져온다(할당량 +약 620)
 import json
 import os
 import re
@@ -31,9 +32,11 @@ COUNTRIES = {
     "KR": {"lang": "ko", "beauty": "피부관리|스킨케어|메이크업|피부과"},
     "US": {"lang": "en", "beauty": "skincare|makeup|grwm|dermatologist"},
     "SG": {"lang": "en", "beauty": "skincare|makeup|grwm"},
-    "TH": {"lang": "th", "beauty": "สกินแคร์|แต่งหน้า|ผิว"},
+    "TH": {"lang": "th", "beauty": "สกินแคร์|แต่งหน้า|ผิวหน้า|รีวิวเครื่องสำอาง",
+           "meme": ["มีม|มีมไทย|ตลก|ฮา", "ชาเลนจ์|challenge|เทรนด์", "ชีวิตวัยทำงาน|แฟน|เพื่อนสนิท|คนไทย"]},
     "JP": {"lang": "ja", "beauty": "スキンケア|メイク|美容"},
-    "TW": {"lang": "zh-Hant", "beauty": "保養|化妝|美妝"},
+    "TW": {"lang": "zh-Hant", "beauty": "美妝|化妝教學|皮膚管理|保養品|韓系妝容",
+           "meme": ["迷因|梗|搞笑|爆笑", "挑戰|challenge|台灣", "上班族|情侶|閨蜜|日常"]},
     "AU": {"lang": "en", "beauty": "skincare|makeup|grwm"},
 }
 MAX_SECONDS = 180  # 쇼츠 최대 길이
@@ -86,6 +89,12 @@ def search(region, lang, since, q=None):
     return [it["id"]["videoId"] for it in call("search", **p).get("items", [])]
 
 
+def chart(region):
+    """그 나라 인기 급상승 동영상(쇼츠 길이만 나중에 거른다)."""
+    res = call("videos", part="id", chart="mostPopular", regionCode=region, maxResults=50)
+    return [it["id"] for it in res.get("items", [])]
+
+
 def details(ids):
     out = []
     for i in range(0, len(ids), 50):
@@ -124,10 +133,19 @@ def channel_countries(ids):
     return out
 
 
+SIMPLIFIED = r"[们这说个么时发还么对没吗爱车门问间话让认长东银]"
+
+
 def is_local(v, code):
     """그 나라 영상으로 볼 근거: 채널 국가가 같거나, 그 나라 문자를 쓰거나, 언어 코드가 맞음."""
     if v.get("channel_country") == code:
         return True
+    if code == "TW":
+        # 간체자·대륙/홍콩 채널은 대만 영상으로 보지 않는다
+        if v.get("channel_country") in {"CN", "HK", "MO", "SG", "MY", "VN"}:
+            return False
+        if re.search(SIMPLIFIED, v["title"] + " " + v["description"]):
+            return False
     txt = v["title"] + " " + v["description"]
     if code in SCRIPT and re.search(SCRIPT[code], txt):
         if code == "TW":  # 한자는 일본어에도 쓰이므로 가나가 없을 때만
@@ -145,8 +163,13 @@ def main():
     raw = {}
     for code, c in COUNTRIES.items():
         raw[code] = {}
-        for kind, q in (("general", None), ("beauty", c["beauty"])):
-            vids = [simplify(v) for v in details(search(code, c["lang"], since, q))]
+        jobs = [("general", lambda: search(code, c["lang"], since)),
+                ("beauty", lambda: search(code, c["lang"], since, c["beauty"]))]
+        if c.get("meme"):
+            jobs.append(("meme", lambda: list(dict.fromkeys(i for q in c["meme"] for i in search(code, c["lang"], since, q)))))
+            jobs.append(("chart", lambda: chart(code)))
+        for kind, fn in jobs:
+            vids = [simplify(v) for v in details(fn())]
             raw[code][kind] = [v for v in vids if v["seconds"] <= MAX_SECONDS and not v["kids"]
                                and v["category"] not in SKIP_CATEGORIES]
     # 채널 국가 채우기
@@ -165,10 +188,11 @@ def main():
                 v["in_countries"] = len(seen[v["url"]])
                 v["local"] = is_local(v, code)
             vids.sort(key=lambda v: (not v["local"], -v["views"]))
-            block[kind] = vids[:30]
+            block[kind] = vids[:30] if kind in ("general", "beauty") else [v for v in vids if v["local"]][:40]
         result["countries"][code] = block
-        loc = sum(1 for v in block["general"] + block["beauty"] if v["local"])
-        print(f"{code}: 일반 {len(block['general'])}개, 뷰티 {len(block['beauty'])}개 (그 나라 영상 {loc}개)")
+        loc = sum(1 for k in block for v in block[k] if v["local"])
+        extra = "".join(f", {k} {len(block[k])}개" for k in ("meme", "chart") if k in block)
+        print(f"{code}: 일반 {len(block['general'])}개, 뷰티 {len(block['beauty'])}개{extra} (그 나라 영상 {loc}개)")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = OUT_DIR / f"youtube_{dt.date.today().isoformat()}.json"
     out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")

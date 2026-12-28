@@ -7,6 +7,10 @@
          이후에는 그 토큰을 씁니다(config/ 폴더는 GitHub에 올라가지 않음).
 결과:    data/raw/reels_<오늘날짜>.json
 
+해시태그: watchlist의 "_hashtags"(나라별 현지 해시태그)로 인기 게시물(top_media)도 가져옵니다.
+      우리 계정 1개당 7일에 해시태그 30개까지만 검색할 수 있어서, 한 번 실행에 나라당 7개 이하로 씁니다.
+      (앱에 'Instagram Public Content Access' 기능이 없으면 이 부분만 건너뜁니다.)
+
 판정: 계정의 최근 릴스 조회수 중앙값 대비 몇 배인지(boost)를 계산합니다.
       boost 2.5 이상이면 viral 후보로 표시합니다. 비즈니스·크리에이터 계정만 조회할 수 있습니다.
 """
@@ -103,6 +107,33 @@ def fetch(username, token):
     return res.get("business_discovery", {}), None
 
 
+def hashtag_top(tag, token, since):
+    res = get("ig_hashtag_search", token, user_id=IG_USER_ID, q=tag)
+    if "error" in res:
+        return None, res["error"].get("message", "오류")
+    ids = [d["id"] for d in res.get("data", [])]
+    if not ids:
+        return [], None
+    res = get(ids[0] + "/top_media", token, user_id=IG_USER_ID, limit=50,
+              fields="id,caption,media_type,media_product_type,permalink,like_count,comments_count,timestamp")
+    if "error" in res:
+        return None, res["error"].get("message", "오류")
+    out = []
+    for m in res.get("data", []):
+        if m.get("media_type") != "VIDEO":
+            continue
+        try:
+            ts = dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
+        except Exception:
+            continue
+        if ts < since:
+            continue
+        out.append({"url": m.get("permalink"), "hashtag": "#" + tag, "posted": m["timestamp"][:10],
+                    "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                    "caption": (m.get("caption") or "")[:300]})
+    return out, None
+
+
 def main():
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 14
     since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
@@ -113,6 +144,22 @@ def main():
     out = {"collected_at": dt.datetime.now().isoformat(timespec="minutes"), "days": days,
            "countries": {}, "failed": [], "promoted": []}
     countries = [c for c in watch if not c.startswith("_")]
+    out["hashtags"] = {}
+    for country, tags in (watch.get("_hashtags") or {}).items():
+        found, notes = {}, []
+        for tag in tags[:7]:
+            items, err = hashtag_top(tag.lstrip("#"), token, since)
+            time.sleep(0.5)
+            if err:
+                notes.append(f"#{tag}: {err[:100]}")
+                if "permission" in err.lower() or "public content" in err.lower() or "(#10)" in err:
+                    break  # 권한이 없으면 나머지도 실패하므로 중단
+                continue
+            for it in items:
+                found.setdefault(it["url"], it)
+        lst = sorted(found.values(), key=lambda r: (r["likes"] or 0), reverse=True)
+        out["hashtags"][country] = {"items": lst[:40], "errors": notes}
+        print(f"{country} 해시태그: 인기 영상 {len(lst)}개" + (f" (오류 {len(notes)}건: {notes[0]})" if notes else ""))
     for country in countries:
         active = [u.lstrip("@").strip() for u in watch.get(country, []) if u.strip()]
         trial = [u.lstrip("@").strip() for u in cands.get(country, []) if u.strip()]
