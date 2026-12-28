@@ -29,14 +29,15 @@ API = "https://www.googleapis.com/youtube/v3/"
 
 # 나라 코드: 검색 지역, 언어, 뷰티 검색어
 COUNTRIES = {
-    "KR": {"lang": "ko", "beauty": "피부관리|스킨케어|메이크업|피부과"},
+    "KR": {"lang": "ko", "beauty": "피부관리|스킨케어|메이크업|피부과",
+           "meme": ["챌린지|challenge|아이돌", "밈|요즘유행|릴스유행"]},
     "US": {"lang": "en", "beauty": "skincare|makeup|grwm|dermatologist"},
     "SG": {"lang": "en", "beauty": "skincare|makeup|grwm"},
     "TH": {"lang": "th", "beauty": "สกินแคร์|แต่งหน้า|ผิวหน้า|รีวิวเครื่องสำอาง",
-           "meme": ["มีม|มีมไทย|ตลก|ฮา", "ชาเลนจ์|challenge|เทรนด์", "ชีวิตวัยทำงาน|แฟน|เพื่อนสนิท|คนไทย"]},
+           "meme": ["มีม|มีมไทย|ตลก|ฮา", "ชาเลนจ์|challenge|เทรนด์", "ชีวิตวัยทำงาน|แฟน|เพื่อนสนิท|คนไทย", "เกาหลี|kpop challenge|เต้นโคฟเวอร์"]},
     "JP": {"lang": "ja", "beauty": "スキンケア|メイク|美容"},
     "TW": {"lang": "zh-Hant", "beauty": ["台灣 皮膚科 醫美", "化妝教學 妝容 分享", "保養品 開箱 推薦"],
-           "meme": ["迷因|梗|搞笑|爆笑", "挑戰|challenge|台灣", "上班族|情侶|閨蜜|日常"]},
+           "meme": ["迷因|梗|搞笑|爆笑", "挑戰|challenge|台灣", "上班族|情侶|閨蜜|日常", "韓國|韓團|韓星|翻跳"]},
     "AU": {"lang": "en", "beauty": "skincare|makeup|grwm"},
 }
 MAX_SECONDS = 180  # 쇼츠 최대 길이
@@ -201,9 +202,14 @@ def main():
                 v["local"] = is_local(v, code)
             vids.sort(key=lambda v: (not v["local"], -v["views"]))
             block[kind] = vids[:30] if kind in ("general", "beauty") else [v for v in vids if v["local"]][:40]
+        if code in ("TW", "TH"):
+            # 한국 영상이 그 나라 목록에도 올라온 것 = 한국 유행이 넘어가는 신호
+            spill = {v["url"]: v for l in b.values() for v in l
+                     if not v["local"] and (v["channel_country"] == "KR" or re.search(SCRIPT["KR"], v["title"]))}
+            block["kr_spill"] = sorted(spill.values(), key=lambda v: -v["views"])[:30]
         result["countries"][code] = block
         loc = sum(1 for k in block for v in block[k] if v["local"])
-        extra = "".join(f", {k} {len(block[k])}개" for k in ("meme", "chart") if k in block)
+        extra = "".join(f", {k} {len(block[k])}개" for k in ("meme", "chart", "kr_spill") if k in block)
         print(f"{code}: 일반 {len(block['general'])}개, 뷰티 {len(block['beauty'])}개{extra} (그 나라 영상 {loc}개)")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = OUT_DIR / f"youtube_{dt.date.today().isoformat()}.json"
