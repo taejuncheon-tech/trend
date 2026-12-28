@@ -4,7 +4,7 @@ window.TRENDS = {
    "id": "2026-W52",
    "label": "2026년 12월 4주",
    "date": "2026-12-27",
-   "collected_at": "2026-12-28T10:30:00+09:00",
+   "collected_at": "2026-12-28T11:20:00+09:00",
    "partial": false,
    "items": [
     {
@@ -212,24 +212,32 @@ window.TRENDS = {
      "country": "KR",
      "field": "beauty",
      "platforms": [
+      "reels",
       "shorts"
      ],
      "title": "다이소 스티커로 자개 메이크업 따라 하기",
      "timing": "go",
-     "timing_note": "12/23 공개, 단일 영상이라 근거 약함",
+     "timing_note": "12/23 공개, 평소의 6.2배·한 크리에이터",
      "metric": {
-      "text": "유튜브 쇼츠 조회 435,200 · 좋아요 11,359",
+      "text": "인스타그램 릴스 조회 928,004 · 좋아요 39,072",
       "source_type": "platform"
      },
      "summary": "'전설의 자개 메이크업'을 다이소 스티커로 재현해 보는 쇼츠다. 화려한 전문가 메이크업을 누구나 살 수 있는 재료로 시도한다는 점이 눈길을 끈다. 따라 할 룩과 재료를 먼저 알려 주고 완성까지 가는 도전 형식이다.",
      "idea": "자개처럼 은은한 광을 주제로, 의료진이 겨울철 피부 광을 위한 보습 순서를 보여 주고 리쥬란 상담 때 자주 받는 질문 하나에 답한다.",
      "videos": [
       {
+       "url": "https://www.instagram.com/reel/DhS4_goz38-/",
+       "platform": "reels",
+       "creator": "@j._.make",
+       "views": "조회 928,004",
+       "note": "릴스 버전 (12/23)"
+      },
+      {
        "url": "https://www.youtube.com/shorts/Jbbkavr5nkQ",
        "platform": "shorts",
        "creator": "MiSO 미소",
        "views": "조회 435,200",
-       "note": "원본 (12/23)"
+       "note": "쇼츠 버전 (12/23)"
       }
      ]
     },
@@ -398,12 +406,57 @@ window.TRENDS = {
      ]
     },
     {
+     "id": "2026-W52-US-04",
+     "category": "meme",
+     "country": "US",
+     "field": "general",
+     "platforms": [
+      "tiktok",
+      "shorts"
+     ],
+     "title": "틱톡이 골라 주는 나의 2027년 인트로 곡 (My 2027 Intro Song)",
+     "timing": "hurry",
+     "timing_note": "12월 중순 시작, 새해 초까지",
+     "metric": {
+      "text": "틱톡 미국 해시태그 #my2027introsong 17위 · 게시물 6,772 · 조회 28,708,974",
+      "source_type": "official"
+     },
+     "summary": "틱톡에서 '내 2027년 인트로 곡'을 검색해 처음 나온 소리를 새해 등장곡으로 삼는 연말 놀이다. 12월 중순 미국에서 시작돼 틱톡 미국 인기 해시태그 17위에 올랐다. 어떤 곡이 걸릴지 모르는 재미가 핵심이고, 사진과 짧은 공개 장면을 붙이는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/oGrXhDdGUJM",
+       "platform": "shorts",
+       "creator": "EricOskey",
+       "views": "",
+       "note": "틱톡에 인트로 곡을 맡기는 버전"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/Vfqvv8ZLFYg",
+       "platform": "shorts",
+       "creator": "Onyx Reid",
+       "views": "",
+       "note": "2026 마무리 곡과 2027 인트로 곡 버전"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Hyperemix 해설 (2026-12-26 업데이트)",
+       "url": "https://hyperemix.com/seasonal/my-2027-intro-song/"
+      },
+      {
+       "label": "Media.io 해설",
+       "url": "https://www.media.io/ai/explore/zone/my-2027-intro-song-trend"
+      }
+     ]
+    },
+    {
      "id": "2026-W52-SG-01",
      "category": "viral",
      "country": "SG",
      "field": "general",
      "platforms": [
-      "shorts"
+      "shorts",
+      "reels"
      ],
      "title": "아이폰 대신 초콜릿을 고른 사람들 (They Picked Chocolate Over an iPhone?)",
      "timing": "go",
@@ -420,6 +473,13 @@ window.TRENDS = {
        "creator": "AimRun",
        "views": "조회 17,228,174",
        "note": "원본 (12/22)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhP4N3AB-MA/",
+       "platform": "reels",
+       "creator": "@aimrunnn",
+       "views": "조회 11,976,900",
+       "note": "릴스 버전 (12/22)"
       }
      ]
     },
@@ -552,6 +612,218 @@ window.TRENDS = {
        "creator": "Farida Beauty",
        "views": "조회 230,426",
        "note": "12화 (12/23)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-02",
+     "category": "viral",
+     "country": "TH",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "수다 떨며 프로처럼 메이크업하기 (เม้ามอยแต่งหน้าแบบโปร)",
+     "timing": "go",
+     "timing_note": "12/21 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 4,283,915 · 좋아요 25,412",
+      "source_type": "platform"
+     },
+     "summary": "전문가처럼 메이크업을 하면서 보는 사람과 계속 수다를 떤다는 콘셉트의 태국 코미디 채널 쇼츠다. 이번 주 태국 뷰티 쇼츠 목록에서 조회수가 가장 높았다. 편하게 말을 걸며 과정을 보여 주는 대화형 형식이다.",
+     "idea": "의료진이나 직원이 저녁 세안과 보습을 하면서 '오늘 상담에서 많이 받은 질문'을 수다처럼 풀어 준다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/C4uRPfc1x2Y",
+       "platform": "shorts",
+       "creator": "3-2 LOL! Zone Thai",
+       "views": "조회 4,283,915",
+       "note": "원본 (12/21)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-03",
+     "category": "meme",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "로블록스 '이 마을에서는' 태국판 (ในเมืองนี้, In This Town)",
+     "timing": "hurry",
+     "timing_note": "12월 중순 이미 유행, 태국판 107만",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,069,665 · 좋아요 16,072",
+      "source_type": "platform"
+     },
+     "summary": "로블록스 그래픽으로 엉뚱한 규칙이 있는 마을을 보여 주는 애니메이션 밈의 태국어 버전이다. 돈 대신 망치로 맞아 값을 치르는 마을에서 아이폰을 사는 편이 107만 회를 넘겼고, 지난주에는 한국 유행으로 소개했다. 규칙 하나를 정하고 '당신이라면?'이라고 묻는 형식이다.",
+     "continuing": true,
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/uPhjYte3Yq8",
+       "platform": "shorts",
+       "creator": "Cheesiejake",
+       "views": "조회 1,069,665",
+       "note": "돈을 안 쓰는 마을 편 (12/24)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/2oJAn1ZgC70",
+       "platform": "shorts",
+       "creator": "dekinvestor",
+       "views": "",
+       "note": "알약을 고르는 마을 편 (공개일 미확인)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-04",
+     "category": "meme",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "직장인 공감 상황극: 거짓 병가와 칼퇴 (ลาป่วย · เลิกงาน)",
+     "timing": "go",
+     "timing_note": "12/24 두 편 모두 100만 회 돌파",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,523,262 · 좋아요 10,077",
+      "source_type": "platform"
+     },
+     "summary": "아프다고 휴가를 냈는데 바닷가에서 사장을 마주치는 상황, 퇴근 시간이 되자마자 집에 가는 상황을 다룬 직장인 공감 쇼츠다. 같은 날 올라온 두 채널의 영상이 각각 152만, 122만 회를 넘겼다. 병가 편은 3D 캐릭터와 AI 음성으로 만들었고, 끝에 '당신이라면 어디 숨을래요?'라고 묻는다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/kS1t9qggGKE",
+       "platform": "shorts",
+       "creator": "Meijiaura",
+       "views": "조회 1,523,262",
+       "note": "거짓 병가 편, 3D·AI 음성 (12/24)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/WO096YbpriM",
+       "platform": "shorts",
+       "creator": "Moon Hand",
+       "views": "조회 1,225,362",
+       "note": "칼퇴 편 (12/24)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-05",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "'○○로 복수하기' 연재 애니메이션 (แก้แค้นด้วย...!?)",
+     "timing": "go",
+     "timing_note": "12/24~26 연속 3편, 한 채널",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,627,773 · 좋아요 13,761",
+      "source_type": "platform"
+     },
+     "summary": "수영장, 놀이기구처럼 매번 다른 소재로 복수한다는 제목의 태국 코믹 애니메이션 연재다. 사흘 동안 올라온 세 편이 84만~162만 회를 기록했다. 제목 틀은 그대로 두고 소재만 바꿔 다음 편을 궁금하게 만드는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/MEqTxK4Rrn4",
+       "platform": "shorts",
+       "creator": "butter bread",
+       "views": "조회 1,627,773",
+       "note": "수영장 편 (12/25)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/K2woWn_jZDg",
+       "platform": "shorts",
+       "creator": "butter bread",
+       "views": "조회 1,146,497",
+       "note": "놀이기구 편 (12/26)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/VZXyRANfJTs",
+       "platform": "shorts",
+       "creator": "butter bread",
+       "views": "조회 845,833",
+       "note": "전 애인을 피해 나무집 짓기 편 (12/24)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-06",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "잘못 들으면 인생이 바뀐다 (ฟังผิดชีวิตเปลี่ยน!)",
+     "timing": "go",
+     "timing_note": "12/25 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,033,936 · 좋아요 5,792",
+      "source_type": "platform"
+     },
+     "summary": "태국에 사는 외국인 크리에이터가 말을 잘못 알아들어 생기는 일을 소재로 한 25초 코미디 쇼츠다. '외국인 남편, 태국인 아내' 태그를 달고 103만 회를 넘겼다. 비슷하게 들리는 말 하나로 오해와 반전을 만드는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/MGXwfh1c36c",
+       "platform": "shorts",
+       "creator": "Win Farang",
+       "views": "조회 1,033,936",
+       "note": "원본 (12/25)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-07",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "범인 찾기 댓글 퀴즈: 좀비에 물린 사람 손 들어! (ใครโดนซอมบี้กัด ยกมือ!)",
+     "timing": "go",
+     "timing_note": "12/24 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 801,735 · 좋아요 8,911",
+      "source_type": "platform"
+     },
+     "summary": "가게에 갇힌 다섯 명 중 누가 좀비에 물렸는지 추리하게 하는 태국 숏드라마다. 설명란에 국숫집 주인, 경비원 같은 보기 네 개를 주고 답을 묻는다. 단서를 보여 준 뒤 정답을 댓글로 받는 참여형 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/oPNWdhIMy8Q",
+       "platform": "shorts",
+       "creator": "จริงดิแก",
+       "views": "조회 801,735",
+       "note": "원본 (12/24)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TH-08",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "연인과 크리스마스 선물 교환 장난 (แลกของขวัญคริสมาสต์กับแฟน)",
+     "timing": "over",
+     "timing_note": "크리스마스 소재, 시즌 종료",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 973,641 · 좋아요 9,401",
+      "source_type": "platform"
+     },
+     "summary": "연인과 크리스마스 선물을 교환하면서 장난을 치는 태국 크리에이터의 43초 쇼츠다. '완전 이득'이라는 제목과 '애인 놀리기' 태그로 97만 회를 넘겼다. 선물 공개와 반응을 이어 붙이는 형식이라 새해 선물로 바꿔 볼 수 있다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/jmhDTq_ySmE",
+       "platform": "shorts",
+       "creator": "NewJN",
+       "views": "조회 973,641",
+       "note": "원본 (12/23)"
       }
      ]
     },
@@ -813,6 +1085,187 @@ window.TRENDS = {
        "creator": "木星人MuSingxer",
        "views": "조회 686,886",
        "note": "원본 (12/26)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TW-02",
+     "category": "viral",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "진짜 얼어 죽겠다, 한파 공감 영상 (真的快要冷死了…)",
+     "timing": "go",
+     "timing_note": "12/22 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 13,870,748 · 좋아요 43,290",
+      "source_type": "platform"
+     },
+     "summary": "'진짜 얼어 죽겠다'는 한마디를 제목으로 단 13초짜리 번체 중국어 쇼츠다. 이번 주 대만 밈 검색 목록에서 조회수가 가장 높았다. 추위처럼 누구나 겪는 계절 불편을 짧은 한마디로 공감하게 하는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/O-wUV8KTzZQ",
+       "platform": "shorts",
+       "creator": "VincentWang",
+       "views": "조회 13,870,748",
+       "note": "원본 (12/22)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TW-03",
+     "category": "challenge",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "안성탕면에 죽순 반 캔 넣기 (安城湯麵＋幼筍)",
+     "timing": "hurry",
+     "timing_note": "12/10 무렵 보도, 이후 증가 근거 약함",
+     "summary": "한국 라면 안성탕면에 대만 죽순 통조림 반 캔을 넣어 끓이는 조합이다. 대만 Threads에서 화제가 됐고, 12월 14일 보도에는 매장에서 죽순이 품절됐다는 이야기도 나왔다. 소문난 조합을 직접 끓여 먹고 평가하는 따라 하기 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/DyEeSyE6aDo",
+       "platform": "shorts",
+       "creator": "喜美超市",
+       "views": "",
+       "note": "대만 슈퍼마켓 채널의 실제 시도 (12월 중순)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "ETtoday (2026-12-14)",
+       "url": "https://www.ettoday.net/news/20261214/3288289.htm"
+      },
+      {
+       "label": "udn 女子漾 (2026-12-10)",
+       "url": "https://woman.udn.com/woman/story/123162/9932203"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TW-04",
+     "category": "viral",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "tiktok",
+      "shorts"
+     ],
+     "title": "한 번 누르면 깨지는 바삭 말랑이 (脆皮捏捏)",
+     "timing": "hurry",
+     "timing_note": "11월 급증, 이번 주 태그는 다시 상승",
+     "metric": {
+      "text": "틱톡 대만 해시태그 #脆皮捏捏 19위 · 게시물 533 · 조회 1,658,894",
+      "source_type": "official"
+     },
+     "summary": "겉의 딱딱한 막을 눌러 깨뜨리는 소리와 촉감을 즐기는 스트레스 해소 장난감이다. 대만에서는 11월에 언급량이 크게 늘었고, 이번 주에도 틱톡 대만 인기 해시태그에 들었다. 손과 소리를 가까이 담는 ASMR 형식이며, 유해물질 논란이 있어 제품을 직접 쓰기보다 소리와 구도만 참고하는 편이 낫다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/4C0qBILf4sQ",
+       "platform": "shorts",
+       "creator": "藍色留白BlueWhiteSpace",
+       "views": "",
+       "note": "번체 중국어 영상 (공개일 미확인)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "中央社 안전 안내 (2026-12-03)",
+       "url": "https://www.cna.com.tw/news/ahel/202612035003.aspx"
+      },
+      {
+       "label": "DailyView 언급량 분석 (2026-11-28)",
+       "url": "https://dailyview.tw/popular/detail/34240"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TW-05",
+     "category": "meme",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "'걔 정말 못됐어, 뚜뚜뚜' 댄스 밈 (他很壞 嘟嘟嘟, ATEEZ BAD)",
+     "timing": "over",
+     "timing_note": "9월 시작, 석 달 넘게 지남",
+     "summary": "ATEEZ의 'BAD'에 대만 크리에이터 한빈(翰賓)이 중국어 가사를 붙이면서 퍼진 춤 밈이다. 9월에 시작됐고 12월 14일 대만 매체의 올해의 밈 결산에도 올랐다. 후렴에 맞춰 짧은 동작을 반복하는 형식이며, 대만 성형외과 의사 계정도 따라 했다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/TeBXMio2afE",
+       "platform": "shorts",
+       "creator": "謝東穎醫師-依心唯美整形外科",
+       "views": "",
+       "note": "성형외과 의사 계정 버전"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/U5egAaW538w",
+       "platform": "shorts",
+       "creator": "沈魚ChenYU Dance",
+       "views": "",
+       "note": "댄스 버전"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/EuOKwyfa9JM",
+       "platform": "shorts",
+       "creator": "udn video",
+       "views": "",
+       "note": "대만 언론의 단체 댄스 영상"
+      }
+     ],
+     "sources": [
+      {
+       "label": "udn 女子漾 2026 밈 결산 (2026-12-14)",
+       "url": "https://woman.udn.com/woman/story/123164/9938482"
+      }
+     ]
+    },
+    {
+     "id": "2026-W52-TW-06",
+     "category": "meme",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "tiktok",
+      "shorts"
+     ],
+     "title": "랜디 댄스 (Randy Dance, 사우스파크 랜디 춤)",
+     "timing": "go",
+     "timing_note": "12/14~17 급확산, 대만 해설 12/23",
+     "metric": {
+      "text": "틱톡 #randydance 영상 1,662개 · 조회 69.1M (12/21 기준, 글로벌)",
+      "source_type": "article"
+     },
+     "summary": "애니메이션 '사우스파크'의 랜디가 춤추는 장면을 반복 재생하는 밈이다. 11월 25일 올라온 반복 영상이 12월 중순부터 다른 캐릭터로 다시 그린 버전으로 번졌고, 대만에서는 밈 해설 채널이 23일에 소개했다. 자기 캐릭터에게 같은 춤을 추게 하는 형식이라 원작 캐릭터를 그대로 쓰지 않는 편이 안전하다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/o0bwq43J8lU",
+       "platform": "shorts",
+       "creator": "搞完君2.0",
+       "views": "조회 112,832",
+       "note": "대만 채널의 밈 해설 (12/23)"
+      },
+      {
+       "url": "https://www.tiktok.com/@idkimboredude/video/7719302334962076942",
+       "platform": "tiktok",
+       "creator": "@idkimboredude",
+       "views": "조회 1.61M",
+       "note": "해외 틱톡 예시 (조회수는 12/21 기사 기준)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "HussHuss 해설 (2026-12-20)",
+       "url": "https://husshuss.wtf/meme/randy-dance"
+      },
+      {
+       "label": "MakeViral 해설, AI 템플릿 판매 사이트 (2026-12-26 업데이트)",
+       "url": "https://www.makeviral.ai/templates/randy-dance-ai-trend"
       }
      ]
     },
