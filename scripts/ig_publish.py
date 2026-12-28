@@ -72,7 +72,7 @@ def load_queue(url):
 
 
 def publish(ig_id, token, video_url, caption):
-    c = call(f"{ig_id}/media", "POST", media_type="REELS", video_url=video_url,
+    c = call(f"{ig_id}/media", "POST", media_type="REELS", is_ai_generated="true", video_url=video_url,
              caption=caption, share_to_feed="true", access_token=token)
     if "error" in c:
         return None, "컨테이너 생성 실패: " + c["error"].get("message", "")
