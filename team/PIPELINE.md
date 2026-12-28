@@ -15,9 +15,9 @@
 | 코드 | 계정 | 캐릭터 | 상태 |
 |---|---|---|---|
 | TW | ian.diary.tw | 沈以安 | active |
-| TH | otenaclinic_th | 얼굴 확정, 이름 확인 중 | 준비 중 — 돌리지 않는다 |
+| TH | praew.diary.th | แพรว (Praew) | 세팅 완료, 대기 — 돌리지 않는다 |
 | JP | yuzu.diary.jp | 柊木ゆず | active |
-| EN(미국) | otenaclinic_en | 얼굴 확인 중 | 준비 중 — 돌리지 않는다 |
+| EN(미국) | tessa.diary.us | Tessa Whitlock | 세팅 완료, 대기 — 돌리지 않는다 |
 | CN | (미정) | 없음 | 준비 중 |
 
 국가 파일 맨 위 `상태: active`인 나라만 돌린다. 나라당 하루 2편.
