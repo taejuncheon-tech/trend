@@ -90,7 +90,13 @@ const COUNTRIES = [
   {code:'CN', name:'중화권', floor:'#EFE6FF', wall:'#B9A3EE'},
 ];
 // 각 병원 층에서 지금 운영(active) 중인 나라
-const ACTIVE = { '오테나':['TW'], '세니아':[] };
+const ACTIVE = { '오테나':['TW','JP'], '세니아':[] };
+// 세팅은 끝났고 켜기를 기다리는 나라
+const READY = { '오테나':['TH','EN'], '세니아':[] };
+// 운영 중이거나, 오늘 그 방에서 일한 기록이 하나라도 있으면 열린 방으로 본다
+function isOpen(code){
+  return ACTIVE[floor].includes(code) || rows.some(r=>(r.clinic||'오테나')===floor && (r.country||'').toUpperCase()===code);
+}
 
 // 팀(캐릭터) — id는 팀 현황 시트의 team 값과 같아야 한다
 const TEAMS = [
@@ -285,11 +291,28 @@ function classify(r){
   if(['통과','불합격','완료','승인','반려','오류'].includes(r.status)) return age<RECENT_MS?'done':'idle';
   return 'idle';
 }
+// 한 팀이 여러 나라 일을 동시에 하면 나라마다 한 명씩 보이게 한다
+function syncHelpers(latest){
+  const byKey={};
+  for(const r of rows){ if(TEAM_BY_ID[r.team] && (r.clinic||'오테나')===floor) byKey[r.team+'|'+(r.country||'').toUpperCase()]=r; }
+  const need={};
+  for(const [k,r] of Object.entries(byKey)){
+    const l=latest[r.team];
+    if(classify(r)==='work' && l && l!==r && (r.country||'')!==(l.country||'')) need[k]=r;
+  }
+  for(let i=actors.length-1;i>=0;i--) if(actors[i].helper && !need[actors[i].helper]) actors.splice(i,1);
+  for(const [k,r] of Object.entries(need)){
+    let a=actors.find(x=>x.helper===k);
+    if(!a){ const i=TEAMS.findIndex(t=>t.id===r.team), p=loungePos(i); a={team:TEAMS[i],idx:i,x:p.x,y:p.y,path:[],state:'idle',row:null,flip:false,helper:k}; actors.push(a); }
+    a.row=r;
+  }
+}
 function assign(){
   const latest=latestByTeam();
+  syncHelpers(latest);
   const seatUse={}; let q=0;
   for(const a of actors){
-    const r=latest[a.team.id]||null; a.row=r;
+    const r=a.helper?a.row:(latest[a.team.id]||null); a.row=r;
     let st=classify(r);
     a.away = st!=='idle' && r && (r.clinic||'오테나')!==floor;
     if(a.away) st='away';
@@ -323,7 +346,7 @@ function text(s,x,y,c,size,align){
   ctx.fillText(s,x,y);
 }
 function drawRoom(ci){
-  const c=COUNTRIES[ci], r=roomRect(ci), active=ACTIVE[floor].includes(c.code);
+  const c=COUNTRIES[ci], r=roomRect(ci);
   // 바닥 타일
   for(let y=r.y+18;y<r.y+r.h;y+=8) for(let x=r.x;x<r.x+r.w;x+=8) px(x,y,8,8,((x+y)/8)%2?c.floor:shade(c.floor,-10));
   px(r.x,r.y,r.w,18,c.wall); px(r.x,r.y+17,r.w,1,shade(c.wall,-40));
@@ -334,12 +357,12 @@ function drawRoom(ci){
   px(r.x+r.w-1,r.y,1,r.h,'#4A4C8A');
 }
 function drawRoomFront(ci){
-  const c=COUNTRIES[ci], r=roomRect(ci), active=ACTIVE[floor].includes(c.code);
+  const c=COUNTRIES[ci], r=roomRect(ci), active=isOpen(c.code);
   drawDesks(ci);
   drawProgress(ci, r);
   if(!active){
     ctx.fillStyle='rgba(35,36,74,.55)'; ctx.fillRect(r.x,r.y,r.w-1,r.h);
-    px(r.x+20,r.y+84,56,16,'#F7F3FF'); text('준비 중',r.x+48,r.y+88,'#6E6890',8,'center');
+    px(r.x+20,r.y+84,56,16,'#F7F3FF'); text(READY[floor].includes(c.code)?'대기 중':'준비 중',r.x+48,r.y+88,'#6E6890',8,'center');
   }
 }
 const STAGES=['기획','기획검수','승인1','제작','완성검수','승인2','업로드'];
@@ -367,7 +390,7 @@ function drawProgress(ci,r){
   });
 }
 function drawDesks(ci){
-  const active=ACTIVE[floor].includes(COUNTRIES[ci].code);
+  const active=isOpen(COUNTRIES[ci].code);
   for(let k=0;k<SEATS;k++){
     const s=seatPos(ci,k);
     px(s.x+5,s.y-9,10,7,'#3E3A66'); px(s.x+6,s.y-8,8,5, active?'#8EF0D0':'#5C5A88'); px(s.x+9,s.y-2,2,1,'#3E3A66');
