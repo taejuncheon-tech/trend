@@ -7,7 +7,7 @@
 - GitHub Actions(`.github/workflows/publish.yml`)가 30분마다 approved 줄을 예약 시간에 올린다. 허용 계정은 워크플로의 `ALLOWED_ACCOUNTS`에 있다 — 새 국가를 active로 바꿀 때는 사용자에게 이 값 추가가 필요하다고 알린다.
 
 ## 매일 확인
-- `https://taejuncheon-tech.github.io/trend/data/published.json`
+- 구글 시트 '트렌드 데이터' 탭 C열 (published.json 원문)
   - 어제 올린 편의 permalink와 status(published/failed/missed)를 '업로드 대기' 기존 줄에 채운다(새 줄 X).
   - `_token`: valid=false, publish_permission=false, 또는 accounts에 active 계정이 없으면 즉시 알린다.
 - 예약 시간이 이미 지났는데 draft로 남은 편은 사용자에게 새 시간을 묻는다.

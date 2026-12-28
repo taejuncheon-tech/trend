@@ -3,7 +3,7 @@
 **목표**: active 국가마다 오늘 쓸 만한 트렌드 후보 4개.
 
 ## 자료
-1. `https://taejuncheon-tech.github.io/trend/data/trends.js` — 최신 주차, 해당 country, timing `go` 우선, 다음 `hurry`. `late`는 제외.
+1. 구글 시트 '트렌드 데이터' 탭 A열(trends.js 원문, 위쪽이 최신 주차) — 최신 주차, 해당 country, timing `go` 우선, 다음 `hurry`. `over`는 제외.
 2. 같은 파일의 GLOBAL 항목 (국가 항목이 부족할 때).
 3. 해당 국가 유튜브 쇼츠·틱톡 검색(WebSearch)으로 보완. 출처는 실제 영상 링크여야 한다(뉴스 기사 X).
 
