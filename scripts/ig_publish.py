@@ -156,6 +156,23 @@ def main():
             "accounts": sorted(accs_chk),
         }
         print("토큰 확인:", json.dumps(log["_token"], ensure_ascii=False))
+    if os.environ.get("CHECK_TOKEN") == "1":
+        # 수동 실행: 앞으로 올라갈 줄과 실제 연결된 계정을 대조해 기록한다 (게시하지 않음)
+        accs_chk = accounts(token)
+        log["_upcoming"] = []
+        for r in load_queue(url):
+            rid = (r.get("id") or "").strip()
+            if (r.get("status") or "").strip().lower() == "approved" and rid not in log:
+                acc = r["account"].strip().lstrip("@").lower()
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(r["video_url"].strip(), method="HEAD"), timeout=30) as h:
+                        size = int(h.headers.get("Content-Length") or 0)
+                except Exception as e:
+                    size = str(e)[:80]
+                log["_upcoming"].append({"id": rid, "account": acc, "ig_id": accs_chk.get(acc, ("연결 안 됨",))[0],
+                                         "problem": account_problem(rid, acc), "allowed": acc in ALLOWED_ACCOUNTS,
+                                         "publish_at": r["publish_at"], "video_bytes": size, "caption_start": r.get("caption", "")[:12]})
+        print("예약 목록:", json.dumps(log["_upcoming"], ensure_ascii=False, indent=1))
     due = []
     for row in load_queue(url):
         rid = (row.get("id") or "").strip()
