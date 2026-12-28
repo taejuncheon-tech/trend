@@ -62,7 +62,7 @@
     <div class="live"><span class="dot off" id="dot"></span><span id="liveText">불러오는 중…</span></div>
   </div>
   <div class="stage">
-    <canvas id="office" width="960" height="640" aria-label="가상 사무실 화면"></canvas>
+    <canvas id="office" width="960" height="740" aria-label="가상 사무실 화면"></canvas>
     <div class="away" id="away"></div>
   </div>
   <div class="legend">
@@ -111,7 +111,7 @@ const TEAMS = [
 const TEAM_BY_ID = Object.fromEntries(TEAMS.map(t=>[t.id,t]));
 
 // ───────── 화면 배치 (논리 좌표 480×320) ─────────
-const W=480, H=320, ROOM_W=96, ROOM_H=148, HALL_Y=156;
+const W=480, H=370, ROOM_W=96, ROOM_H=196, HALL_Y=204;
 const cv=document.getElementById('office'), ctx=cv.getContext('2d');
 let S=2;
 function resize(){
@@ -122,11 +122,12 @@ function resize(){
 window.addEventListener('resize',resize); resize();
 
 function roomRect(i){ return {x:i*ROOM_W, y:0, w:ROOM_W, h:ROOM_H}; }
-function seatPos(ci,k){ // 방마다 자리 6개
+const SEATS=8;
+function seatPos(ci,k){ // 방마다 자리 8개 (캐릭터 발 위치)
   const r=roomRect(ci), col=k%2, row=Math.floor(k/2);
-  return {x:r.x+22+col*44, y:r.y+44+row*30};
+  return {x:r.x+24+col*44, y:r.y+48+row*34};
 }
-const LOUNGE={x:0,y:164,w:310,h:156}, BOSS={x:310,y:164,w:170,h:156};
+const LOUNGE={x:0,y:214,w:310,h:156}, BOSS={x:310,y:214,w:170,h:156};
 function loungePos(i){
   const col=i%7,row=Math.floor(i/7);
   return {x:LOUNGE.x+28+col*40+(row?18:0), y:LOUNGE.y+70+row*44};
@@ -264,7 +265,7 @@ function demoRows(){
 }
 
 // ───────── 상태 계산 ─────────
-const RECENT_MS=3*60e3, APPROVAL_MS=12*3600e3;
+const RECENT_MS=90e3, APPROVAL_MS=12*3600e3;
 let floor='오테나', filterTeam=null;
 const actors=TEAMS.map((t,i)=>({team:t, idx:i, x:loungePos(i).x, y:loungePos(i).y, path:[], state:'idle', row:null, flip:false}));
 
@@ -294,7 +295,7 @@ function assign(){
     if(st==='work'||st==='done'){
       const ci=Math.max(0,COUNTRIES.findIndex(c=>c.code===(r.country||'').toUpperCase()));
       const k=(seatUse[ci]=(seatUse[ci]||0)+1)-1;
-      target = k<6 ? seatPos(ci,k) : {x:roomRect(ci).x+48, y:ROOM_H-16};
+      target = k<SEATS ? seatPos(ci,k) : {x:roomRect(ci).x+14+((k-SEATS)%4)*22, y:ROOM_H-34};
     } else if(st==='wait'){ target=queuePos(q++); }
     else target=loungePos(a.idx);
     setTarget(a,target);
@@ -326,15 +327,16 @@ function drawRoom(ci){
   // 창문
   px(r.x+60,r.y+3,26,11,'#CFE8FF'); px(r.x+72,r.y+3,1,11,'#FFFFFF'); px(r.x+60,r.y+8,26,1,'#FFFFFF');
   text(`${c.name} ${c.code}`, r.x+5, r.y+5, '#2A2440', 8);
-  // 책상 6개
-  for(let k=0;k<6;k++){ const s=seatPos(ci,k); px(s.x-10,s.y-2,20,8,'#C08A5B'); px(s.x-10,s.y+6,20,2,'#8B5E3C'); px(s.x-5,s.y-9,10,7,'#3E3A66'); px(s.x-4,s.y-8,8,5, active?'#8EF0D0':'#5C5A88'); }
   // 벽 경계
   px(r.x+r.w-1,r.y,1,r.h,'#4A4C8A');
-  // 진행 표시
+}
+function drawRoomFront(ci){
+  const c=COUNTRIES[ci], r=roomRect(ci), active=ACTIVE[floor].includes(c.code);
+  drawDesks(ci);
   drawProgress(ci, r);
   if(!active){
     ctx.fillStyle='rgba(35,36,74,.55)'; ctx.fillRect(r.x,r.y,r.w-1,r.h);
-    px(r.x+20,r.y+62,56,16,'#F7F3FF'); text('준비 중',r.x+48,r.y+66,'#6E6890',8,'center');
+    px(r.x+20,r.y+84,56,16,'#F7F3FF'); text('준비 중',r.x+48,r.y+88,'#6E6890',8,'center');
   }
 }
 const STAGES=['기획','기획검수','승인1','제작','완성검수','승인2','업로드'];
@@ -361,6 +363,14 @@ function drawProgress(ci,r){
     for(let k=0;k<7;k++) px(r.x+40+k*7,y+2,5,5, k<s?'#6FD8B6':k===s?(tick%30<15?'#FFD66B':'#F5B83D'):'#D9D0F0');
   });
 }
+function drawDesks(ci){
+  const active=ACTIVE[floor].includes(COUNTRIES[ci].code);
+  for(let k=0;k<SEATS;k++){
+    const s=seatPos(ci,k);
+    px(s.x+5,s.y-9,10,7,'#3E3A66'); px(s.x+6,s.y-8,8,5, active?'#8EF0D0':'#5C5A88'); px(s.x+9,s.y-2,2,1,'#3E3A66');
+    px(s.x-11,s.y-2,24,7,'#C08A5B'); px(s.x-11,s.y-2,24,1,'#D9A574'); px(s.x-11,s.y+5,24,2,'#8B5E3C');
+  }
+}
 function drawLounge(){
   const L=LOUNGE;
   for(let y=L.y;y<L.y+L.h;y+=8) for(let x=L.x;x<L.x+L.w;x+=8) px(x,y,8,8,((x+y)/8)%2?'#E9E2FF':'#DED5F7');
@@ -384,8 +394,8 @@ function drawBoss(){
   px(B.x+132,B.y+66,8,5,'#FFFFFF'); px(B.x+150,B.y+66,8,5,'#FFFFFF');
 }
 function drawBubble(a,icon,color){
-  const x=Math.round(a.x), y=Math.round(a.y)-30;
-  px(x-7,y,14,10,'#FFFFFF'); px(x-1,y+10,2,2,'#FFFFFF');
+  const x=Math.round(a.x)+13, y=Math.round(a.y)-26;
+  px(x-7,y,14,10,'#FFFFFF'); px(x-9,y+7,2,2,'#FFFFFF');
   px(x-7,y,14,1,'#2A2440'); px(x-7,y+9,14,1,'#2A2440'); px(x-8,y+1,1,8,'#2A2440'); px(x+7,y+1,1,8,'#2A2440');
   text(icon,x,y+1,color,8,'center');
 }
@@ -405,10 +415,16 @@ function draw(){
   drawLounge(); drawBoss();
   const vis=actors.filter(a=>a.state!=='away').sort((p,q)=>p.y-q.y);
   for(const a of vis){
+    ctx.globalAlpha = filterTeam && filterTeam!==a.team.id ? .35 : 1;
     const moving=a.path.length>0, phase=Math.floor(tick/8)%2;
     const frame={legs:moving?(phase?'walk1':'walk2'):'stand', bob: moving?0:(a.state==='work'?(tick%20<10?0:-1):0), sleep:a.state==='idle'&&!moving};
-    ctx.globalAlpha = filterTeam && filterTeam!==a.team.id ? .35 : 1;
     drawSprite(a.team,a.x,a.y,frame,a.flip);
+    ctx.globalAlpha=1;
+  }
+  COUNTRIES.forEach((_,i)=>drawRoomFront(i));
+  for(const a of vis){
+    const moving=a.path.length>0;
+    ctx.globalAlpha = filterTeam && filterTeam!==a.team.id ? .35 : 1;
     if(!moving){
       if(a.state==='work') drawBubble(a,['⌨','.','..','...'][Math.floor(tick/12)%4],'#3F6FD8');
       else if(a.state==='done') drawBubble(a, a.row.status==='불합격'||a.row.status==='반려'||a.row.status==='오류'?'✖':'✔', a.row.status==='불합격'||a.row.status==='반려'||a.row.status==='오류'?'#D9365E':'#18946B');
