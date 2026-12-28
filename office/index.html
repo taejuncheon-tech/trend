@@ -111,6 +111,7 @@ const TEAMS = [
   {id:'blender',     name:'3D 블렌더',     hair:'#4A3B2A', cloth:'#F59E5B', acc:'antenna'},
   {id:'production',  name:'디자인·제작',   hair:'#E25C7A', cloth:'#FFF0A8', acc:'artist'},
   {id:'vfx',         name:'VFX',           hair:'#5B2C83', cloth:'#7FE0F0', acc:'glasses'},
+  {id:'qa-reference',name:'레퍼런스 대조',hair:'#1E3A5F', cloth:'#FF7A59', acc:'glasses'},
   {id:'qa-visual',   name:'화면 검수',     hair:'#F2F2F2', cloth:'#9BE0C9', acc:'cat'},
   {id:'qa-audio',    name:'음성 검수',     hair:'#3A2A55', cloth:'#C7A6FF', acc:'phones'},
   {id:'qa-subtitle', name:'자막·편집 검수',hair:'#F0C9A0', cloth:'#FF9E9E', acc:'bunny'},
@@ -375,7 +376,7 @@ function stageOf(item){
     if(['qa-plan','loc-writer','loc-critic','loc-back','legal'].includes(r.team)) s=Math.max(s,1);
     if(r.team==='pm' && /승인/.test(r.status)) s=Math.max(s, made?5:2);
     if(['blender','production','vfx'].includes(r.team)) s=Math.max(s,3);
-    if(['qa-visual','qa-audio','qa-subtitle'].includes(r.team)) s=Math.max(s,4);
+    if(['qa-reference','qa-visual','qa-audio','qa-subtitle'].includes(r.team)) s=Math.max(s,4);
     if(r.team==='dev' && r.status==='완료') s=Math.max(s,6);
   }
   return s;
