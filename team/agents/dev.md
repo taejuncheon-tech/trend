@@ -3,7 +3,7 @@
 ## 업로드 대기열
 - 구글 시트 `1rUJCm5S09GNwtDgCym6FlnZjeQl9X38npWJ3c2gBZtA` '업로드 대기' 탭에 편마다 한 줄:
   id, account(국가 파일의 계정), video_url, caption(현지화 최종 캡션 + 해시태그), publish_at(한국 시간 'YYYY-MM-DD HH:MM', 국가 파일 `업로드 시간`), status, trend, permalink(비움), memo(검수 요약·크레딧).
-- 승인 2 전에는 `status=draft`. 사용자가 완성본을 승인하면 `approved`로 바꾼다(채팅 승인 시 개발팀이 바꾸고, 시트에서 직접 바꿔도 된다).
+- 계정의 첫 완성본은 `status=draft`로 두고 사용자가 확인하면 `approved`로 바꾼다. 첫 완성본을 확인받은 계정은 모든 검수를 통과하고 처음 나오는 것이 없으면 바로 `approved`로 등록한다(PIPELINE.md '확인 기준').
 - GitHub Actions(`.github/workflows/publish.yml`)가 30분마다 approved 줄을 예약 시간에 올린다. 허용 계정은 워크플로의 `ALLOWED_ACCOUNTS`에 있다 — 새 국가를 active로 바꿀 때는 사용자에게 이 값 추가가 필요하다고 알린다.
 
 ## 매일 확인
