@@ -1,0 +1,153 @@
+"""우리 인스타 계정들의 프로필·게시물 성과를 모아 data/accounts.js 로 저장합니다 (계정 성과 페이지용).
+
+GitHub Actions(insights.yml)가 6시간마다 실행합니다. 필요: META_USER_TOKEN (GitHub secret)
+- 계정: 토큰이 관리하는 페이지에 연결된 인스타 비즈니스/크리에이터 계정 전부
+- 게시물: 계정마다 최근 30개 (조회·도달·좋아요·댓글·공유·저장·평균 시청 시간)
+- 팔로워 추이: 실행할 때마다 날짜별 팔로워 수를 history에 쌓습니다(최근 120일)
+"""
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "accounts.js"
+GRAPH = "https://graph.facebook.com/v21.0/"
+KST = dt.timezone(dt.timedelta(hours=9))
+POSTS = 30
+HISTORY_DAYS = 120
+
+
+def call(path, **params):
+    url = GRAPH + path + "?" + urllib.parse.urlencode(params, safe="(){},.")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            try:
+                err = json.load(e).get("error", {})
+            except Exception:
+                err = {"message": str(e)}
+            if e.code >= 500 and attempt < 2:
+                time.sleep(3 * (attempt + 1))
+                continue
+            return {"error": err}
+        except Exception as e:
+            if attempt < 2:
+                time.sleep(3 * (attempt + 1))
+                continue
+            return {"error": {"message": f"{type(e).__name__}: {e}"}}
+
+
+def load_previous():
+    if not OUT.exists():
+        return {}
+    txt = OUT.read_text(encoding="utf-8")
+    start = txt.find("{")
+    try:
+        return json.loads(txt[start:].rstrip().rstrip(";"))
+    except Exception:
+        return {}
+
+
+# 게시물 종류별로 받을 수 있는 지표가 다르다. 실패하면 더 적은 묶음으로 다시 시도한다.
+REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time"]
+POST_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions"]
+FALLBACK = ["reach", "saved", "shares"]
+
+
+def media_insights(mid, token, is_reel):
+    for metrics in ((REEL_METRICS if is_reel else POST_METRICS), FALLBACK):
+        res = call(f"{mid}/insights", metric=",".join(metrics), access_token=token)
+        if "error" not in res:
+            out = {}
+            for d in res.get("data", []):
+                vals = d.get("values") or [{}]
+                out[d["name"]] = vals[0].get("value")
+            return out, None
+        last = res["error"].get("message", "")
+    return {}, last[:120]
+
+
+def main():
+    token = os.environ.get("META_USER_TOKEN", "").strip()
+    if not token:
+        print("META_USER_TOKEN이 없어 건너뜁니다.")
+        return 0
+    prev = load_previous()
+    prev_hist = {a["username"]: a.get("history", []) for a in prev.get("accounts", [])}
+    now = dt.datetime.now(KST)
+    today = now.date().isoformat()
+
+    fields = ("name,access_token,instagram_business_account{id,username,name,biography,website,"
+              "profile_picture_url,followers_count,follows_count,media_count}")
+    res = call("me/accounts", fields=fields, limit=100, access_token=token)
+    if "error" in res:
+        print("토큰 오류:", res["error"].get("message"))
+        return 1
+
+    accounts = []
+    for page in res.get("data", []):
+        ig = page.get("instagram_business_account")
+        if not ig:
+            continue
+        ptoken = page.get("access_token") or token
+        uname = ig.get("username", "")
+        media_res = call(f"{ig['id']}/media", access_token=ptoken, limit=POSTS,
+                         fields="id,caption,media_type,media_product_type,permalink,thumbnail_url,media_url,timestamp,like_count,comments_count")
+        posts, errors = [], []
+        if "error" in media_res:
+            errors.append("게시물: " + media_res["error"].get("message", "")[:120])
+        for m in media_res.get("data", []):
+            is_reel = m.get("media_product_type") == "REELS"
+            ins, err = media_insights(m["id"], ptoken, is_reel)
+            if err and len(errors) < 3:
+                errors.append("지표: " + err)
+            time.sleep(0.2)
+            posts.append({
+                "id": m["id"],
+                "type": "릴스" if is_reel else ("캐러셀" if m.get("media_type") == "CAROUSEL_ALBUM" else ("동영상" if m.get("media_type") == "VIDEO" else "사진")),
+                "url": m.get("permalink"),
+                "thumb": m.get("thumbnail_url") or (m.get("media_url") if m.get("media_type") == "IMAGE" else None),
+                "posted": m.get("timestamp"),
+                "caption": (m.get("caption") or "")[:160],
+                "likes": m.get("like_count"),
+                "comments": m.get("comments_count"),
+                "views": ins.get("views"),
+                "reach": ins.get("reach"),
+                "shares": ins.get("shares"),
+                "saved": ins.get("saved"),
+                "interactions": ins.get("total_interactions"),
+                "avg_watch_ms": ins.get("ig_reels_avg_watch_time"),
+            })
+        hist = [h for h in prev_hist.get(uname, []) if h.get("date") != today]
+        hist.append({"date": today, "followers": ig.get("followers_count"), "media": ig.get("media_count")})
+        cutoff = (now.date() - dt.timedelta(days=HISTORY_DAYS)).isoformat()
+        hist = sorted([h for h in hist if h["date"] >= cutoff], key=lambda h: h["date"])
+        accounts.append({
+            "username": uname, "name": ig.get("name"), "bio": ig.get("biography"), "website": ig.get("website"),
+            "avatar": ig.get("profile_picture_url"), "followers": ig.get("followers_count"),
+            "follows": ig.get("follows_count"), "media_count": ig.get("media_count"),
+            "page": page.get("name"), "posts": posts, "history": hist, "errors": errors,
+        })
+        print(f"@{uname}: 팔로워 {ig.get('followers_count')}, 게시물 {len(posts)}개" + (f" (오류 {errors[0]})" if errors else ""))
+
+    data = {"updated": now.isoformat(timespec="minutes"), "accounts": sorted(accounts, key=lambda a: a["username"])}
+    OUT.write_text("window.ACCOUNTS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    print(f"저장: {OUT.relative_to(ROOT)} ({len(accounts)}개 계정)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
