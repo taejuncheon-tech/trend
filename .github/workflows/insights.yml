@@ -22,11 +22,16 @@ jobs:
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
         run: python scripts/ig_insights.py
+      - name: Collect TikTok public stats
+        if: always()
+        continue-on-error: true
+        run: python scripts/tiktok_stats.py
       - name: Save
+        if: always()
         run: |
           git config user.name "insights-bot"
           git config user.email "insights-bot@users.noreply.github.com"
-          git add data/accounts.js
+          git add data/accounts.js data/tiktok.js
           if ! git diff --cached --quiet; then
             git commit -m "계정 성과 업데이트"
             git pull --rebase origin main && git push origin main
