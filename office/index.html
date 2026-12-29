@@ -90,9 +90,9 @@ const COUNTRIES = [
   {code:'CN', name:'중화권', floor:'#EFE6FF', wall:'#B9A3EE'},
 ];
 // 각 병원 층에서 지금 운영(active) 중인 나라
-const ACTIVE = { '오테나':['TW','JP'], '세니아':[] };
+const ACTIVE = { '오테나':['TW','TH','JP','EN'], '세니아':[] };
 // 세팅은 끝났고 켜기를 기다리는 나라
-const READY = { '오테나':['TH','EN'], '세니아':[] };
+const READY = { '오테나':[], '세니아':[] };
 // 운영 중이거나, 오늘 그 방에서 일한 기록이 하나라도 있으면 열린 방으로 본다
 function isOpen(code){
   return ACTIVE[floor].includes(code) || rows.some(r=>(r.clinic||'오테나')===floor && (r.country||'').toUpperCase()===code);
@@ -111,14 +111,16 @@ const TEAMS = [
   {id:'blender',     name:'3D 블렌더',     hair:'#4A3B2A', cloth:'#F59E5B', acc:'antenna'},
   {id:'production',  name:'디자인·제작',   hair:'#E25C7A', cloth:'#FFF0A8', acc:'artist'},
   {id:'vfx',         name:'VFX',           hair:'#5B2C83', cloth:'#7FE0F0', acc:'glasses'},
-  {id:'qa-reference',name:'레퍼런스 대조',hair:'#1E3A5F', cloth:'#FF7A59', acc:'glasses'},
-  {id:'qa-visual',   name:'화면 검수',     hair:'#F2F2F2', cloth:'#9BE0C9', acc:'cat'},
-  {id:'qa-audio',    name:'음성 검수',     hair:'#3A2A55', cloth:'#C7A6FF', acc:'phones'},
-  {id:'qa-subtitle', name:'자막·편집 검수',hair:'#F0C9A0', cloth:'#FF9E9E', acc:'bunny'},
+  {id:'qa-pre',      name:'① 생성 전 검수',hair:'#1E3A5F', cloth:'#FF7A59', acc:'glasses'},
+  {id:'qa-first',    name:'② 첫 컷 검수',     hair:'#F2F2F2', cloth:'#9BE0C9', acc:'cat'},
+  {id:'qa-edit',     name:'③ 편집 검수',     hair:'#3A2A55', cloth:'#C7A6FF', acc:'phones'},
+  {id:'qa-final',    name:'④ 최종 판정',hair:'#F0C9A0', cloth:'#FF9E9E', acc:'bunny'},
   {id:'dev',         name:'개발팀',        hair:'#244B6B', cloth:'#7A8CA8', acc:'cap'},
   {id:'analytics',   name:'성과분석',      hair:'#8A5A3B', cloth:'#B8E07A', acc:'bear'},
   {id:'performance', name:'퍼포먼스 마케터',hair:'#C2415A', cloth:'#4FC09A', acc:'band'},
 ];
+// 2026-12-29 이전 기록의 옛 검수팀 이름을 새 역할로 보여준다
+const OLD_TEAM = {'qa-reference':'qa-pre','qa-visual':'qa-first','qa-audio':'qa-edit','qa-subtitle':'qa-edit'};
 const TEAM_BY_ID = Object.fromEntries(TEAMS.map(t=>[t.id,t]));
 
 // ───────── 화면 배치 (논리 좌표 480×320) ─────────
@@ -246,7 +248,7 @@ async function load(){
     const res=await fetch(CSV_URL+'&t='+Date.now(),{cache:'no-store'});
     if(!res.ok) throw new Error(res.status);
     rows=parseCSV(await res.text())
-      .map(r=>({...r,_t:kstDate(r.time)}))
+      .map(r=>({...r,team:OLD_TEAM[r.team]||r.team,_t:kstDate(r.time)}))
       .filter(r=>r._t && r.time.slice(0,10)===kstToday())
       .sort((a,b)=>a._t-b._t);
     lastFetch=new Date(); fetchOk=true;
@@ -262,9 +264,9 @@ function demoRows(){
     ['loc-critic','불합격','TW-1','「視頻」대륙 어휘 → 影片'],['loc-writer','작업중','TW-1','2줄 다시 쓰기'],['loc-critic','통과','TW-1','전부 4점 이상'],
     ['loc-back','통과','TW-1','역번역 의도 일치'],['qa-plan','통과','TW-1','8/10'],['legal','통과','TW-1','문제 없음'],
     ['pm','승인대기','TW-1','기획 승인 요청'],['pm','승인','TW-1','사장님 승인'],
-    ['production','작업중','TW-1','컷1 프레임 생성'],['qa-visual','불합격','TW-1','컵 2개 중복'],['production','작업중','TW-1','컷1 다시 생성'],
-    ['qa-visual','통과','TW-1','프레임 OK'],['production','작업중','TW-1','Seedance 480p 영상'],['qa-audio','작업중','TW-1','대사 받아 적기'],
-    ['qa-audio','통과','TW-1','-14.2 LUFS, 대사 일치'],['qa-subtitle','통과','TW-1','폰트·안전영역 OK'],
+    ['production','작업중','TW-1','컷1 프레임 생성'],['qa-pre','불합격','TW-1','컵 2개 중복, 생성 막음'],['production','작업중','TW-1','컷1 다시 생성'],
+    ['qa-pre','통과','TW-1','생성 허락'],['production','작업중','TW-1','Seedance 480p 영상'],['qa-first','통과','TW-1','첫 컷 OK, 나머지 진행'],
+    ['qa-edit','통과','TW-1','음량·자막 맞춤'],['qa-final','통과','TW-1','완성본 확인'],
     ['dev','작업중','TW-1','업로드 대기 등록'],['pm','승인대기','TW-1','완성본 승인 요청'],['analytics','작업중','','어제 성과 정리'],
   ];
   const STEP=4000, loop=steps.length*STEP+12000;
@@ -375,8 +377,8 @@ function stageOf(item){
     if(r.team==='trend'||r.team==='planning') s=Math.max(s,0);
     if(['qa-plan','loc-writer','loc-critic','loc-back','legal'].includes(r.team)) s=Math.max(s,1);
     if(r.team==='pm' && /승인/.test(r.status)) s=Math.max(s, made?5:2);
-    if(['blender','production','vfx'].includes(r.team)) s=Math.max(s,3);
-    if(['qa-reference','qa-visual','qa-audio','qa-subtitle'].includes(r.team)) s=Math.max(s,4);
+    if(['blender','production','vfx','qa-pre'].includes(r.team)) s=Math.max(s,3);
+    if(['qa-first','qa-edit','qa-final'].includes(r.team)) s=Math.max(s,4);
     if(r.team==='dev' && r.status==='완료') s=Math.max(s,6);
   }
   return s;
