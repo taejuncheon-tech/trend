@@ -125,7 +125,7 @@ const dstr = s => { const d=kst(s); return `${d.getUTCMonth()+1}/${d.getUTCDate(
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DAY = 864e5, now = Date.now();
 
-const accts = [...DATA.accounts.filter(a => !ONLY_AI || AI[a.username] || HOOD[a.username]).map(a=>({...a,pf:'ig'})), ...TT.accounts.map(a=>({...a,pf:'tt'}))].map(a => {
+const accts = [...DATA.accounts.filter(a => !ONLY_AI || AI[a.username] || HOOD[a.username]).map(a=>({...a,pf:'ig'})), ...TT.accounts.map(a=>({...a,pf:'tt',avatar:(DATA.accounts.find(x=>x.username===(a.username==='doyun_harin'?'seoul.neighbors':a.username))||{}).avatar||a.avatar}))].map(a => {
   if(a.pf==='ig' && ONLY_AI && RENAMED[a.username]) a = {...a, username:RENAMED[a.username][0], name:RENAMED[a.username][1], avatar:''};
   if(a.name==='Dol & Mun') a = {...a, name:'柊木ゆず Yuzu'}; // 인스타 이름은 2027-01-01부터 변경 가능
   const h = a.history||[];
