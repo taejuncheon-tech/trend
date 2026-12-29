@@ -177,7 +177,7 @@ const median = v => { const x=[...v].sort((p,q)=>p-q), n=x.length; return n ? (n
 function render(){
   const list = shown();
   document.getElementById('lede').innerHTML = DATA.updated
-    ? `인스타 <b>${accts.filter(a=>a.pf==='ig').length}개</b>, 틱톡 <b>${accts.filter(a=>a.pf==='tt').length}개</b> 계정의 팔로워와 조회수를 매일 오전 10시와 밤 10시쯤에 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
+    ? `인스타 <b>${accts.filter(a=>a.pf==='ig').length}개</b>, 틱톡 <b>${accts.filter(a=>a.pf==='tt').length}개</b> 계정의 팔로워와 조회수를 3시간마다 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
     : '아직 수집된 데이터가 없어요. 첫 수집이 끝나면 여기에 계정이 나타나요.';
   const sum = (f) => list.reduce((s,a)=>s+(f(a)||0),0);
   const views = list.flatMap(a=>a.posts.filter(p=>p.views!=null).map(p=>p.views)), mid = median(views);
