@@ -56,6 +56,9 @@
   .nums div{font-size:12px;color:var(--sub)}
   .nums b{display:block;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
   .d{font-size:12px;font-weight:600}.d.up{color:var(--up)}.d.down{color:var(--down)}
+  .rank{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--sand);font-size:12px;color:var(--sub)}
+  .rank b,td b.r{font-size:13px;font-weight:600;color:var(--sub);white-space:nowrap}
+  b.top{color:#7A4E12!important}b.good{color:var(--up)!important}b.mid{color:var(--ink)!important}
   .detail{margin:34px 0 60px}
   .detail h2{font-family:var(--serif);font-weight:600;font-size:26px;margin:0 0 4px}
   .detail .meta{color:var(--sub);font-size:13.5px;margin:0 0 18px}
@@ -125,6 +128,33 @@ const dstr = s => { const d=kst(s); return `${d.getUTCMonth()+1}/${d.getUTCDate(
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DAY = 864e5, now = Date.now();
 
+/* 비슷한 팔로워 규모에서 상위 몇 %인지. 공개 통계의 [조회수, 상위 %] 점 사이를 이어 추정한다. 분기마다 새 통계로 바꾼다
+ * 인스타: Reelyze 2026-08-31, 릴스 9,770편 (getreelyze.com/guides/how-many-views-is-good-for-a-reel)
+ * 틱톡 1천 명 이상: Buzzlytics 2026-12-28, 108,977편 (buzzlytics.io/data/views-benchmarks/tiktok)
+ * 틱톡 1천 명 미만: 보통 조회수와 500회 비율은 Viewlify 2026-12-01 (viewlify.app/blog/tiktok-benchmarks-2026),
+ *   위쪽은 자료가 없어 1천~1만 명 기준을 빌려 쓴다 (실제보다 낮게 나올 수 있음) */
+const BENCH = {
+  ig:[[1e3,'1천 명 미만',[[478,50],[1573,25],[3331,10]]],[1e4,'1천~1만 명',[[2036,50],[4651,25],[13996,10]]],
+      [1e5,'1만~10만 명',[[6419,50],[25564,25],[131563,10]]],[1/0,'10만 명 이상',[[141075,50],[329138,25],[936370,10]]]],
+  tt:[[1e3,'1천 명 미만',[[406,50],[500,38.4],[3100,25],[15100,10],[359000,1]]],[1e4,'1천~1만 명',[[642,50],[3100,25],[15100,10],[359000,1]]],
+      [1e5,'1만~10만 명',[[2300,50],[11400,25],[60100,10],[772000,1]]],[1e6,'10만~100만 명',[[5800,50],[33300,25],[141000,10],[1.2e6,1]]],
+      [1/0,'100만 명 이상',[[11600,50],[67000,25],[343000,10],[3.3e6,1]]]]
+};
+const band = (pf,f) => BENCH[pf].find(b => (f||0) < b[0]);
+function rank(pf,f,v){ // 상위 % (0.01~50). 보통보다 낮으면 null
+  if(v==null) return undefined;
+  const pts=band(pf,f)[2]; if(v<pts[0][0]) return null;
+  let i=pts.findIndex(p=>v<p[0]); if(i<0) i=pts.length-1;
+  const [v0,p0]=pts[i-1],[v1,p1]=pts[i], t=Math.log(v/v0)/Math.log(v1/v0);
+  return Math.exp(Math.log(p0)+t*Math.log(p1/p0));
+}
+function rankText(pf,f,v){
+  const r=rank(pf,f,v); if(r===undefined) return '–';
+  if(r===null){ const x=v/band(pf,f)[2][0][0]; return x<.05?'보통보다 많이 낮음':`보통의 ${x.toFixed(x<.1?2:1)}배`; }
+  return r<1?'상위 1% 안':`상위 약 ${Math.round(r)}%`;
+}
+const rankCls = (pf,f,v) => { const r=rank(pf,f,v); return r===undefined?'':r===null?'low':r<=10?'top':r<=25?'good':'mid'; };
+
 const accts = [...DATA.accounts.filter(a => !ONLY_AI || AI[a.username] || HOOD[a.username]).map(a=>({...a,pf:'ig'})), ...TT.accounts.map(a=>({...a,pf:'tt',avatar:(DATA.accounts.find(x=>x.username===(a.username==='doyun_harin'?'seoul.neighbors':a.username))||{}).avatar||a.avatar}))].map(a => {
   if(a.pf==='ig' && ONLY_AI && RENAMED[a.username]) a = {...a, username:RENAMED[a.username][0], name:RENAMED[a.username][1], avatar:''};
   if(a.name==='Dol & Mun') a = {...a, name:'柊木ゆず Yuzu'}; // 인스타 이름은 2027-01-01부터 변경 가능
@@ -135,6 +165,7 @@ const accts = [...DATA.accounts.filter(a => !ONLY_AI || AI[a.username] || HOOD[a
   return {...a, key:a.pf+':'+a.username, hood:!!HOOD[a.username], ai:!!AI[a.username], g:group(a.username), c:country(a.username),
     d7: weekAgo && a.followers!=null && h.length>1 ? a.followers-weekAgo.followers : null,
     posts7: recent.length, views7: recent.reduce((s,p)=>s+(p.views||0),0),
+    midViews: reels.length ? (x=>x.length%2?x[(x.length-1)/2]:(x[x.length/2-1]+x[x.length/2])/2)(reels.map(p=>p.views).sort((m,n)=>m-n)) : null,
     avgViews: reels.length ? Math.round(reels.reduce((s,p)=>s+p.views,0)/reels.length) : null};
 });
 
@@ -166,6 +197,7 @@ function render(){
         <div>7일 게시물<b>${a.posts7}</b><span class="d">${a.posts.length?'최근 '+dstr(a.posts.reduce((m,p)=>p.posted>m?p.posted:m,'')):'게시물 없음'}</span></div>
         <div>평균 조회<b>${fmt(a.avgViews)}</b><span class="d">최근 10개</span></div>
       </div>
+      <div class="rank"><span>비슷한 규모(${band(a.pf,a.followers)[1]})에서</span><b class="${rankCls(a.pf,a.followers,a.midViews)}">${a.midViews==null?'영상 없음':rankText(a.pf,a.followers,a.midViews)}</b></div>
     </button>`).join('') : '<p class="empty">여기에 연결된 계정이 없어요.</p>';
   document.querySelectorAll('.acct').forEach(b=>b.addEventListener('click',()=>{ sel = sel===b.dataset.u?null:b.dataset.u; render(); if(sel) document.getElementById('detail').scrollIntoView({behavior:'smooth',block:'start'}); }));
   renderDetail();
@@ -182,15 +214,15 @@ function spark(h){
     <p class="note">${pts[0].date} ${fmt(pts[0].followers)} → ${pts[pts.length-1].date} ${fmt(vs[vs.length-1])}</p>`;
 }
 
-const COLS=[['posted','올린 날'],['caption','게시물'],['views','조회'],['reach','도달'],['likes','좋아요'],['comments','댓글'],['shares','공유'],['saved','저장'],['rate','참여율'],['avg_watch_ms','평균 시청']];
+const COLS=[['posted','올린 날'],['caption','게시물'],['views','조회'],['rank','규모 대비'],['reach','도달'],['likes','좋아요'],['comments','댓글'],['shares','공유'],['saved','저장'],['rate','참여율'],['avg_watch_ms','평균 시청']];
 function renderDetail(){
   const box=document.getElementById('detail'), a=accts.find(x=>x.key===sel);
   if(!a){ box.hidden=true; return; }
   box.hidden=false;
-  const posts=a.posts.map(p=>({...p, rate: p.interactions!=null&&p.reach ? p.interactions/p.reach : null}));
+  const posts=a.posts.map(p=>({...p, rank: p.views, rate: p.interactions!=null&&p.reach ? p.interactions/p.reach : null}));
   posts.sort((x,y)=> sortKey==='posted' ? new Date(y.posted)-new Date(x.posted) : (y[sortKey]??-1)-(x[sortKey]??-1));
   const maxViews=Math.max(0,...posts.map(p=>p.views||0));
-  const cols=COLS.filter(([k])=>['posted','caption','views'].includes(k)||posts.some(p=>p[k]!=null));
+  const cols=COLS.filter(([k])=>['posted','caption','views','rank'].includes(k)||posts.some(p=>p[k]!=null));
   box.innerHTML = `<h2>@${esc(a.username)}</h2>
     <p class="meta">${esc(a.name||'')} · 팔로워 ${fmt(a.followers)} · ${a.pf==='tt'?`좋아요 ${fmt(a.likes_total)} · <a href="https://www.tiktok.com/@${esc(a.username)}" target="_blank" rel="noopener">틱톡에서 열기</a>`:`게시물 ${fmt(a.media_count)} · <a href="https://www.instagram.com/${esc(a.username)}/" target="_blank" rel="noopener">인스타에서 열기</a>`}</p>
     <div class="chart"><h3>팔로워 추이</h3>${spark(a.history||[])}</div>
@@ -199,9 +231,10 @@ function renderDetail(){
     ${posts.map(p=>`<tr class="${p.views&&p.views===maxViews?'best':''}">
       <td class="date">${dstr(p.posted)}</td>
       <td class="post">${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:'<span class="ph"></span>'}<a href="${esc(p.url)}" target="_blank" rel="noopener"><span class="tag">${p.type}</span> ${esc((p.caption||'').slice(0,60))||'(캡션 없음)'}</a></td>
-      ${cols.slice(2).map(([k])=>`<td>${k==='rate'?(p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'):k==='avg_watch_ms'?(p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'):fmt(p[k])}</td>`).join('')}</tr>`).join('')}
+      ${cols.slice(2).map(([k])=>`<td>${k==='rank'?`<b class="r ${rankCls(a.pf,a.followers,p.views)}">${rankText(a.pf,a.followers,p.views)}</b>${p.views!=null&&now-new Date(p.posted).getTime()<8*DAY?'*':''}`:k==='rate'?(p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'):k==='avg_watch_ms'?(p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'):fmt(p[k])}</td>`).join('')}</tr>`).join('')}
     </tbody></table>`:'<p class="empty">게시물이 없어요.</p>'}
     <p class="note">${a.pf==='tt'?'틱톡은 공개된 조회수만 모아요. 저장·공유·시청 시간은 틱톡 스튜디오에서 볼 수 있어요. 예약해서 올린 영상은 날짜가 예약을 건 날로 나와요. ':a.public?'이 계정은 공개된 숫자만 모아요. 도달·저장·공유·시청 시간은 계정을 연결해야 나와요. ':'참여율 = 반응 수(좋아요·댓글·공유·저장) ÷ 도달. '}노란 줄은 조회수가 가장 높은 게시물이에요. 제목을 누르면 정렬이 바뀌어요.</p>
+    <p class="note">규모 대비 = 팔로워 ${band(a.pf,a.followers)[1]} 계정들의 영상 조회수와 비교한 추정치예요. 보통(가운데) 영상은 ${fmt(band(a.pf,a.followers)[2][0][0])}회예요. * 표시는 올린 지 8일이 안 돼 더 오를 수 있어요. ${a.pf==='tt'&&(a.followers||0)<1000?'틱톡 1천 명 미만은 상위권 자료가 없어 1천~1만 명 기준을 빌려 썼어요. ':''}기준: ${a.pf==='ig'?'<a href="https://getreelyze.com/guides/how-many-views-is-good-for-a-reel" target="_blank" rel="noopener">Reelyze 릴스 9,770편</a>':'<a href="https://www.buzzlytics.io/data/views-benchmarks/tiktok" target="_blank" rel="noopener">Buzzlytics 108,977편</a>, <a href="https://viewlify.app/blog/tiktok-benchmarks-2026" target="_blank" rel="noopener">Viewlify</a>'}. 카드의 값은 최근 10개의 가운데 값으로 계산해요.</p>
     ${a.errors&&a.errors.length?`<p class="err">이번에 못 가져온 숫자가 있어요: ${esc(a.errors[0])}</p>`:''}</div>`;
   box.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{ if(th.dataset.k!=='caption'){ sortKey=th.dataset.k; renderDetail(); } }));
 }
