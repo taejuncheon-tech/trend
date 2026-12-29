@@ -10,6 +10,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -18,6 +19,8 @@ OUT = ROOT / "data" / "tiktok.js"
 KST = dt.timezone(dt.timedelta(hours=9))
 ACCOUNTS = ["ian.diary.tw", "yuzu.diary.jp", "praew.diary.th", "tessa.diary.us", "doyun_harin"]
 HISTORY_DAYS = 120
+GAP = 60          # 계정 사이 간격(초). 붙여서 읽으면 "요청이 너무 많음(429)"으로 막힌다
+MAX_WAIT = 150    # 429를 받으면 틱톡이 알려 준 시간(최대 이만큼)을 기다렸다가 한 번만 더 읽는다
 STATE = re.compile(r'<script[^>]*id="__FRONTITY_CONNECT_STATE__"[^>]*>(.*?)</script>', re.S)
 
 
@@ -45,8 +48,15 @@ def parse(html, user):
 
 def fetch(user):
     req = urllib.request.Request(f"https://www.tiktok.com/embed/@{user}", headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return parse(r.read().decode("utf-8", "replace"), user)
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return parse(r.read().decode("utf-8", "replace"), user)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), MAX_WAIT) if wait.isdigit() else 90)
 
 
 def build(user, info, videos, old, now):
@@ -77,7 +87,9 @@ def build(user, info, videos, old, now):
 def main():
     now = dt.datetime.now(KST)
     prev, out, ok = load_previous(), [], 0
-    for user in ACCOUNTS:
+    for i, user in enumerate(ACCOUNTS):
+        if i:
+            time.sleep(GAP)
         old = prev.get(user, {})
         try:
             out.append(build(user, *fetch(user), old, now))
@@ -87,7 +99,6 @@ def main():
             why = f"{type(e).__name__}: {e}"[:120]
             out.append({**{"username": user, "name": None, "followers": None, "posts": [], "history": []}, **old, "errors": [why]})
             print(f"@{user}: 못 읽음 ({why})")
-        time.sleep(3)
     old_updated = None
     if not ok and OUT.exists():
         m = re.search(r'"updated": "([^"]+)"', OUT.read_text(encoding="utf-8"))
