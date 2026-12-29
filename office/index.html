@@ -138,10 +138,10 @@ function resize(){
 window.addEventListener('resize',resize); resize();
 
 function roomRect(i){ return {x:i*ROOM_W, y:0, w:ROOM_W, h:ROOM_H}; }
-const SEATS=8;
-function seatPos(ci,k){ // 방마다 자리 8개 (캐릭터 발 위치)
-  const r=roomRect(ci), col=k%2, row=Math.floor(k/2);
-  return {x:r.x+34+col*52, y:r.y+48+row*34};
+const SEATS=12;
+function seatPos(ci,k){ // 방마다 자리 12개 (캐릭터 발 위치)
+  const r=roomRect(ci), col=k%3, row=Math.floor(k/3);
+  return {x:r.x+21+col*39, y:r.y+48+row*34};
 }
 const LOUNGE={x:0,y:214,w:310,h:156}, BOSS={x:310,y:214,w:170,h:156};
 function loungePos(i){
@@ -262,15 +262,15 @@ async function load(){
 function demoRows(){
   const steps=[
     ['pm','작업중','','오늘 파이프라인 시작'],['trend','작업중','','대만 트렌드 후보 찾는 중'],['content-mkt','작업중','','커지는 작은 계정 형식 찾는 중'],['trend','통과','','후보 4개'],['content-qa','작업중','','올린 날·터진 장면 확인'],['content-qa','통과','','쓸 것 2개, 오래된 것 1개 뺌'],
-    ['planning','작업중','TW-1','以安 허당 밈 기획'],['planning','작업중','TW-2','서울 카페 반전 기획'],['planning','통과','TW-2','2편 기획 완료'],['content-qa','통과','TW-1','기획 1차 분석: 강점 살아 있음'],
-    ['qa-plan','작업중','TW-1','훅·중복 확인'],['loc-writer','작업중','TW-1','대사 번체로 작성'],['legal','작업중','TW-1','의료광고 표현 확인'],
-    ['loc-critic','불합격','TW-1','「視頻」대륙 어휘 → 影片'],['loc-writer','작업중','TW-1','2줄 다시 쓰기'],['loc-critic','통과','TW-1','전부 4점 이상'],
-    ['loc-back','통과','TW-1','역번역 의도 일치'],['qa-plan','통과','TW-1','8/10'],['legal','통과','TW-1','문제 없음'],
-    ['pm','승인대기','TW-1','기획 승인 요청'],['pm','승인','TW-1','사장님 승인'],
-    ['production','작업중','TW-1','컷1 프레임 생성'],['qa-pre','불합격','TW-1','컵 2개 중복, 생성 막음'],['production','작업중','TW-1','컷1 다시 생성'],
-    ['qa-pre','통과','TW-1','생성 허락'],['production','작업중','TW-1','Seedance 480p 영상'],['qa-first','통과','TW-1','첫 컷 OK, 나머지 진행'],
-    ['qa-edit','통과','TW-1','음량·자막 맞춤'],['qa-final','통과','TW-1','완성본 확인'],
-    ['dev','작업중','TW-1','업로드 대기 등록'],['pm','승인대기','TW-1','완성본 승인 요청'],['analytics','작업중','','어제 성과 정리'],
+    ['planning','작업중','TW-20261230-1','以安 허당 밈 기획'],['planning','작업중','TW-20261230-2','서울 카페 반전 기획'],['planning','통과','TW-20261230-2','2편 기획 완료'],['content-qa','통과','TW-20261230-1','기획 1차 분석: 강점 살아 있음'],
+    ['qa-plan','작업중','TW-20261230-1','훅·중복 확인'],['loc-writer','작업중','TW-20261230-1','대사 번체로 작성'],['legal','작업중','TW-20261230-1','의료광고 표현 확인'],
+    ['loc-critic','불합격','TW-20261230-1','「視頻」대륙 어휘 → 影片'],['loc-writer','작업중','TW-20261230-1','2줄 다시 쓰기'],['loc-critic','통과','TW-20261230-1','전부 4점 이상'],
+    ['loc-back','통과','TW-20261230-1','역번역 의도 일치'],['qa-plan','통과','TW-20261230-1','8/10'],['legal','통과','TW-20261230-1','문제 없음'],
+    ['pm','승인대기','TW-20261230-1','기획 승인 요청'],['pm','승인','TW-20261230-1','사장님 승인'],
+    ['production','작업중','TW-20261230-1','컷1 프레임 생성'],['qa-pre','불합격','TW-20261230-1','컵 2개 중복, 생성 막음'],['production','작업중','TW-20261230-1','컷1 다시 생성'],
+    ['qa-pre','통과','TW-20261230-1','생성 허락'],['production','작업중','TW-20261230-1','Seedance 480p 영상'],['qa-first','통과','TW-20261230-1','첫 컷 OK, 나머지 진행'],
+    ['qa-edit','통과','TW-20261230-1','음량·자막 맞춤'],['qa-final','통과','TW-20261230-1','완성본 확인'],
+    ['dev','작업중','TW-20261230-1','업로드 대기 등록'],['pm','승인대기','TW-20261230-1','완성본 승인 요청'],['analytics','작업중','','어제 성과 정리'],
   ];
   const STEP=4000, loop=steps.length*STEP+12000;
   const now=Date.now(), start=now-(now%loop), n=Math.min(steps.length,Math.floor((now-start)/STEP)+1);
@@ -317,17 +317,19 @@ function syncHelpers(latest){
 function assign(){
   const latest=latestByTeam();
   syncHelpers(latest);
-  const seatUse={}; let q=0;
+  const seatUse=COUNTRIES.map((_,ci)=>new Set(actors.filter(a=>a.seat&&a.seat.ci===ci).map(a=>a.seat.k))); let q=0;
   for(const a of actors){
     const r=a.helper?a.row:(latest[a.team.id]||null); a.row=r;
     let st=classify(r);
     a.away = st!=='idle' && r && !onFloor(r);
     if(a.away) st='away';
     a.state=st;
+    if(st!=='work'&&st!=='done'&&a.seat){ seatUse[a.seat.ci].delete(a.seat.k); a.seat=null; }
     let target;
     if(st==='work'||st==='done'){
       const ci=Math.max(0,COUNTRIES.findIndex(c=>c.code===(r.country||'').toUpperCase()));
-      const k=(seatUse[ci]=(seatUse[ci]||0)+1)-1;
+      const used=seatUse[ci]; let k=0;
+      if(a.seat&&a.seat.ci===ci) k=a.seat.k; else { while(used.has(k)) k++; used.add(k); a.seat={ci,k}; }
       target = k<SEATS ? seatPos(ci,k) : {x:roomRect(ci).x+14+((k-SEATS)%4)*22, y:ROOM_H-34};
     } else if(st==='wait'){ target=queuePos(q++); }
     else target=loungePos(a.idx);
@@ -370,7 +372,7 @@ function drawRoomFront(ci){
 }
 const STAGES=['기획','기획검수','승인1','제작','완성검수','승인2','업로드'];
 function stageOf(item){
-  const rs=rows.filter(r=>r.item===item && onFloor(r));
+  const rs=rows.filter(r=>idsIn(r.item).includes(item) && onFloor(r));
   let s=0; const made=rs.some(r=>['blender','production','vfx'].includes(r.team));
   for(const r of rs){
     if(['trend','content-mkt','content-qa','planning'].includes(r.team)) s=Math.max(s,0);
@@ -382,13 +384,15 @@ function stageOf(item){
   }
   return s;
 }
+// 한 줄에 영상 번호가 여러 개 적혀 있어도 번호만 뽑는다
+function idsIn(v){ return String(v||'').toUpperCase().match(/\b(?:TW|TH|JP|US|EN)-\d{8}-\d+/g)||[]; }
 function drawProgress(ci,r){
   const code=COUNTRIES[ci].code;
-  const items=[...new Set(rows.filter(x=>onFloor(x) && ccOf((x.item||'').slice(0,2))===code).map(x=>x.item))].slice(0,2);
+  const items=[...new Set(rows.filter(onFloor).flatMap(x=>idsIn(x.item)))].filter(id=>ccOf(id.slice(0,2))===code).sort().slice(-2);
   items.forEach((it,i)=>{
     const y=r.y+r.h-22+i*10, s=stageOf(it);
     px(r.x+3,y-1,r.w-7,9,'rgba(255,255,255,.75)');
-    text(it.replace(/^(\w+)-\d{8}-/,'$1-'),r.x+5,y,'#2A2440',7);
+    text(it.replace(/^\w+-\d{4}(\d{2})(\d{2})-(\d+)$/,(m,a,b,n)=>`${+a}/${+b} ${n}번`),r.x+5,y,'#2A2440',7);
     for(let k=0;k<7;k++) px(r.x+52+k*8,y+2,5,5, k<s?'#6FD8B6':k===s?(tick%30<15?'#FFD66B':'#F5B83D'):'#D9D0F0');
   });
 }
@@ -423,7 +427,7 @@ function drawBoss(){
   px(B.x+132,B.y+66,8,5,'#FFFFFF'); px(B.x+150,B.y+66,8,5,'#FFFFFF');
 }
 function drawBubble(a,icon,color){
-  const x=Math.round(a.x)+13, y=Math.round(a.y)-26;
+  const seated=a.y<ROOM_H, x=Math.round(a.x)+(seated?12:13), y=Math.round(a.y)-(seated?17:26);
   px(x-7,y,14,10,'#FFFFFF'); px(x-9,y+7,2,2,'#FFFFFF');
   px(x-7,y,14,1,'#2A2440'); px(x-7,y+9,14,1,'#2A2440'); px(x-8,y+1,1,8,'#2A2440'); px(x+7,y+1,1,8,'#2A2440');
   text(icon,x,y+1,color,8,'center');
@@ -460,7 +464,7 @@ function draw(){
       else if(a.state==='wait') drawBubble(a,'📄','#B07A00');
       else if(a.state==='idle' && (tick+a.idx*13)%90<45) text('z',a.x+6,a.y-24-((tick/6)%4),'#8A86B8',7);
     }
-    if(hover!==a){ ctx.font='7px Galmuri7, Galmuri9, Galmuri11, sans-serif'; const nm=a.team.short, w=Math.ceil(ctx.measureText(nm).width)+4, seated=a.y<ROOM_H&&!moving, ny=a.y+(seated?8:1); px(a.x-w/2,ny,w,9,'rgba(255,255,255,.88)'); ctx.fillStyle='#2A2440'; ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(nm,a.x,ny+1); }
+    if(hover!==a&&!moving){ ctx.font='7px Galmuri7, Galmuri9, Galmuri11, sans-serif'; const nm=a.team.short, w=Math.ceil(ctx.measureText(nm).width)+4, seated=a.y<ROOM_H&&!moving, ny=a.y+(seated?8:1); px(a.x-w/2,ny,w,9,'rgba(255,255,255,.88)'); ctx.fillStyle='#2A2440'; ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(nm,a.x,ny+1); }
     if(hover===a){ ctx.font='8px Galmuri9, Galmuri11, sans-serif'; const w=ctx.measureText(a.team.name).width+8; px(a.x-w/2,a.y+2,w,11,'#2A2440'); text(a.team.name,a.x,a.y+3,'#FFFFFF',8,'center'); }
     ctx.globalAlpha=1;
   }
@@ -510,7 +514,7 @@ function renderLive(){
 document.querySelectorAll('.floors button').forEach(b=>b.addEventListener('click',()=>{
   floor=b.dataset.clinic; filterTeam=null;
   document.querySelectorAll('.floors button').forEach(x=>{x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b);});
-  for(const a of actors){ const p=loungePos(a.idx); a.x=p.x; a.y=p.y; a.path=[]; }
+  for(const a of actors){ const p=loungePos(a.idx); a.x=p.x; a.y=p.y; a.path=[]; a.seat=null; }
   assign();
 }));
 
