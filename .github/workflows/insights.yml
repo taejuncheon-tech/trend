@@ -1,7 +1,8 @@
 name: Account insights
 on:
   schedule:
-    - cron: "43 0 * * *"   # 09:43 KST
+    - cron: "43 0 * * *"   # 한국 시간 09:43 시작 → 10시 전 반영
+    - cron: "43 12 * * *"  # 한국 시간 21:43 → 24·72시간 숫자를 더 제때 남긴다
   workflow_dispatch:
 permissions:
   contents: write
