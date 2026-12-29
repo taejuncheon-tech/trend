@@ -131,12 +131,12 @@ const DAY = 864e5, now = Date.now();
 /* 비슷한 팔로워 규모에서 상위 몇 %인지. 공개 통계의 [조회수, 상위 %] 점 사이를 이어 추정한다. 분기마다 새 통계로 바꾼다
  * 인스타: Reelyze 2026-08-31, 릴스 9,770편 (getreelyze.com/guides/how-many-views-is-good-for-a-reel)
  * 틱톡 1천 명 이상: Buzzlytics 2026-12-28, 108,977편 (buzzlytics.io/data/views-benchmarks/tiktok)
- * 틱톡 1천 명 미만: 보통 조회수와 500회 비율은 Viewlify 2026-12-01 (viewlify.app/blog/tiktok-benchmarks-2026),
- *   위쪽은 자료가 없어 1천~1만 명 기준을 빌려 쓴다 (실제보다 낮게 나올 수 있음) */
+ * 틱톡 1천 명 미만: 보통 조회수와 500회·1천 회 비율은 Viewlify 2026-12-01 (viewlify.app/blog/how-many-views-is-good-on-tiktok),
+ *   1천 회 위쪽은 자료가 없어 1천~1만 명 기준을 빌려 쓴다 (실제보다 낮게 나올 수 있음) */
 const BENCH = {
   ig:[[1e3,'1천 명 미만',[[478,50],[1573,25],[3331,10]]],[1e4,'1천~1만 명',[[2036,50],[4651,25],[13996,10]]],
       [1e5,'1만~10만 명',[[6419,50],[25564,25],[131563,10]]],[1/0,'10만 명 이상',[[141075,50],[329138,25],[936370,10]]]],
-  tt:[[1e3,'1천 명 미만',[[406,50],[500,38.4],[3100,25],[15100,10],[359000,1]]],[1e4,'1천~1만 명',[[642,50],[3100,25],[15100,10],[359000,1]]],
+  tt:[[1e3,'1천 명 미만',[[406,50],[500,38],[1000,18],[15100,10],[359000,1]]],[1e4,'1천~1만 명',[[642,50],[3100,25],[15100,10],[359000,1]]],
       [1e5,'1만~10만 명',[[2300,50],[11400,25],[60100,10],[772000,1]]],[1e6,'10만~100만 명',[[5800,50],[33300,25],[141000,10],[1.2e6,1]]],
       [1/0,'100만 명 이상',[[11600,50],[67000,25],[343000,10],[3.3e6,1]]]]
 };
@@ -234,7 +234,7 @@ function renderDetail(){
       ${cols.slice(2).map(([k])=>`<td>${k==='rank'?`<b class="r ${rankCls(a.pf,a.followers,p.views)}">${rankText(a.pf,a.followers,p.views)}</b>${p.views!=null&&now-new Date(p.posted).getTime()<8*DAY?'*':''}`:k==='rate'?(p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'):k==='avg_watch_ms'?(p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'):fmt(p[k])}</td>`).join('')}</tr>`).join('')}
     </tbody></table>`:'<p class="empty">게시물이 없어요.</p>'}
     <p class="note">${a.pf==='tt'?'틱톡은 공개된 조회수만 모아요. 저장·공유·시청 시간은 틱톡 스튜디오에서 볼 수 있어요. 예약해서 올린 영상은 날짜가 예약을 건 날로 나와요. ':a.public?'이 계정은 공개된 숫자만 모아요. 도달·저장·공유·시청 시간은 계정을 연결해야 나와요. ':'참여율 = 반응 수(좋아요·댓글·공유·저장) ÷ 도달. '}노란 줄은 조회수가 가장 높은 게시물이에요. 제목을 누르면 정렬이 바뀌어요.</p>
-    <p class="note">규모 대비 = 팔로워 ${band(a.pf,a.followers)[1]} 계정들의 영상 조회수와 비교한 추정치예요. 보통(가운데) 영상은 ${fmt(band(a.pf,a.followers)[2][0][0])}회예요. * 표시는 올린 지 8일이 안 돼 더 오를 수 있어요. ${a.pf==='tt'&&(a.followers||0)<1000?'틱톡 1천 명 미만은 상위권 자료가 없어 1천~1만 명 기준을 빌려 썼어요. ':''}기준: ${a.pf==='ig'?'<a href="https://getreelyze.com/guides/how-many-views-is-good-for-a-reel" target="_blank" rel="noopener">Reelyze 릴스 9,770편</a>':'<a href="https://www.buzzlytics.io/data/views-benchmarks/tiktok" target="_blank" rel="noopener">Buzzlytics 108,977편</a>, <a href="https://viewlify.app/blog/tiktok-benchmarks-2026" target="_blank" rel="noopener">Viewlify</a>'}. 카드의 값은 최근 10개의 가운데 값으로 계산해요.</p>
+    <p class="note">규모 대비 = 팔로워 ${band(a.pf,a.followers)[1]} 계정들의 영상 조회수와 비교한 추정치예요. 보통(가운데) 영상은 ${fmt(band(a.pf,a.followers)[2][0][0])}회예요. * 표시는 올린 지 8일이 안 돼 더 오를 수 있어요. ${a.pf==='tt'&&(a.followers||0)<1000?'틱톡 1천 명 미만은 조회수 1천 회 위쪽 자료가 없어 1천~1만 명 기준을 빌려 썼어요. ':''}기준: ${a.pf==='ig'?'<a href="https://getreelyze.com/guides/how-many-views-is-good-for-a-reel" target="_blank" rel="noopener">Reelyze 릴스 9,770편</a>':'<a href="https://www.buzzlytics.io/data/views-benchmarks/tiktok" target="_blank" rel="noopener">Buzzlytics 108,977편</a>, <a href="https://viewlify.app/blog/tiktok-benchmarks-2026" target="_blank" rel="noopener">Viewlify</a>'}. 카드의 값은 최근 10개의 가운데 값으로 계산해요.</p>
     ${a.errors&&a.errors.length?`<p class="err">이번에 못 가져온 숫자가 있어요: ${esc(a.errors[0])}</p>`:''}</div>`;
   box.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{ if(th.dataset.k!=='caption'){ sortKey=th.dataset.k; renderDetail(); } }));
 }
