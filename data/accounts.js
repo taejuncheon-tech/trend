@@ -1,12 +1,12 @@
 window.ACCOUNTS = {
- "updated": "2026-12-29T10:01+09:00",
+ "updated": "2026-12-29T10:21+09:00",
  "accounts": [
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜首爾變美日記",
    "bio": "台北信義 ✈︎ 首爾 🇰🇷\n倫敦學服裝｜每個月飛首爾做皮膚管理\n優雅只維持三秒的富家女日常 🤍\n🤖 AI虛擬創作者｜與首爾明洞 OTENA 皮膚科合作",
    "website": null,
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958607893_17912485581397543_7071908555338326445_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=DAjhfDchT40Q7kNvwEN2bYt&_nc_oc=AdpMnH2kDjczQAD-eqX9Tkh-qL9-60TngLnhcAjRsP1udb5kP27zjBuErhjfQWXb5qs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQYWXS7g0ctPc2hY7ZU00QNIDpQD6ztVTbHY8Wch43DfQg&oe=6B38C69E",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958607893_17912485581397543_7071908555338326445_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=DAjhfDchT40Q7kNvwF19BCI&_nc_oc=AdpRMfHJL0MDkBCY0G9dKTPxL0iJAFE_aTNfKIYOvn6F0qxREwLj1AV9wM3rM-1MnJY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQbtjxKx8L8cImXrb3JdPJWrOkRN40ucbzL2G24EL__23g&oe=6B38C69E",
    "followers": 0,
    "follows": 0,
    "media_count": 2,
@@ -16,23 +16,27 @@ window.ACCOUNTS = {
      "id": "18123667564791463",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DhfWLOfRTwS/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/968999008_2042608633060113_1834140585434356955_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bqIj73-8B7MQ7kNvwGvsOUc&_nc_oc=Adqn3TpbNYcYWTN9l-BqjeIMytzZDG2g8sa86BUdi-v-8hBmugrmovAbI91PAdWcQN0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2WIUPcpVpYtPJOd-w_FKaQ&_nc_tpa=Q5bMBQL0BYUVHLbuygMNOkaxFejs0_ogHp4DP5M58vbvzfJbjGe_gdpiJZEvb5JR12vAPIe5d_oK_RKhiA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZh7lXE1Tsco2NzZyvsEFnDgTsrEx4e8X14mNrryNSscg&oe=6B38E7A5",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/968999008_2042608633060113_1834140585434356955_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bqIj73-8B7MQ7kNvwHh3KKf&_nc_oc=Adrb3hkYNq9iLghnxXlEohMo02uv_sgMkN-dokCucjRTbQcrLrGKboMxXJ8QnNf08Z8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ebTdwYIsYv5608mtLlR7sw&_nc_tpa=Q5bMBQLulKSBcap8cwlHXcj8S2ERs34l7OqSfgrYcaxZTw62Ak3AF0adtZcfj1SZyx9KkFkPLNzlEEftYg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbmYe88DB6m_JRRU-PP0L2kkzm9poRCYM6_x3Np25c8GQ&oe=6B38E7A5",
      "posted": "2026-12-28T12:00:09+0000",
      "caption": "我說隨便，真的是隨便啊。\n只是剛好都不想吃而已嘛…\n\n你們家也有這種對話嗎？\n\n#情侶日常 #隨便 #晚餐吃什麼 #迷因 #日常",
      "likes": 4,
      "comments": 0,
-     "views": 1152,
-     "reach": 776,
+     "views": 1163,
+     "reach": 783,
      "shares": 0,
      "saved": 1,
      "interactions": 6,
-     "avg_watch_ms": 14211
+     "avg_watch_ms": 14196,
+     "skip_rate": 34.3,
+     "total_watch_ms": 11258045,
+     "reposts": 1,
+     "follows": null
     },
     {
      "id": "18174102823477217",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/Dhe_T3wTs0p/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958126164_17912532159397543_3628214797181980172_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qHK_HrqeYikQ7kNvwEcc7um&_nc_oc=AdptelF2DNJzIqh0dzjvquM6_zyO77YiNaHWxfSgmKL8DbY53OCopDG0dZ_c1tXubrg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2WIUPcpVpYtPJOd-w_FKaQ&_nc_tpa=Q5bMBQKrXyN18PLTlcIOJf6bfWl0_L6hs7i79iRzjkBNGTdX7A9ZfFWqJTbpAKXD5tNao6fYGSxFiUQDlg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYtxd-NLz-atNmjnSoVa8JyhE2iVrDMSA5M14HAdZ40Xg&oe=6B38E375",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958126164_17912532159397543_3628214797181980172_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qHK_HrqeYikQ7kNvwE4F4Wx&_nc_oc=AdqorzVUZAbdyM2_hefu7cOEwfTNagcqANQQD2MmGKuWvbV8KQjiM0sWI8naSV-b57o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ebTdwYIsYv5608mtLlR7sw&_nc_tpa=Q5bMBQJp8iHGaf_bkjbHNfLR5-SaZrFEYixim5E-cMUTlyWjQefgEvhAIVKUqzGUfB7wPtOOZtfWucOlBA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQaV7tn1mdvK2Zl-aS27kY9n3o3G9SJ5DQOItZbNegGaUw&oe=6B38E375",
      "posted": "2026-12-28T07:41:23+0000",
      "caption": "結果還是化了🤡 你是素顏派還是全妝派？\n#變裝 #化妝 #素顏 #向左還是向右",
      "likes": 3,
@@ -42,7 +46,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 5,
-     "avg_watch_ms": 8499
+     "avg_watch_ms": 8499,
+     "skip_rate": 34,
+     "total_watch_ms": 926487,
+     "reposts": 1,
+     "follows": null
     }
    ],
    "history": [
@@ -64,7 +72,7 @@ window.ACCOUNTS = {
    "name": null,
    "bio": "💗韩国明洞奥缇娜皮肤科💗\n🔍서울시 중구 남대문로90, 세미콜론 명동 17층 오테나의원\n🔍韩国首尔市中区南大门路90号 17层 奥缇娜皮肤科\n📍地铁2号线乙支路入口站6号出口步行1分钟",
    "website": "https://otena.clinic/zh-CN",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/613762595_17848495191664317_4554449399597467731_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6fk-iwFz-EwQ7kNvwEXqV3b&_nc_oc=AdoQAcQMIGftyvXMrlXKe4Uq2KrniHsac0Z4QLrjp3eC01om2jEvafr7CR4PwyK2CnU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQbp37dAlocyD1cwMH-uhjOnN3LWi_Q1-UGaoDgmCsIVsw&oe=6B38DD9E",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/613762595_17848495191664317_4554449399597467731_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6fk-iwFz-EwQ7kNvwH5HGfh&_nc_oc=AdqL6yph6dC2GBbQdksgoINiOrnXA2wZU_1HZY6zKQqy9TnnRJUXarmRH9Qk2Oxxd1w&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQbMr8oIu7qFxaMDZKCNoeuxgQLYJuaAW31oQ_x14LOOYw&oe=6B38DD9E",
    "followers": 30,
    "follows": 3,
    "media_count": 10,
@@ -74,7 +82,7 @@ window.ACCOUNTS = {
      "id": "17849492934624965",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTjU3D7EpzU/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/617536565_17848713483664317_7509417105479584606_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kgyo2kDqZdIQ7kNvwH6iPcd&_nc_oc=Adrr-Ub5Qq00T3aufCFC6Ofrx09FHQy6wZuIS2vgG-_xZVwmFvfFZnZ5hRL1eDQTalc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=g5m-rTif5i0sRN7E9UKtPQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa0-NZWLcGixiFdIujxlBI3OqcN6l4ddGim6NtcVR7zgw&oe=6B38C9F7",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/617536565_17848713483664317_7509417105479584606_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kgyo2kDqZdIQ7kNvwFVpEUL&_nc_oc=AdqIBXVGb4lubunCeqNI9wsub0Qsv89r9DhK65ThaUj5oDoRELGWODwzJT7TvDdCDY4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=fufmd8Pkn-TFbKOexJhISQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYSDIeel6ktNCzD_LrZHEEFF4_mO2k6K9Wwh7XkYQeJHA&oe=6B38C9F7",
      "posted": "2026-01-16T00:46:53+0000",
      "caption": "韩国明洞奥缇娜皮肤科体验团招募中🎉\n\n只要符合以下条件，皆可报名参加‼️\n1️⃣ 公开的小红书/抖音账号\n2️⃣ 想体验韩国医美的所有人\n\n👉 直接扫描文中 QR CODE，或点击主页链接\n填写 Google 表单 即完成报名✨\n通过负责人审核后将逐一联系，请大家耐心等待☺️\n\n如有任何相关问题，欢迎私信咨询🫶🏻",
      "likes": 0,
@@ -84,13 +92,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17995966481885890",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DTjUqrZk-EI/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/616452853_17848713330664317_8812255003300415909_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JH5Aeko_XfQQ7kNvwGWLx2T&_nc_oc=AdqLGyNZqORQS-BuKfWl6TjjWS6PCiBBjmIIz7K0sG8RvnG4guHaTrznlFyXie5lzcQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=g5m-rTif5i0sRN7E9UKtPQ&_nc_tpa=Q5bMBQIOSP0v8He73wJdhtJkB_TigKP3srBCQYy2qOvip8RDbTMAT0AeCyiVTQTuf7cFl_E8d0Ywt8QGvg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQb_Ignb8reja-XjdxT5cdVaMDWeDktJDrVSoMHTphEevA&oe=6B38BDF5",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/616452853_17848713330664317_8812255003300415909_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JH5Aeko_XfQQ7kNvwH5g6B_&_nc_oc=AdoXT0HvqJznRoIOnvBVLJqDJd2yvYeKz2Koiyce7ZYXAt9930GOSKmtHzPKO8jq4AY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=fufmd8Pkn-TFbKOexJhISQ&_nc_tpa=Q5bMBQLJZ0-ZMpRPmX2-b4uuQax4E3Q4UOIYH_w601FdMskf0MWw0enPDYFbk2SRz9mKC3t3m4Daie92Vw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYdixM8SmN12QE_adaLIr8gM6D-P8eIrRMONXZWJip_iQ&oe=6B38F635",
      "posted": "2026-01-16T00:45:44+0000",
      "caption": "韩国明洞奥缇娜皮肤科体验团招募中🎉\n\n只要符合以下条件，皆可报名参加‼️\n1️⃣ 公开的小红书/抖音账号\n2️⃣ 想体验韩国医美的所有人\n\n👉 直接扫描文中 QR CODE，或点击主页链接\n填写 Google 表单 即完成报名✨\n通过负责人审核后将逐一联系，请大家耐心等待☺️\n\n如有任何相关问题，欢迎私信咨询🫶🏻",
      "likes": 0,
@@ -100,13 +112,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": 5724
+     "avg_watch_ms": 5724,
+     "skip_rate": 61.2,
+     "total_watch_ms": 704148,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "18111871789620027",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTjTNbDkvRo/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/616952038_17848712235664317_5219458360414970126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IGFxuvxIuc0Q7kNvwGRD1b1&_nc_oc=AdpfPqjxpCmKeJ7CObluVkeSfv89N9btiFc77Db-PlBsZ1q73eMo7Xtq9n0LrMUvFBg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=g5m-rTif5i0sRN7E9UKtPQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYJoljtGueeBqVdxNnj8CdSaNJlIYGBVNnQMe0dA_GkXw&oe=6B38D411",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/616952038_17848712235664317_5219458360414970126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IGFxuvxIuc0Q7kNvwGjuNFZ&_nc_oc=AdokPo6Rys648OdHGTUVe_Mz9IV_Kon_9SOb7gz19Qewvv_-_FivCa0DRSCUmuOSCNk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=fufmd8Pkn-TFbKOexJhISQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY7sQk4GD-qa544gzUa5lGIM0Qg0jSBnJTyAztjKylttA&oe=6B38D411",
      "posted": "2026-01-16T00:32:28+0000",
      "caption": "韩国明洞奥缇娜皮肤科体验团招募中🎉\n\n只要符合以下条件，皆可报名参加‼️\n1️⃣ 公开的小红书/抖音账号\n2️⃣ 想体验韩国医美的所有人\n\n👉 直接扫描文中 QR CODE，或点击主页链接\n填写 Google 表单 即完成报名✨\n通过负责人审核后将逐一联系，请大家耐心等待☺️\n\n如有任何相关问题，欢迎私信咨询🫶🏻",
      "likes": 0,
@@ -116,13 +132,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 2,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17913691053121458",
      "type": "사진",
      "url": "https://www.instagram.com/p/DThvQcICb4n/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/616132268_17848566519664317_2714300094005957307_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-jCcJ6JnXlAQ7kNvwE4RU5R&_nc_oc=Adr4SQkVMz57tLYNiJPE9s6P4fFn1x6mvgP8i237xrUOv712MIkWtf4yMrJo0S-uu8w&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=g5m-rTif5i0sRN7E9UKtPQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb0NlX8KRwL5Bi2aywKTD6DMM_rQu-8gU81JCWIXdjt1Q&oe=6B38ECE9",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/616132268_17848566519664317_2714300094005957307_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-jCcJ6JnXlAQ7kNvwG1ISnS&_nc_oc=AdpriBjfXkNZRALs4TU1OV1tnY3qtdD7L9JJFPff691mVyZiDwlx7VRWJJpkaSZqS34&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=fufmd8Pkn-TFbKOexJhISQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaAkqQJYLRRMew-cbIQnyNJIJlD2sdJQ51KD7pju5aOIg&oe=6B38ECE9",
      "posted": "2026-01-15T09:59:03+0000",
      "caption": "您好，这里是韩国明洞奥缇娜皮肤科😊\n\n【营业诊疗时间】\n💫 星期一、五 10:00 ～ 21:00\n💫 星期二、三、四 10:00 ～ 19:30\n💫 周六、周日 10:00 ～ 19:00\n\n【可预约时间】\n💫 星期一、五 10:00 ～ 19:00\n💫 星期二、三、四 10:00 ～ 17:30\n💫 周六、周日 1",
      "likes": 0,
@@ -132,7 +152,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18501301798073678",
@@ -148,7 +172,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 2,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17873651715491733",
@@ -164,7 +192,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 0,
      "interactions": 4,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17922863940071879",
@@ -180,7 +212,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 4,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18088532071860367",
@@ -196,7 +232,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18081925975963915",
@@ -212,13 +252,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18053757323673832",
      "type": "사진",
      "url": "https://www.instagram.com/p/DThF871iWZX/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/612125042_17848509654664317_4593974937879615013_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=aXz2-lLsbY4Q7kNvwFEmoj3&_nc_oc=Adpn1svjd3UpBe6BkBiDxpEnCkYAYPB3OGH9hlBV2v94QKGW1rj7hLUlD2XUYi6HzKo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=g5m-rTif5i0sRN7E9UKtPQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYvaWk4HBB0ZWK-ew8e4MdFu43uzfsYZ5dFuDA8siRqKw&oe=6B38CC1B",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/612125042_17848509654664317_4593974937879615013_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=aXz2-lLsbY4Q7kNvwGRXswV&_nc_oc=AdoqnmM9W0tHQdQFiLlI7SG8aJgj5ZAW1in0n4zP7kIdF_HmZFerjARxkGLTb8utRF0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=fufmd8Pkn-TFbKOexJhISQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaqRzW4d1dBIn-FQDWuVZ8K3BO0N-mLbEg_H5QJiBTqDA&oe=6B38CC1B",
      "posted": "2026-01-15T03:58:08+0000",
      "caption": "💓韩国明洞奥缇娜皮肤科otena💗\n\n📍韩国首尔市中区南大门路90号17楼\n\n🚶地铁2号线乙支路入口6号出口步行1分钟\n🏢位于乐天百货总店对面的MUSINSA大楼17楼",
      "likes": 0,
@@ -228,7 +272,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -250,8 +298,8 @@ window.ACCOUNTS = {
    "name": "Otena clinic | Korean Skincare • KBeauty | Seoul Myeongdong",
    "bio": "A quiet care, a gentle change—the standard where beauty unfolds, OTENA.\n✨️👨‍⚕️In-Depth Skin Analysis & 1:1 Doctor Consultation\nWhatsapp 💌 +821089269874",
    "website": "https://otena.clinic/en",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/626447272_17847918486674368_2618216337556227408_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Cq_GS4opaY4Q7kNvwEWBbn2&_nc_oc=AdorFJZ-DyBwyTgRSOu7b6XA5qLNs3UChyl8cLyB0X5tKsP7QYsoHntP7KVyYetRFEs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQYCBhPn30JGYgPd8KWO7tufxXAtnvZpcHFr-U2VjU08SA&oe=6B38C098",
-   "followers": 7027,
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/626447272_17847918486674368_2618216337556227408_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Cq_GS4opaY4Q7kNvwG08Nrf&_nc_oc=Adq3n7cb6d5ugV6mcDLcYtIEHlLtICGJx22GDaxG42gNn1GLCbHLYxRhWkBlKKQQj58&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQb28XCsBISRDXFSqRh1nM6TE5wTS-M7M-Cctr7TZJ8Bvg&oe=6B38F8D8",
+   "followers": 7032,
    "follows": 11,
    "media_count": 55,
    "page": "Otenaclinic.en",
@@ -260,17 +308,21 @@ window.ACCOUNTS = {
      "id": "18128963395910852",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DgW4hr4zB51/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939341570_17907054741674368_3817081062933501556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MD3oNW-6HI4Q7kNvwGIiKET&_nc_oc=AdpsaetpTzdWIt_bXYfezalhH11cBSRsF9dXzMb8FO6yKWz89LjsAQfXUzfXH6RxFIs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=n4jkvvdiWkS57JfMyQoEaw&_nc_tpa=Q5bMBQI7xA73VvBkUTxfw2QUjsIcEeaxC7dqedbSvRFi82Y4lz16lflAtsYEwri1IxV1anBNp5VV3ziWOQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaofapIUTGef9AOM29px2I5l6GYQHOx_yVK40Z4WaGr7g&oe=6B38EA43",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939341570_17907054741674368_3817081062933501556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MD3oNW-6HI4Q7kNvwHd5CRu&_nc_oc=Adpw4jeQWvBaiLiYDwMC9E2vB-7LeenOXzPDEbp9AlagUcTUUh6NB3BZRcEroM9nqF8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Y9FCU2AEQ5fSb-RZnpFUug&_nc_tpa=Q5bMBQJgk2UKflcM5i36bp7uKnQt3x6ljX3_s4NkwSyetvXLTbJgC3pAhZVJQVI-o4oedkmrxShcr0ItoQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQY-nTxkqe93YK7cDnOTi86EOXnnAX0loXMz4P4YQ1lFVQ&oe=6B38EA43",
      "posted": "2026-11-30T07:37:19+0000",
      "caption": "The 3 best lifting treatments in Korea — all under $1,000 ✨\n\nPlanning a skin trip to Seoul? Here's the exact lifting combo at Otena Clinic Myeongdong 👇\n\n1️⃣ EMF",
      "likes": 48,
      "comments": 1,
-     "views": 3873,
+     "views": 3874,
      "reach": 3408,
      "shares": 28,
      "saved": 72,
      "interactions": 151,
-     "avg_watch_ms": 15134
+     "avg_watch_ms": 15134,
+     "skip_rate": 36,
+     "total_watch_ms": 45252046,
+     "reposts": 2,
+     "follows": null
     },
     {
      "id": "17982308229068662",
@@ -286,13 +338,17 @@ window.ACCOUNTS = {
      "shares": 12,
      "saved": 23,
      "interactions": 50,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18329152579301100",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVaxD3tESD7/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/642483158_17854153557674368_9215479637037098582_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=afqU0-NJjncQ7kNvwGKNN2K&_nc_oc=AdpmHCwVbGP2IPoRf4d3yRRwr-Ex0rGg67ficolWgX92RmFlKjz9uWeE8gbhuC2kUMY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=n4jkvvdiWkS57JfMyQoEaw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY-dMmF9U0KS4lon7dUl0on1N-oSUv4nCYa4HXXHNVsEw&oe=6B38DA57",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/642483158_17854153557674368_9215479637037098582_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=afqU0-NJjncQ7kNvwEeIQ4Y&_nc_oc=AdrD5ScKWTMDCfdNwZjdaKE7GS7ecwicxDeYR-TO0O00fIeVn7EZfUOvxx3XeaGDE-I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Y9FCU2AEQ5fSb-RZnpFUug&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQanmo1L6j6sLZDRsiiNzz80m1CuB7e1Bq5n88iLO6_3Kw&oe=6B38DA57",
      "posted": "2026-03-03T10:02:55+0000",
      "caption": "Otena\nDerived from the Japanese spirit of “Omotenashi おもてなし”, Otena is a clinic brand that reinterprets this philosophy for the modern era—embodying delicate ca",
      "likes": 1,
@@ -302,7 +358,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18107072644830993",
@@ -318,7 +378,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17917395495281232",
@@ -334,7 +398,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18093776930076234",
@@ -350,7 +418,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18045339317718868",
@@ -366,7 +438,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17984579168956724",
@@ -382,7 +458,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18101834665857140",
@@ -398,7 +478,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -409,7 +493,7 @@ window.ACCOUNTS = {
     },
     {
      "date": "2026-12-29",
-     "followers": 7027,
+     "followers": 7032,
      "media": 55
     }
    ],
@@ -424,8 +508,8 @@ window.ACCOUNTS = {
    "name": "オテナクリニック OTENA CLINIC | 韓国美容・韓国クリニック",
    "bio": "韓国・明洞美容クリニック、オテナクリニック\n「最新のAI肌診断に基づく医師との1対1カウンセリング👩‍⚕️」\nLINE ID : @otenaclinic.jp",
    "website": "https://otena.clinic/ja",
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/600295559_17845606410622418_3435855124832067627_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=EasJ-naSHqQQ7kNvwE0Cqeu&_nc_oc=Adobf_eDbInWg9FbaBqETYPKLxCYg1fB1LTofkLwlAYMxr2glNmfTgrQPjrtHOJBmRA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZXyq4mTsunU6w8_bLDPtwbQ5T2Qjn14uCbeIzkcwL4Eg&oe=6B38C116",
-   "followers": 616,
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/600295559_17845606410622418_3435855124832067627_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=EasJ-naSHqQQ7kNvwFaaZCC&_nc_oc=AdpVAzafCecIHTOUEO4wjNXBFwQVP5_TuZyON3TICgDZ8rcwjI5SD9DroFkpjxg6S7k&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQZbZpqcf-mn-Bgnt5ncE19MZlzsxyQIEvWXkfiHYOdkgg&oe=6B38F956",
+   "followers": 617,
    "follows": 5,
    "media_count": 58,
    "page": "Otenaclinic jp",
@@ -439,12 +523,16 @@ window.ACCOUNTS = {
      "caption": "🥰OTENAインフルエンサー募集🥰\n\n🩵Instagram／TikTok／Twitter／YouTubeのアカウントをお持ちの方\n🩵ご自身のSNSに投稿できる方\n🩵韓国のOTENAクリニックで施術を受けられる方\n\n👍参加方法\n\n1. 下のGoogleフォームのリンクをクリック（担当者より2週間以内にご連絡いたします）\n",
      "likes": 6,
      "comments": 0,
-     "views": 2882,
-     "reach": 1205,
+     "views": 2884,
+     "reach": 1207,
      "shares": 1,
      "saved": 6,
      "interactions": 13,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17958398391129401",
@@ -460,7 +548,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 12,
      "interactions": 19,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17977708067851555",
@@ -472,11 +564,15 @@ window.ACCOUNTS = {
      "likes": 6,
      "comments": 2,
      "views": 957,
-     "reach": 498,
+     "reach": 499,
      "shares": 0,
      "saved": 7,
      "interactions": 15,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18114432298674016",
@@ -492,7 +588,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 20,
      "interactions": 30,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18394787071150525",
@@ -508,7 +608,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 10,
      "interactions": 21,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17920936638271364",
@@ -524,7 +628,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 4,
      "interactions": 16,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -535,7 +643,7 @@ window.ACCOUNTS = {
     },
     {
      "date": "2026-12-29",
-     "followers": 616,
+     "followers": 617,
      "media": 58
     }
    ],
@@ -546,7 +654,7 @@ window.ACCOUNTS = {
    "name": "โอเทน่า คลินิก",
    "bio": "✨ โอเทน่า คลินิก\n📍สถานีอึลจิโรอิพกู ทางออก 6\n💡มีเครื่องวิเคราะห์ผิว AI พร้อมรับคำปรึกษาจากแพทย์โดยตรง\n🪞 โบท็อกซ์ | ฟิลเลอร์ | ยกกระชับ | เลเซอร์",
    "website": "https://otena.clinic/",
-   "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/619594148_17843437056681562_331433981074564304_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=zY4ACMgraHcQ7kNvwGQeANl&_nc_oc=AdrQqF4diZoUh1Hg2lr5D3njRrC5Ur6j2gvjvXSWRpyls4n9rZxUVn1lpVgi6PSznVY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQbbqDE3Uvv2e3fsktGLJsSgCqdqawQtY2EX48--QGFOMQ&oe=6B38D675",
+   "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/619594148_17843437056681562_331433981074564304_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=zY4ACMgraHcQ7kNvwE5RRJC&_nc_oc=AdqcqZLiO5pg4DBniwB9hQFOTvdwdT3lre2sL42_T9dh3grPTc5rnlRlNEFrZMkijvA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQYUdT5YUFNLHqCzTj_8yGPCNr4vri8cvZhNvpBZAifVSw&oe=6B38D675",
    "followers": 858,
    "follows": 3,
    "media_count": 104,
@@ -566,7 +674,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 2,
      "interactions": 7,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18114546610658307",
@@ -582,7 +694,11 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 9,
      "interactions": 19,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18157224457453390",
@@ -598,13 +714,17 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 2,
      "interactions": 8,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18094307003331773",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXtb090CSwf/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/682606305_17864278341681562_7619719835420194184_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gVmOo98xEBYQ7kNvwG53uqa&_nc_oc=AdqggLT7EtrIwjmFB2E531uJFkiONbxKtUp5SjNB_TiD1v_4HJ-KIcrcAQ3ePoAmViQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQanNBO3lepjMXsXNo0nqilz_w0bFh4QvvN-72DchA_1xQ&oe=6B38CDB6",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/682606305_17864278341681562_7619719835420194184_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gVmOo98xEBYQ7kNvwFxjDCO&_nc_oc=AdqHzoPBHrbgCU8GgC2IJMqVpVPPlh5Dk99rwetKT0VOr1mJOGv6-oA1Y4my1VCuql4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaDGyZ99JO1SxazsdqT3pKi39o6Eqd-VbPWJIj8mUpYgg&oe=6B38CDB6",
      "posted": "2026-04-29T09:05:52+0000",
      "caption": "✨ แจ้งเวลาเปิด–ปิดทำการช่วงวันหยุดนักขัตฤกษ์ ✨\n📆 วันที่ 1 พฤษภาคม \n📆 วันที่ 5 พฤษภาคม \n📆 วันที่ 25 พฤษภาคม\n\n🌓 เปิดให้บริการครึ่งวัน\n🕙 เวลา 10:00 – 19:00 น.\n⏳ รั",
      "likes": 0,
@@ -614,7 +734,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17957174759942472",
@@ -630,7 +754,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 2,
      "interactions": 7,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18071569172406787",
@@ -646,13 +774,17 @@ window.ACCOUNTS = {
      "shares": 7,
      "saved": 6,
      "interactions": 13,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18174462172382559",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVLIXXuiUbD/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/640365357_17851491081681562_9193684551471035294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=20rRR1AUYBIQ7kNvwHduhh0&_nc_oc=Adp8orAAcyNziCbz5efE_OYHkMODam-SS7laTNB_dJlg-pfon-hTQe2p6z1o56rIBR4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb80Ean9i7HXEbXx254XxZtBymQBsWuOxsaGJTG3WXRHA&oe=6B38E359",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/640365357_17851491081681562_9193684551471035294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=20rRR1AUYBIQ7kNvwEmkL2Q&_nc_oc=AdqKZhZ1v_3SS3sDIPT4o49tnVLZoYKkLi6zRWqet22ZLKKBSWBkbI7McK-hSnxDGBQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbxHAodciVWwhfk5t078hIPP4oNj_-JKQ-yteMB1I5mDA&oe=6B38E359",
      "posted": "2026-02-25T08:18:50+0000",
      "caption": "✨ แจ้งเวลาเปิด–ปิดทำการช่วงวันหยุดนักขัตฤกษ์ ✨\n📅 วันที่ 2 มีนาคม\n🌓 เปิดให้บริการครึ่งวัน\n🕙 เวลา 10:00 – 19:00 น.\n⏳ รับคิวสุดท้ายเวลา 17:30 น.\n\n🙏 ขออภัยในความไม่",
      "likes": 1,
@@ -662,13 +794,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17966951921862720",
      "type": "사진",
      "url": "https://www.instagram.com/p/DT13HfgibYh/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619849962_17843823345681562_8504156140845651467_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uBAlmcwolqkQ7kNvwEgRa-n&_nc_oc=AdraRRuuwqkhcz-timBHSgFJsIPUfzbABf3vChfh8a8IYOaGaAnZBB8UJdCZvXjoucs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbfWbhLmflsQc5dJ1ylGG-B2pVdJRsB5FJfBsNkN7Tdrg&oe=6B38EB98",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619849962_17843823345681562_8504156140845651467_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uBAlmcwolqkQ7kNvwFHvSIw&_nc_oc=Adrk-OWctUheAxxENvJb25jKos1RKiHd1AD9FGaot_0gSWiapaxWvfPUQHO_zRrTIwo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYcXqMSk8tRYA8as96g3exHx1WMPch1FIyEN1cHVWvW3g&oe=6B38EB98",
      "posted": "2026-01-23T05:32:33+0000",
      "caption": "🧧 แจ้งเวลาเปิด–ปิดทำการช่วงวันหยุดตรุษจีน 🧧\n✨ ทางคลินิกขอแจ้งวันหยุดพิเศษเนื่องในเทศกาลตรุษจีน\n📌 วันที่ 17 กุมภาพันธ์\n❌ ปิดให้บริการ 1 วัน\n\n⏰ วันที่ 16 และ 18 ก",
      "likes": 0,
@@ -678,13 +814,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18169698529379925",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DT1Zq_vk6VS/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/619907647_860841723492395_3030296862042279390_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VahKR5KRb2sQ7kNvwG-N13J&_nc_oc=Ado2tnQaWvBBYXPTYEVq063kQbRCdS9WE8Vm4Ksb5NFfqLFFzKjKkvIJ5rTrPX7xk50&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_tpa=Q5bMBQLJYU5I1sE1H_pcUI7xkY1Ve4nBAJ9mdhb8PpqkurP8caBMMvSdL2YND03fjy2zryHxIr011thrdg&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQZnAdnJbbNFtW_6Mq8G39FvlAyPf-jjIcSJDUHaYjoklg&oe=6B38CE40",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/619907647_860841723492395_3030296862042279390_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VahKR5KRb2sQ7kNvwG9_4st&_nc_oc=Adp4PWNAxFbJQFxAc3gc4UTT5I5lfdaWDXwna3qIonETyJWlhzFCR8yjuwKN4iP_HzI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_tpa=Q5bMBQKWImtcBvZ0MARS2OREbKh9bPsfouIovGq2C_ErhaGl3_Y8skeYK2Xz2e9Nx6k0fDT1U05EvGS5tQ&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQaZrilUFmczNdrSWT3Z5DPU4I35w9bU9mFjZbA83bKxUQ&oe=6B38CE40",
      "posted": "2026-01-23T01:16:12+0000",
      "caption": "วิธีเดินทางไปโอเทนาคลินิก\n\n📍ที่อยู่ โอเทาคลินิก (ที่อยู่ Naver Maps/ Kakao Maps)\n👉https://naver.me/FutO2BI1\n👉서울 중구 남대문로 90 17층\n\nลูกค้าออกจากสถานีอึลจิโรอิพกู แล",
      "likes": 0,
@@ -694,7 +834,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": 7406
+     "avg_watch_ms": 7406,
+     "skip_rate": 58.3,
+     "total_watch_ms": 1407266,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "18125493139540959",
@@ -710,7 +854,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 4,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18064101638257642",
@@ -726,13 +874,17 @@ window.ACCOUNTS = {
      "shares": 7,
      "saved": 4,
      "interactions": 12,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18103818796816200",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTziQSqCbR9/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619906469_17843640843681562_844300616329364915_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XwrCDCxNHyMQ7kNvwE3pPxV&_nc_oc=AdoYoXztcCpK_SzqNF9rqgjyQUvr-rtlH7RUrF1PuPJAREpaB7gX2kBa6FpAr8UMbrY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZJ9tfFpv5fndGO3ak6jzPLnzRPsBGt2Am9ENxHa9AkGQ&oe=6B38F366",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619906469_17843640843681562_844300616329364915_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XwrCDCxNHyMQ7kNvwGxiFvW&_nc_oc=AdqOquWuTP-E7gUd_qg_vKdfk4haG1epEHM_PGT7uULk_toC8EsExyZX2HSr-Fa6ZTk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQby2FFNCffnyjCsvE7FBeOWZzHLmmMCgGOv4Y-KXrJ2_A&oe=6B38F366",
      "posted": "2026-01-22T07:51:46+0000",
      "caption": "✨ OTENA CLINIC ✨\nเปิดประสบการณ์ผิวสวยแบบเกาหลีกับโปรโมชั่นราคาทดลอง \n💖สำหรับลูกค้าใหม่ทุกท่าน 💖\n\nพบกับหัตถการยอดนิยม ดูแลโดยแพทย์ผู้เชี่ยวชาญ \nคุณภาพพรีเมียม ใน",
      "likes": 0,
@@ -742,13 +894,17 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 1,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17850354657623797",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw3INfiV7I/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/620750402_17843443752681562_5761794486594962708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F4Y3ilwVkDQQ7kNvwFDKEN1&_nc_oc=AdpUUWamjThags50GUTJaxeHOuFf8qqn4v5VGvv3NA9nejHaPOe2MM04DrYq9tJhL84&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYb3X66EZjg8Y3ntijXLtd99SU0mvEZy_gNlhiIkN9ygw&oe=6B38C02A",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/620750402_17843443752681562_5761794486594962708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F4Y3ilwVkDQQ7kNvwF061sC&_nc_oc=AdoPtE9gUPxUpUTM2TyvawwTvJ5-HEeG5JYe3cvjLva8WSuw0ynaddWbQeIP3WI7Ss0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZdXA-utwg1hVjdPTBIT67aA6pHxjTN4Dh0U3ob2bLpHw&oe=6B38F86A",
      "posted": "2026-01-21T06:56:27+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -758,13 +914,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18324741565221925",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw3G1ACWhO/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/619751728_17843443710681562_5673600341763341501_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZyvZz7ucb0UQ7kNvwHfmxsw&_nc_oc=AdrekCu9rWb5mccK2WT1LzrHkfGMoxrwWrhDXDi9zImJSn6l1CO7Y5EaphI7jbcTaN8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaCLHklrCJZ4ykKBxgzCRwDIQbBWHRUSnf9c7VMyO7vYg&oe=6B38E9D8",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/619751728_17843443710681562_5673600341763341501_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZyvZz7ucb0UQ7kNvwHgEX9c&_nc_oc=AdrvBwb2owuSY4bJdWVpydInUjkZm-3-T_lDgs8eXk4ycbfmPrYR6po3l9Oq5wX47Cs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYt4Ok6mHeCYZRa8aOVAny9v_ZA_Su_b1mHs5Ief9i2ng&oe=6B38E9D8",
      "posted": "2026-01-21T06:56:15+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -774,13 +934,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18037319252751099",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw25qsCamJ/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/619913695_17843443506681562_9017422279335015866_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nrTa2qh7xHkQ7kNvwHgR3O_&_nc_oc=AdpvbgU51D4IIzQ9htl5ubOX7gi56f3iEjg71Lp62Af5C_3uEofPTyyfJblSnZixF9c&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaH2nCs-ty-D9mMzy54aK_H39bIwNXlUbY-yVn7W3NMVQ&oe=6B38CF1D",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/619913695_17843443506681562_9017422279335015866_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nrTa2qh7xHkQ7kNvwHPmeOR&_nc_oc=AdqzJ5lJmSjIo3OvQyznjws5nykjhxbn2XL8eP8-ZoAjO4FmsOsBX3O3ZbKy3GPTXW4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ6BpkKHBq1A2jQFq7EXHxaTvQ7i6_MSu3SnXS-5ESKvQ&oe=6B38CF1D",
      "posted": "2026-01-21T06:54:28+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -790,13 +954,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17878590840461745",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw2fo3icZb/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/618684784_17843443092681562_4130494648369944483_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H8pXzKGBMf8Q7kNvwFB1jnv&_nc_oc=AdpIsRzuiXTJbffr8z-N4MVW_8Ye0t1LWAnUrM81cptWEBW_9B0sqPkoY3to9xlWw6c&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbLqAeCwLQ83GmWV9dckakSD1i-Jbvw4TrIQKcHUmZHqA&oe=6B38C019",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/618684784_17843443092681562_4130494648369944483_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=H8pXzKGBMf8Q7kNvwE_cFTZ&_nc_oc=AdpDJITYDe818714gm_x8SMkT8osj95ubM_9SLQUtxBuh_zaqbb2KI6Yjn8hBkcJcq4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYT_oVtZuHGGXgXIqy7S6IH1324sGLz6XGH2vxSZOQ6cQ&oe=6B38F859",
      "posted": "2026-01-21T06:50:54+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -806,13 +974,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18089561936092328",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw2XoXiYmi/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/619829039_17843442933681562_1217720413311119674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vWmFCElvvCUQ7kNvwF88RXj&_nc_oc=Ado4cuL3DZoXttWzP9xmFyDABslt18JnuFsnNicSmzgIj840sOc9nVTkv7s2EF9sAd0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZuJxXqn_Lv5yoebhzRwpVAKnbiTXzOTUUjK13bLuuhXA&oe=6B38D1D5",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/619829039_17843442933681562_1217720413311119674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vWmFCElvvCUQ7kNvwG7JojC&_nc_oc=AdrwxmeBBKbCgLcbo_RNzYLKp2yeRhymPPTyTTZ-tnK1Nh3pWEzQ7IwsYbQXAQx8LHc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ1UPYj_RMefrszEnu8qVfs4LTXIYVAiY1P89sUIowbPg&oe=6B38D1D5",
      "posted": "2026-01-21T06:49:49+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -822,13 +994,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18092293067511534",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTw2Q-qiarI/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619607563_17843442666681562_5564326088221148998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uW3A1Hcgig8Q7kNvwGN3ZLA&_nc_oc=AdqmJ7hGNueqm_Ut5Mp1qQ7W_orUUdmJ6D8glkBJ-H0r6kYNrLhl83fbVxI4OzH069c&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=N1HKBKj-objrfTQfggKUaA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZkTZAgIOozoBHwpAL6JhqfsN1Ipttk-qLmeQ4hg0XNrw&oe=6B38D9FC",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/619607563_17843442666681562_5564326088221148998_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uW3A1Hcgig8Q7kNvwEv5h6m&_nc_oc=Adq3dkQeYV7wfGoTZUoSU3Fl9oHemjPUuIikBSjFQlgKybbXB0RN9-5BTULRl1OHuVs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ffVXROqNfjUj7IvHgcoa3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQar-H_7Ti-ZhoSyIaVZ9Wz4fph6RodyxXan_LF1r0-S9w&oe=6B38D9FC",
      "posted": "2026-01-21T06:48:54+0000",
      "caption": "✨ OTENA CLINIC ✨\nพื้นที่แห่งการดูแลผิวอย่างลึกซึ้ง 🤍\nท่ามกลางบรรยากาศอบอุ่น สงบ และเป็นส่วนตัว\nเพื่อให้ทุกการดูแล…ผ่อนคลายตั้งแต่ก้าวแรก 🌿\n\n🕰 เวลาทำการของคลินิก",
      "likes": 0,
@@ -838,7 +1014,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -860,8 +1040,8 @@ window.ACCOUNTS = {
    "name": "OTENA奧緹娜皮膚科",
    "bio": "🌳韓國明洞奧緹娜皮膚科🌳\n| 韓國醫美 | 首爾醫美 | 韓國皮膚管理 |\n📍地鐵2號線 乙支路入口站 6號出口 步行1分鐘\n👇🏻預約請洽IG小盒子 /官方LINE👇🏻",
    "website": "https://lin.ee/75Ug9IE",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/591133130_17848430469606259_1444168937611166585_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=CYwRPllmuiQQ7kNvwEk9vk1&_nc_oc=AdqMN2Zvbp9V5Zes7Hqof2CLhGoN9Qfl0F49ha9YP4C_nwVQUKllVf4R2wUwDt_aJTo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQaQZbzrv_HuDcN-3caBI3zlJpgMhJXIK33670fpOY3dQg&oe=6B38BFBD",
-   "followers": 6992,
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/591133130_17848430469606259_1444168937611166585_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=CYwRPllmuiQQ7kNvwFU-ae4&_nc_oc=AdqF-UxHWVho-HlT6VOGjPCWXGedYsNruUjq-tYnzVRvY4SrSvllTPb3iej3VOK1UsE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQYUPcoWgehBIG59-mrAaZgQqz0_lwFr_-5Qg63uMqyj3g&oe=6B38F7FD",
+   "followers": 6993,
    "follows": 12,
    "media_count": 335,
    "page": "Otena Clinic",
@@ -880,7 +1060,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 5,
      "interactions": 12,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18105296566990839",
@@ -896,13 +1080,17 @@ window.ACCOUNTS = {
      "shares": 134,
      "saved": 190,
      "interactions": 406,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18106678057760681",
      "type": "사진",
      "url": "https://www.instagram.com/p/DZCX15wRjH6/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/711601918_17877161646606259_8644412720217111327_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9gCUpnElqFYQ7kNvwF1_qz-&_nc_oc=Adr2Trwnuz6C2ZqnE5uqlitKYfA2vTwZEXQ5gn6Ylbs0vOM5rPrdTN59BQWvYYbPVzw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb5ZaIt6PIYvpzREUK848GsRcnBBwwWvPiDCrLk4iiRVw&oe=6B38F1EF",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/711601918_17877161646606259_8644412720217111327_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9gCUpnElqFYQ7kNvwHv6jBj&_nc_oc=AdqJ54tAdy-IqdblLu3CMRnA6jZVdEKhOY0HHOqro3q8DtsevZ8jevG5k-1S7LyuzOM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaapQWjB4aT-bS0LX-NBSSj2j58U1r7nUPPFbZD615x7w&oe=6B38F1EF",
      "posted": "2026-06-01T08:46:24+0000",
      "caption": "",
      "likes": 7,
@@ -912,7 +1100,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 11,
      "interactions": 21,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18401898223156810",
@@ -928,7 +1120,11 @@ window.ACCOUNTS = {
      "shares": 110,
      "saved": 92,
      "interactions": 242,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18113777104831027",
@@ -944,13 +1140,17 @@ window.ACCOUNTS = {
      "shares": 28,
      "saved": 37,
      "interactions": 82,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18578916454051063",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXtdtQyEcJ7/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/684067004_17871713706606259_2932128626347802950_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ltx44iWMCKEQ7kNvwHbO5Cd&_nc_oc=AdoMxEIL5aBO9nvPfKtiHxB0MS17LYtEb-pj0pls50xEHno0fgjrjkamaxeJUGEOR9M&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZfibBsgjAKu0mnOYo4k07AbNGf4BTkb58mX2xtK3uJSg&oe=6B38DB9A",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/684067004_17871713706606259_2932128626347802950_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ltx44iWMCKEQ7kNvwHy_F8o&_nc_oc=AdpaqFOKAHdwg8ByaH1bz4D6geJLcZdbs8KL_8D810E-UVgzjLgVkJ-S3_IeeXOivlU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZpXUqIrzr_vwUGhJ2S0GNIqslWzMsyvMlmyonM2u3SeA&oe=6B38DB9A",
      "posted": "2026-04-29T09:22:33+0000",
      "caption": "您好，這裡是韓國明洞奧緹娜皮膚科😊 ✨\n\n5月因國定假日補假，營業時間變更如下，預約時煩請參考🙇🏻‍♀️ \n\n其餘日期依一般營業時間照常營業 預約及任何問題歡迎私訊詢問",
      "likes": 2,
@@ -960,7 +1160,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 5,
      "interactions": 7,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17968809881886564",
@@ -976,7 +1180,11 @@ window.ACCOUNTS = {
      "shares": 16,
      "saved": 18,
      "interactions": 47,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18315982456268268",
@@ -992,13 +1200,17 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 14,
      "interactions": 29,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18037189202773788",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVNhfPikS-9/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/643581242_17861365035606259_5837499363370677038_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RPAYJLoIvZoQ7kNvwF4wepZ&_nc_oc=Ado1g4sKb6HUvqekOirNZYSGNjFb720oPUH9XXtHDEGx0CEV3Kc4z-11jQ2YsUHsb6w&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb-B-M3MCQkDQLwQh9p9blRpn-40OMrTk5kVxwNt_rHOA&oe=6B38D4D8",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/643581242_17861365035606259_5837499363370677038_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RPAYJLoIvZoQ7kNvwHd3-n1&_nc_oc=AdpAJTJ8pH2xOTNJUhnfYLX7pJn-75--_6Z9XoHGqlHBVuTQr9nsU3t0x3C2E3JVdTY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZz72a88FKNjDpn6fXFOZOxlIRkBRnI7tkuwCRK_OMCLA&oe=6B38D4D8",
      "posted": "2026-02-26T06:36:52+0000",
      "caption": "您好，這裡是韓國明洞奧緹娜皮膚科😊 ✨ \n\n3/2因國定假日補假，營業時間變更如下，預約時煩請參考🙇🏻‍♀️ \n💫 3/2 10:00-19:00 (最後預約&報到時間 17:00)\n💫 其餘日期依一般營業時間照常營業\n\n預約及任何問題歡迎私訊詢問",
      "likes": 2,
@@ -1008,13 +1220,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 2,
      "interactions": 4,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18054502880395580",
      "type": "사진",
      "url": "https://www.instagram.com/p/DT13IlYkZyF/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/620498388_17856551376606259_3955357052760024725_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tRY9gKmkypkQ7kNvwHENCf1&_nc_oc=AdqC9V8He4kNpE90nwS3RB3ug9Kot409yd2qXYlp3htOcL7BkjeUEGPpODP7OPHdmgU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZcqQPdx4JAhCr85i_yLCWWi4nhhdcAVRkQnZcKV7SODg&oe=6B38BDEF",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/620498388_17856551376606259_3955357052760024725_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tRY9gKmkypkQ7kNvwEP8Trw&_nc_oc=Ado4f37yNZTUMraKpX47km8x3QA-WRp44ogwX-8KzDk_o_loIb8W7hv4Qv6_n-GUdNE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYVzNH6n4KFBZX-PlL1redp8X6c5b1_S452SBDs3HDFqw&oe=6B38F62F",
      "posted": "2026-01-23T05:39:57+0000",
      "caption": "您好，這裡是韓國明洞奧緹娜皮膚科😊 ✨\n春節假期營業時間變更如下，預約時煩請參考🙇🏻‍♀️\n\n【春節假期營業時間】 \n💫 2/16 (一)  10:00 ~ 19:00 \n💫 2/17 (二)  休診\n💫 2/18 (三)  10:00 ~ 19:00\n💫 其餘日期依一般營業時間照常營業\n\n🧨預祝新年愉快🧧\n\n預約及任",
      "likes": 2,
@@ -1024,7 +1240,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 2,
      "interactions": 4,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17992365539864073",
@@ -1040,7 +1260,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 3,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17992543421740021",
@@ -1056,7 +1280,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 0,
      "interactions": 2,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18052343300404445",
@@ -1072,7 +1300,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 4,
      "interactions": 9,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18095522935897618",
@@ -1088,7 +1320,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 2,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18077289677247647",
@@ -1104,13 +1340,17 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 5,
      "interactions": 11,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17862805035549349",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSbgMRKkTk5/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/587934806_17851486893606259_643687541880877235_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AFAt8jGifWQQ7kNvwEs7haq&_nc_oc=AdpoJPUbwpoNW_L9gKjPsJhnav_88KlXgX1PYoh5touhT6PxvZ-yb8pTYEyZ_swu3Vs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZhrW3r00qBB9oGfKQ8uoXcfTl7JVQ2RuS80lt1KFdnuw&oe=6B38CB25",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/587934806_17851486893606259_643687541880877235_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AFAt8jGifWQQ7kNvwEgwN3e&_nc_oc=AdpnHjcyTdf9WOUeSKqveFnd4rrxwkOMDAkFqw97IW1qebCfh2ZSbfqOyuYaWNc6hMg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYcB4U8G_x7sZINKmqv_VhPU68xjCb3hvMqIHW_uSSDwg&oe=6B38CB25",
      "posted": "2025-12-19T03:20:35+0000",
      "caption": "您好，這裡是韓國明洞奧緹娜皮膚科😊\n✨距離開幕倒數 D-3✨2025.12.22 GRAND OPEN✨\n\n【營業診療時間】\n💫星期一五 10:00 ~ 21:00\n💫星期二三四 10:00 ~ 19:30\n💫週六日 10:00 ~ 19:00\n\n【可預約時間】\n💫星期一五 10:00 ~ 19:00\n💫星期二三四 1",
      "likes": 0,
@@ -1120,13 +1360,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18095110387810031",
      "type": "사진",
      "url": "https://www.instagram.com/p/DR_3YvjEXUM/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/592522238_17850080031606259_5644956310332670197_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XJSa18I-28MQ7kNvwGzBAqU&_nc_oc=AdocCB3SdKr0yq7AUK5UPknKt3xTRrSAg2k7Wt93VN7xC8s2nFzo3qO6zpgo6LUCjnM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbiQmFfcj7Nz2eUDGzxX4qczHOSC1KhqSQ2smUWNsC0bg&oe=6B38E6BD",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/592522238_17850080031606259_5644956310332670197_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XJSa18I-28MQ7kNvwHlr0vZ&_nc_oc=AdpdfvuDClASl3XY30wDpuZvpO7g8jNd7armSflKVCqaLsHeSgYySEBJHuMfaH0nSLo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb-E8EUPJ_CrejxjrL7Dl-yGOBFod7bOpXY9LxpuFqexw&oe=6B38E6BD",
      "posted": "2025-12-08T09:44:31+0000",
      "caption": "韓國明洞奧緹娜皮膚科招募體驗團啦🎉\n12/22開幕🔥歡迎大家踴躍報名🥹\n\n只要您符合以下資格都歡迎來報名!!\n1️⃣ 公開的IG帳號\n2️⃣ 可以幫我們分享reel\n3️⃣ 想要體驗韓國醫美的每個人\n\n直接掃描文中QR CODE或是點擊主頁的連結\n填寫完Google表單之後就算報名成功啦✨\n負責人審核後會一一聯繫，再麻",
      "likes": 8,
@@ -1136,13 +1380,17 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18088669216945528",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DR_3J4GkdF4/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/584404437_834698646134722_7638023834724457838_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RvHSjZR-llcQ7kNvwHa7zlX&_nc_oc=AdrBvWnu4kryCcGP9jEEHOzClxuRxgbWIemskMUApfKp_Ats0EEyR8B1DOs3CT1Nkg0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_tpa=Q5bMBQJhXVSMxCJYIg-A_lqzRI7e7Ji1_jFoRtzHSiCFdZBF7ASLdf8lFU0BGj-Iwf0M4eR7Kr6XLuRkmA&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQboOLJaLCXrGlPbGQTwG_u9HklUP-wKXs-NqqOfZF4DRQ&oe=6B38CB16",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/584404437_834698646134722_7638023834724457838_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RvHSjZR-llcQ7kNvwE7jDq4&_nc_oc=Adoq91BB4U3nQuq2gqFdaxpxzFJBNj9-BNL7UsugLo8_zlIrbSGkUOp-eLF-FYYrqlA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_tpa=Q5bMBQJysvNiUO-2XNF-31nhzEpyt9FJt55gUKoKTa_YW3W-FO9PApOEevQM6tr6cT1wMvNWLJEPXJ9QVg&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQZzkL4yN8BSRN0EcNDyIj-8mkgJObm0iLiUzuflwGSq1Q&oe=6B38CB16",
      "posted": "2025-12-08T09:43:29+0000",
      "caption": "韓國明洞奧緹娜皮膚科招募體驗團啦🎉\n12/22開幕🔥歡迎大家踴躍報名🥹\n\n只要您符合以下資格都歡迎來報名!!\n1️⃣ 公開的IG帳號\n2️⃣ 可以幫我們分享reel\n3️⃣ 想要體驗韓國醫美的每個人\n\n直接掃描文中QR CODE或是點擊主頁的連結\n填寫完Google表單之後就算報名成功啦✨\n負責人審核後會一一聯繫，再麻",
      "likes": 1,
@@ -1152,13 +1400,17 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17993371619898188",
      "type": "사진",
      "url": "https://www.instagram.com/p/DR_3GKQEYSV/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/591156359_17850079494606259_5672256384721586581_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QVrjtFsm3_UQ7kNvwH6DJbP&_nc_oc=Adq0rnRae2VphcxBKxg1KN6Fu6pjMnK28WdlswgkL0BZjY9GWkdB9z0aG6b-dUBiUiQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaZQy_amPrECVJ5L8Pwc1ArEvjuKc4kitsm1wxcVNo8UA&oe=6B38CD2D",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/591156359_17850079494606259_5672256384721586581_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QVrjtFsm3_UQ7kNvwFnHdtE&_nc_oc=Adr25p8BsUXZmibbjJYka6R5-_XfcIXk3ovKvliXRNMRa1YW_JVjiRigivkJ3C1qmXQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbNswRU3zX8SSk4dHzmlNuSbbw7Oyf2Gqd-ZaEOskdK9A&oe=6B38CD2D",
      "posted": "2025-12-08T09:41:59+0000",
      "caption": "韓國明洞奧緹娜皮膚科招募體驗團啦🎉\n12/22開幕🔥歡迎大家踴躍報名🥹\n\n只要您符合以下資格都歡迎來報名!!\n1️⃣ 公開的IG帳號\n2️⃣ 可以幫我們分享reel\n3️⃣ 想要體驗韓國醫美的每個人\n\n直接掃描文中QR CODE或是點擊主頁的連結\n填寫完Google表單之後就算報名成功啦✨\n負責人審核後會一一聯繫，再麻",
      "likes": 8,
@@ -1168,7 +1420,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18045206027462053",
@@ -1184,7 +1440,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18117065587487020",
@@ -1200,13 +1460,17 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18116447500555984",
      "type": "사진",
      "url": "https://www.instagram.com/p/DQvjsZeEeJm/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/573701876_17844827034606259_5993688680035901647_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=euGHP5J3bagQ7kNvwEKortS&_nc_oc=Ado-hFhxEHIHMOYVabUR6eVPOgahIn2DA3P3R7CHnoPFkyqXjnUvlSyoXBbvdZR12B4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Sffk3SHSYXtE66Im0rnXGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYCg4zVBi00RSeJ7UZlZsIuV2RKbu45aecsUssHMniF8g&oe=6B38D27C",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/573701876_17844827034606259_5993688680035901647_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=euGHP5J3bagQ7kNvwEuMP_X&_nc_oc=AdpWklTpeXSAc3a74Ba9gkJ1uX-4Apva-TIkV1FEgLHjGg1Pd7mf-LlwTl3ZLsuW6Uk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Q8tiWAV0VeHqI1sTTNwJog&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZWBYVZzEm4qIMjt2htWDxBe4kXwuRefjftOfY9_QnE3w&oe=6B38D27C",
      "posted": "2025-11-07T05:13:12+0000",
      "caption": "💕韓國明洞奧緹娜皮膚科Otena💕\n🎉 2025/12/22 GRAND OPEN\n\n📍 韓國首爾市中區南大門路90號 17樓\n\n👞 地鐵2號線乙支路入口站6號出口，步行1分鐘\n🏢 位於樂天百貨總店對面的 MUSINSA 大樓 17樓",
      "likes": 0,
@@ -1216,7 +1480,11 @@ window.ACCOUNTS = {
      "shares": null,
      "saved": null,
      "interactions": null,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -1227,7 +1495,7 @@ window.ACCOUNTS = {
     },
     {
      "date": "2026-12-29",
-     "followers": 6992,
+     "followers": 6993,
      "media": 335
     }
    ],
@@ -1242,7 +1510,7 @@ window.ACCOUNTS = {
    "name": "แพรว Praew｜ไดอารี่บิวตี้โซล",
    "bio": "กรุงเทพฯ ✈︎ โซล 🇰🇷\nลูกคุณหนูสายฮา บินไปโซลทุกเดือน 🎀\nสวยได้แค่ 3 วิ ที่เหลือคือตัวจริง 555\n🤖 ครีเอเตอร์ AI｜ร่วมกับ OTENA เมียงดง",
    "website": "https://lin.ee/UJ1UcDp",
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958778924_17878696077693220_2822650082580261061_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Z9wlIASVV8MQ7kNvwGDC7bz&_nc_oc=AdqEfr4HpVlv-l4NepAZ2OFq2qlRjOSkjp1Vsog2GBq8fGJvycsbnU4XcyRGMRT5Vmg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZOYD9EmEQFN6qELC2mKQTY_t567MH-pK0g4MKEAdokBA&oe=6B38E55E",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958778924_17878696077693220_2822650082580261061_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Z9wlIASVV8MQ7kNvwFYxOLy&_nc_oc=AdqcqD_1DRPm3yNh9HUKtbVXG0g_U_C5IZgwUy-Y7aTDQkXri4J9PxQuBfsM8x1F9NQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQavlyfQuwyZ6x4WHG08IwfzB8MvtAVS00X4GYRnVfhjjA&oe=6B38E55E",
    "followers": 1,
    "follows": 0,
    "media_count": 0,
@@ -1267,7 +1535,7 @@ window.ACCOUNTS = {
    "name": "Tessa Whitlock | Seoul Beauty Diary",
    "bio": "NYC ✈︎ Seoul 🇰🇷\nRaised on the Upper East Side, lost in Myeongdong 🎀\nPoised for exactly 3 seconds\n🤖 AI creator | with OTENA Clinic Seoul",
    "website": "https://wa.me/821089269874",
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/960467721_17932596639265632_4853665863785696512_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=IpvvR6krJxQQ7kNvwHjLiio&_nc_oc=AdrScbPIVX2YAo4NTTQ1JptX61BjqP1m1TLwS_9qdLBJ6Y1CQFu7hkTSOUC1HF8FSxk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZ2ZPuOdXQhdvjBqtxHdi2luWGzaSCRH3rezoDo42CdtA&oe=6B38E161",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/960467721_17932596639265632_4853665863785696512_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=IpvvR6krJxQQ7kNvwGq-pxp&_nc_oc=Adrd4NVUG8cSgK_J7iUwaDt2g-wdpgFJ8f-2AJ4MvAFjzTkJHFxXjjG9TaLlC548NlE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQZPerMdwefMJgpiO3kSfo19iB3j8K66ahSbEWEoMQDOHA&oe=6B38E161",
    "followers": 0,
    "follows": 0,
    "media_count": 1,
@@ -1277,17 +1545,21 @@ window.ACCOUNTS = {
      "id": "17995843047120463",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/Dhg1IhbhnAm/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958273914_17932770744265632_2413306606036246195_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=LBKBjeLKZE0Q7kNvwEsy9mD&_nc_oc=Adr-H68YyccGmxlHbEYLBapTA27ugi8o_QPVmdWRlZ_W9dzZpp-MzHMaZAie88jtvXI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=eURpjtwLkw0ayyqqpkSPBg&_nc_tpa=Q5bMBQJpZAhMShj-A23dSamGih5kn-B3pbg5ca9DL8Au90g2vyoTsPF6nkXRp_50rY6imFa90OmD8JSNyw&_nc_ct=FQQlBhUILDwVChUMAAAA&oh=00_AQZwuFY_p2FCH0QajlcNVmTO61bbMlLd6sfAAOUx6_ilJA&oe=6B38CB16",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958273914_17932770744265632_2413306606036246195_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LBKBjeLKZE0Q7kNvwEoUKXv&_nc_oc=AdrhFSvZNbY_rKANafISzufk5939bsLiYOwaY96MU23P-jhm9Yodt7wJV9AdpoqXvQc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=W3l6y634vy8eFRaYfB2kIA&_nc_tpa=Q5bMBQJvEYdtL1d54PmRIH6jnR3XDLKyRus9nmXKUxdcn9Xvvtg7V2ACp-zZCOITWs0KGEirHYrev1L4Zg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQaW9klihbMA1oD2TlzTZaXqZ7Q-_EMP37Rr22awq1N37Q&oe=6B38CB16",
      "posted": "2026-12-29T00:51:06+0000",
      "caption": "same girl, i promise 😭 which one are you today?\n#makeuptransition #loveme #grwm",
-     "likes": 0,
+     "likes": 1,
      "comments": 0,
      "views": 0,
      "reach": 0,
      "shares": 0,
-     "saved": 0,
-     "interactions": 0,
-     "avg_watch_ms": 3401
+     "saved": 1,
+     "interactions": 3,
+     "avg_watch_ms": 3401,
+     "skip_rate": 0,
+     "total_watch_ms": 3401,
+     "reposts": 1,
+     "follows": null
     }
    ],
    "history": [
@@ -1309,7 +1581,7 @@ window.ACCOUNTS = {
    "name": "【公式】セニアクリニック (XENIA CLINIC) | 韓国美容クリニック",
    "bio": "美しさを追求するセニアクリニック(韓国・江南)\nご予約・お問い合わせは下のリンクから⇩",
    "website": "https://link.inpock.co.kr/xeniaclinic_jp",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/681983311_18019677260831592_731849976167726555_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=CUZ2ZTm7drUQ7kNvwGraIEH&_nc_oc=AdpA-e1MBBK3Mq6iFfFyX0HtVNgsvt1aTZC6Qit1NRiIMICaKVXyBph4NZwNaKVZE3Y&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZ4evyonCr0M_BgWPrMydnbZhTcsA5jt6ok7GIJNu0PFg&oe=6B38CBCC",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/681983311_18019677260831592_731849976167726555_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=CUZ2ZTm7drUQ7kNvwF0BnnB&_nc_oc=AdoCt_8qj4os4DWMz55urRM-5rI-HDG8nUtl1MJ82pvxRScAImUGYLSEuRZIC7C81lE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQZJxxjmjlAegyFt4L9arJ3KkBi2UgWnTIFsh7-vUaRIkw&oe=6B38CBCC",
    "followers": 76804,
    "follows": 27,
    "media_count": 6195,
@@ -1319,7 +1591,7 @@ window.ACCOUNTS = {
      "id": "18123153682912409",
      "type": "사진",
      "url": "https://www.instagram.com/p/Dd0ML9pE8Ql/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/825270077_18040612355831592_8229019509408775256_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tTLHh0AQk_gQ7kNvwEXavBM&_nc_oc=AdqzSBmiLlhGj85u2Vfy9NDaigz6ulJfU6kU44WduEYBNBvlQGNPrNcyxNj_A3WVhbo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZDQ6VYWlajQIQ62MB3_KkkQohAlycHGek9QmqLCyIlxg&oe=6B38D62A",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/825270077_18040612355831592_8229019509408775256_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tTLHh0AQk_gQ7kNvwHtrLl8&_nc_oc=AdrrBogpcHPekIsZc-gYsosNMuwHCT_iWogMocQuL6w7kg_wg_lijaMVngKZeKSmR8E&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZxCuFEvTpOwDpimJBFhIom-dXM-SDUkQFLvlpJC5nA9A&oe=6B38D62A",
      "posted": "2026-09-28T03:12:07+0000",
      "caption": "【10月の短縮診療のお知らせ】\n\nこんにちは！セニアクリニックです🐰🩵\n\n10月の短縮診療についてお知らせいたします。\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです\n\n▶ 短縮診療日\n10月 3日(土) \n10月 5日(月)\n10月 9日(金)\n\n⏰ 診療時間\n10:00 - 19:",
      "likes": 23,
@@ -1329,13 +1601,17 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 37,
      "interactions": 73,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18125808379836886",
      "type": "사진",
      "url": "https://www.instagram.com/p/DdDvzGjE5M3/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/799590737_18038057141831592_7948238130130148268_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rsGA8MHUIvMQ7kNvwFtK-r8&_nc_oc=AdrgXXvEnoeNnl6_goLZ0p0dAHvtSpLZgB6PX_tP7VEZG23w0d8sk6IvjrkKoh6Vi0s&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY1dSjdX0f6Xfsqi1mGULDjhD6LFesOsljDcnaHYZVwaA&oe=6B38E210",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/799590737_18038057141831592_7948238130130148268_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rsGA8MHUIvMQ7kNvwGEsKd_&_nc_oc=AdoJpyodK3rOzeKIGPTIeZnws8xzZOBGhaysJXY8-njUBtxq5r7Ac9gnL1PjvpNXXqU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbNlmAfau-voAFT7mml9PXWFzTnMZvTdjLsQncmpCakpw&oe=6B38E210",
      "posted": "2026-09-09T07:40:31+0000",
      "caption": "【9月の短縮診療および休診日のお知らせ】\n\nこんにちは！セニアクリニックです✨\n肌寒い日が続いておりますので、お体に気をつけてお過ごしくださいませ♪(^∇^*)\n9月の短縮診療および休診日についてお知らせいたします。\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです\n\n▶ 短縮診療日\n9",
      "likes": 3,
@@ -1345,13 +1621,17 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 10,
      "interactions": 18,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18171616465432331",
      "type": "사진",
      "url": "https://www.instagram.com/p/DbkA38Ik3SO/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/763374420_18032884505831592_3120904986375507491_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0pwdkWPfBaUQ7kNvwEBOwOK&_nc_oc=Adpr45xY5nNOOoCuxS9jTTzXkIWO8fuBp0o4ROEl5pbHLkT219ypG0g7wrjHD0eCQ7w&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb2_-lbx5Mx2h6GhNSwZZFc_1MOE6dhoQsaHI82oM40Tg&oe=6B38EBB6",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/763374420_18032884505831592_3120904986375507491_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0pwdkWPfBaUQ7kNvwHpym6g&_nc_oc=Adr7JTVf5zO-smjlph25OlghyzsHaiR0SF-4R5oG8S6QTOnpmTuwei5ZXEn5SNCD55M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQavrZA4Z7Yk5PNsgLcLKe72N0ZsPMPJf7ZdHPzcfLCUWA&oe=6B38EBB6",
      "posted": "2026-08-03T03:22:38+0000",
      "caption": "【8月の短縮診療のご案内】\n\nこんにちは！セニアクリニックです✨\n8月の短縮診療についてお知らせいたします\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです\n\n▶ 短縮診療日\n8月15日(土) / 8月17日(月)\n\n⏰ 診療時間\n10:00 - 19:00（最終受付 17:30）\n\n短",
      "likes": 16,
@@ -1361,13 +1641,17 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 26,
      "interactions": 44,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18113933195504673",
      "type": "사진",
      "url": "https://www.instagram.com/p/DaKd6_ak2h_/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/731014285_18027912110831592_2016427354660644395_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=L9h99urppbUQ7kNvwEptDof&_nc_oc=AdrvoICERDLuOZp9lT62VXCxvM8oOV7TXwvOl5VqtMHJtkL_21Jk6Gf5ONmL48d93lY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbWf_OK-XmBhQT0c7NFDhyCgSPDzBdWCQB35JTfpRnw5w&oe=6B38C98B",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/731014285_18027912110831592_2016427354660644395_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=L9h99urppbUQ7kNvwHhKel5&_nc_oc=AdqKvwF9g9BqjTcFB5Q33o3-CktmlqOKq3qQydPVkWs_XZCgs10JNioSYOhmvRb9BrM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaqjrWiDUg85dDhdiVw6Ru5wpDu4yNycSyC8yjldxC-bQ&oe=6B38C98B",
      "posted": "2026-06-29T08:44:48+0000",
      "caption": "【7月の短縮診療のご案内】\n\nこんにちは！セニアクリニックです✨\n7月の短縮診療についてお知らせいたします\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです\n\n🗓 短縮診療日\n7月17日(金)\n\n⏰ 診療時間\n10:00 - 19:00（最終受付 17:30）\n\n短縮診療日はご予約が混み",
      "likes": 18,
@@ -1377,13 +1661,17 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 27,
      "interactions": 56,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17978336648862823",
      "type": "사진",
      "url": "https://www.instagram.com/p/DY6xjKKz1b7/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/710245562_18023579138831592_5957784949197221377_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TjvVQhhPtc8Q7kNvwHcHeke&_nc_oc=AdrpkMu_QX1cq6Nx2cISnRhIucfMfFA0QtsP8UFTrwiwldZsrID34AfHi7p2Cwfuz2s&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbACJlZta8dBq8kJz_l0ZyHJptwdupHwAE5gyLaavCYlg&oe=6B38F00D",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/710245562_18023579138831592_5957784949197221377_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TjvVQhhPtc8Q7kNvwGnhus4&_nc_oc=AdqEiFG-c4uofqBHtLJ5LggB6OlBu96OmaC3E5VlUFWhFJaro7CbtkTid2A-Y_rFTRk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZgpEbfBU-D4mYCuCPwPshj1CNKVFZnKWgjIaV7geQ7rw&oe=6B38F00D",
      "posted": "2026-05-29T09:57:07+0000",
      "caption": "【6月の短縮診療のご案内】\n\nこんにちは！セニアクリニックです✨\n6月の短縮診療についてお知らせいたします\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです\n\n🗓 短縮診療日\n6月3日(水)\n\n⏰ 診療時間\n10:00 - 19:00（最終受付 17:30）\n\n短縮診療日はご予約が混み合",
      "likes": 11,
@@ -1393,7 +1681,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 15,
      "interactions": 29,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18073919804315221",
@@ -1409,13 +1701,17 @@ window.ACCOUNTS = {
      "shares": 21,
      "saved": 145,
      "interactions": 241,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18080727689398893",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXtVeGQE0Jg/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/681667051_18019580105831592_8285378385890249153_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w8jGhCQhWCoQ7kNvwFZjApg&_nc_oc=AdoZ_2_L9XOnhDev6I2qnjDDx6GPJS0Zm6TyqpUfb6wqhdRgaYZLaGpYjxTtW5KXPes&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQass8XjR7P5fRG6HxHK1JsJYr95IoY4jogDTwP5yuVShw&oe=6B38F3A2",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/681667051_18019580105831592_8285378385890249153_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w8jGhCQhWCoQ7kNvwEOU1iY&_nc_oc=AdrODgnqvNHtgBHL2VgmK_TCmKas8GIqX--9OHzIDIPe_kXppTEtga-onZbJGAjZoVM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZZb1pwuOvM5YGSstj6NnRjoC4fYAzbsOYlf0NS3Gq-ow&oe=6B38F3A2",
      "posted": "2026-04-29T08:10:14+0000",
      "caption": "【5月の短縮診療のご案内】\nいつもお世話になっております\nセニアクリニックです✨\n\n5月の祝日に伴う診療時間の変更についてお知らせいたします📢\n\nご予約やご来院を検討されている方は、\n下記の日程をご確認いただけますと幸いです🙇‍♀️\n\n🗓 短縮診療日\n5月1日(金)\n5月5(火)\n5月25(月)\n\n⏰ 診療時間\n10:",
      "likes": 22,
@@ -1425,7 +1721,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 24,
      "interactions": 52,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18104876449745233",
@@ -1441,7 +1741,11 @@ window.ACCOUNTS = {
      "shares": 22,
      "saved": 160,
      "interactions": 299,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18070375160284679",
@@ -1457,13 +1761,17 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 145,
      "interactions": 257,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18255730168292947",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVPyIsFk3jN/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/642652714_18011844947831592_7285760789302976205_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sawt73C9VPMQ7kNvwFaVt0a&_nc_oc=AdpjQLzLbTyzQ_fz4Ky8vwi_sus2NqYNIqhmM5891AO8vQeGGkV5cY4CrW8RZptBJj4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb8i-3CuUAwM3qvRc8hlANkUC_Oo6TbLqjNz196cDwD_Q&oe=6B38BE37",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/642652714_18011844947831592_7285760789302976205_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sawt73C9VPMQ7kNvwFQBU1A&_nc_oc=AdrBKna1vfwad_h-7XuyzF4z7FdS8PV5T9zaqTZt9GkZ61GEQCIXeRPmzcBEMMlYdGM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYFtwoicPcm3weK11Y9SvFaa0fhRCkv_BKZB3FBhrkdxQ&oe=6B38F677",
      "posted": "2026-02-27T03:40:43+0000",
      "caption": "📢 3月2日(月) 短縮診療のお知らせ\n\n3月2日(月)は祝日のため、診療時間を以下の通り短縮させていただきます🙇‍♀️\nご予約の際は、お間違えのないようご確認をお願いいたします😊\n\n📅 2026年 3月 2日(月)\n⏰ 診療時間：10:00 - 19:00\n⚠️ 最終受付：17:30",
      "likes": 11,
@@ -1473,7 +1781,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 17,
      "interactions": 36,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18089198453273412",
@@ -1489,7 +1801,11 @@ window.ACCOUNTS = {
      "shares": 13,
      "saved": 131,
      "interactions": 242,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18361367518163332",
@@ -1505,13 +1821,17 @@ window.ACCOUNTS = {
      "shares": 23,
      "saved": 148,
      "interactions": 253,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17944118853097789",
      "type": "사진",
      "url": "https://www.instagram.com/p/DT2CKrIE5_s/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/621158178_18008084615831592_9103496964769737258_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qPwTLcy-CokQ7kNvwEy-gXb&_nc_oc=AdrX_2cwDO8w5OYam20NvM-bnMlVoSA-Yre84RMeMo4SzGS1lZQBXvyODop3o_U4LfU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQayCwhf8F5tuVef9fUKog-B8Rnip4hoyD61OyjsTKaPMg&oe=6B38F18F",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/621158178_18008084615831592_9103496964769737258_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qPwTLcy-CokQ7kNvwHvpv50&_nc_oc=AdoE791t0pr67DoFdZuzPoW4g7roaq-jSZrtvmaSqE-PgfF_GCyl9OqPucGf_Ku34mI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYh7wmIGyFftglkOnJPCZmNTLvvIqW7vG00HXRThZbiJQ&oe=6B38F18F",
      "posted": "2026-01-23T07:09:06+0000",
      "caption": "🐴旧正月期間の診療スケジュールのお知らせ🔥\nいつもセニアクリニックをご愛顧いただき、\n誠にありがとうございます✨\n\n韓国の旧正月期間中の診療日程について\nご案内いたします。 \nご来院およびご予約の際は、下記スケジュールを\nご確認くださいませ🙇‍♀️\n\n🗓 2月16日(月) ～ 2月18日(水)の日程\n2月16日(月)：",
      "likes": 26,
@@ -1521,7 +1841,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 11,
      "interactions": 40,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17908221792301781",
@@ -1537,7 +1861,11 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 43,
      "interactions": 113,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18102205588699133",
@@ -1553,13 +1881,17 @@ window.ACCOUNTS = {
      "shares": 17,
      "saved": 130,
      "interactions": 238,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18155399755418883",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSJbcimgYo6/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/595526807_840838452170810_2067992909156305205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iuekYhHzwtwQ7kNvwHBpdjP&_nc_oc=AdoQQNCFYl_4Ofks-QLohN6wUQEuB4aZ7EebGOAM8fNovYD3WE935X1VTWCcRscVpT8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQacO9UJpZdowUqbQhExQuEWHIYX_mY2GkHKrfgiDBfDEw&oe=6B38E78C",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/595526807_840838452170810_2067992909156305205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iuekYhHzwtwQ7kNvwG9tFH5&_nc_oc=AdoARQEhpG3LeuRZAtM1LxFvynB6ol0NoGsoX_nPWwUX7vvHhNJWH9bb88z0bN1qm8U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZapDUZfPKVan1cDDsWrc8PBtv6cVAkXdNmJmfwzJsprQ&oe=6B38E78C",
      "posted": "2025-12-12T02:52:47+0000",
      "caption": "【TAX FREEサービス終了のお知らせ】\n\nいつもXENIA clinicをご愛顧いただき、\n誠にありがとうございます✨\n\nこの度、提供しておりましたTAX FREEサービスを、\n終了させていただくことになりました🥲\n\nご不便をおかけいたしますが、何卒ご理解、\nご了承いただけますようお願い申し上げます🙇‍♀️\n\n【最",
      "likes": 55,
@@ -1569,7 +1901,11 @@ window.ACCOUNTS = {
      "shares": 7,
      "saved": 9,
      "interactions": 71,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18331966969240999",
@@ -1585,13 +1921,17 @@ window.ACCOUNTS = {
      "shares": 28,
      "saved": 141,
      "interactions": 273,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17916452061216834",
      "type": "사진",
      "url": "https://www.instagram.com/p/DRiprxck8rI/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/586649679_18002073566831592_6702536283416978840_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wwghWItGhBAQ7kNvwFMXO3R&_nc_oc=AdofIDNvQh3emjp1zJHQuHY_CBY-eTdkZUk1-wQCtLq3-LR9-Sq9TDT1MmOI_ZmFAYM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaXuc1Zu_G5yS03TjAu6J6Id-z2LlRt7jAUIh3CqjybTA&oe=6B38CF8F",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/586649679_18002073566831592_6702536283416978840_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wwghWItGhBAQ7kNvwGgDLqr&_nc_oc=AdrRMkfD8VdtzQy0G_-RbYLB3OJBmU_ApwFodjin0FiHf6A7aDQ_izpCuZTZWkqjpig&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb-lCkA9aF4fQxRK0u6obJOxxTTZwzj74iwCunzvy8TAw&oe=6B38CF8F",
      "posted": "2025-11-27T01:26:49+0000",
      "caption": "🎄年末年始の診療時間に関するお知らせ🎍\n\nいつもセニアクリニックをご利用いただき、\n誠にありがとうございます🥰\n誠に恐れ入りますが、12月25日(クリスマス)および1月1日(元日)は、診療時間を短縮させていただきます\nご来院を予定されている方は、以下の時間をご確認ください✍️\n\n📅 対象日\n12月25日（水）：クリスマ",
      "likes": 21,
@@ -1601,13 +1941,17 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 7,
      "interactions": 38,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18062629967407116",
      "type": "사진",
      "url": "https://www.instagram.com/p/DQ8pnd_gcfQ/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/581932376_818537394400916_6036947731434227484_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=I1PlmmSMT8AQ7kNvwE5Qki9&_nc_oc=Adr-yBvpFD-IRS5DhNjcZkiyHVQ-zopl_Uk1pFDLVLyFNI3ol5Tk1cFQ7eZMHSv5C1A&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYi0XCbZM7sj_yGagb957ThzmnhmeVrj8P_QizlbbO4ig&oe=6B38F52C",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/581932376_818537394400916_6036947731434227484_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=I1PlmmSMT8AQ7kNvwED2YEL&_nc_oc=Adr3FAKAgwuwklnFabCsqfNuJcV_ethiH9ZT7UzsGTWhPUBuOq6mPTD3cLrsvsK8-6Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZNLYJd2BVWsuStQvycvrG8pcuYPbNWzFisumPo0YQJgA&oe=6B38F52C",
      "posted": "2025-11-12T07:15:06+0000",
      "caption": "🌟 診療時間変更のお知らせ ⏰\n\nいつもセニアクリニックをご愛顧いただき、\n誠にありがとうございます😊\n\n2025年11月9日より、セニアクリニックの診療時間を変更させていただきます✍️\n\nご来院の際は、ご確認のほどよろしくお願いいたします🥰\n\nより良い医療サービスをご提供できるよう、\nスタッフ一同、最善を尽くしてまい",
      "likes": 51,
@@ -1617,7 +1961,11 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 36,
      "interactions": 92,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18296692093253895",
@@ -1633,7 +1981,11 @@ window.ACCOUNTS = {
      "shares": 35,
      "saved": 258,
      "interactions": 479,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18054489488218062",
@@ -1649,13 +2001,17 @@ window.ACCOUNTS = {
      "shares": 39,
      "saved": 272,
      "interactions": 465,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18085548589850676",
      "type": "사진",
      "url": "https://www.instagram.com/p/DOaBptPAZD1/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/545892771_764949006426422_8811560471649533620_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Avni3JoC7ykQ7kNvwHR0z-U&_nc_oc=Adp-ohZw7ec7U-eDpe_S6N78ataE_Pi1e72rUo4YcPbKKJpTtuBPvXZeMMTmB4m4JqQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=YN6jVhP3vCYxT4ZSmxPwfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYgnmQ8uSBrBd_hqd8edEXVHVdfIMKz-HkHnUuYaXcZFg&oe=6B38CE3B",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/545892771_764949006426422_8811560471649533620_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Avni3JoC7ykQ7kNvwHSxDw3&_nc_oc=AdoIL-wckQGmH7wJSRMn7T39HZp7NRYSKQiylmsKWm8sSt6QSkyvGe_tavTY-aBnaMg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hJAemhqPHM6mxxVbcDeQNA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbqiKW96CvKmMhrm-eon4SCpUJk36m47h786bR3_lZYVg&oe=6B38CE3B",
      "posted": "2025-09-10T03:28:54+0000",
      "caption": "お世話になっております\nセニアクリニックです🌟\n\n📢 10月のお知らせ\n10月6日(火)は韓国の旧盆「チュソク」のため、終日休診とさせていただきます🙇‍♀️\n\nまた、下記日程は特別診療時間となりますので、\n予めご確認の上、ご来院いただけますようお願い申し上げます❣️\n\n🗓️ 特別診療時間\n10月3日(金)、7日(水)、",
      "likes": 52,
@@ -1665,7 +2021,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 49,
      "interactions": 101,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18113374270463139",
@@ -1681,7 +2041,11 @@ window.ACCOUNTS = {
      "shares": 28,
      "saved": 207,
      "interactions": 389,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17978449322863532",
@@ -1697,7 +2061,11 @@ window.ACCOUNTS = {
      "shares": 15,
      "saved": 132,
      "interactions": 354,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18038285564384046",
@@ -1713,7 +2081,11 @@ window.ACCOUNTS = {
      "shares": 9,
      "saved": 308,
      "interactions": 463,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18133178305427141",
@@ -1729,7 +2101,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 179,
      "interactions": 313,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18063973394155837",
@@ -1745,7 +2121,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 282,
      "interactions": 495,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18294905440217468",
@@ -1761,7 +2141,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 17,
      "interactions": 47,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18058160125942974",
@@ -1777,7 +2161,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 112,
      "interactions": 204,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18041632862215375",
@@ -1793,7 +2181,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 159,
      "interactions": 316,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -1815,7 +2207,7 @@ window.ACCOUNTS = {
    "name": "セニアクリニック 新宿院",
    "bio": "美しさを追求するセニアクリニック新宿院\n⏰営業時間：Mon-Sun 10:00~19:00\nご予約・お問い合わせは下のリンクから⇩",
    "website": "https://link.inpock.co.kr/xenia.shinjyuku",
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/673195094_17878544496560910_3069686445849925292_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=pp2_MaZdr1QQ7kNvwGDlqB6&_nc_oc=AdpJcQoxUdqNS8arF7kxorwSCzmpEmGUcTiHZXoSvLU1LM-fGnFkScJJa085_spgi2U&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZpQr5trCawNUDOktKk4AGkDo3cLWFLrtf5687mtMOQJg&oe=6B38C9DE",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/673195094_17878544496560910_3069686445849925292_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=pp2_MaZdr1QQ7kNvwEa8SiI&_nc_oc=AdpyRTspaEnUbKZnkbMRQDHoDiEmgP73JA836FAhuxsw9hq7vvhLKQDWzSIhDNVMCMc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQa09DIhBA5zPOpN9rDw5Fs2oKLZRsHiFUiyxpi5rH59kQ&oe=6B38C9DE",
    "followers": 10450,
    "follows": 4,
    "media_count": 375,
@@ -1831,17 +2223,21 @@ window.ACCOUNTS = {
      "likes": 31,
      "comments": 1,
      "views": 18001,
-     "reach": 5250,
+     "reach": 5252,
      "shares": 1,
      "saved": 21,
      "interactions": 54,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18146890699611125",
      "type": "사진",
      "url": "https://www.instagram.com/p/Dgb82XRgazt/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/934142861_17916938949560910_1911292528617197356_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5xumYg0fN4oQ7kNvwFrnHc_&_nc_oc=AdpCNWHw3-gzhk2avCv1l44CntaLIsrqHSf5aL3zzO7m2A3QggEGdegHu2JTRJ-C41I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb4no0TVGfbqJ30wCJM2BZvEVwrz1pjoEcVv-f_K2fK_g&oe=6B38DACD",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/934142861_17916938949560910_1911292528617197356_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5xumYg0fN4oQ7kNvwGXMIXe&_nc_oc=AdpeHcyZa96PS7e7VegqpyuuLTJgf-Kn7euBd0l-A-CeEnWpVvFfBncmMfDtqA0EWCM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZKqcf8J5RJjexmGsayPwKnhpN5gkXdxa5yh-CkZGuGoA&oe=6B38DACD",
      "posted": "2026-12-02T06:50:31+0000",
      "caption": "セニアクリニックってまだまだ知られていない気がする…？🥺\n\n韓国のセニアクリニックが新宿にもあることをご存じでしょうか……？🤔\n\n先月よりさらにボトックスの価格をお安くご案内中です🔥🔥\n\n・しわボトックス\n￥990(税込)~\n・エラボトックス\n￥1,990(税込)~\n・スキンボトックス\n￥2,900(税込)~\n\n恐らく",
      "likes": 21,
@@ -1851,45 +2247,57 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 23,
      "interactions": 47,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18092427623263354",
      "type": "사진",
      "url": "https://www.instagram.com/p/DgMmkJGAXh-/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/930827961_17915953734560910_855129947882875591_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kcEIrSPoLekQ7kNvwH6E0zb&_nc_oc=Ado-fAVtaVgqmVpHpEo6uEkVWnFtENStQS_G7aEpDAyAfjTRDox0K2TE6ffQJAu3rOk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYgLRGy4bDWyUUGTJt7x8HPA87yYxDTF6-djTbQiskCqw&oe=6B38C924",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/930827961_17915953734560910_855129947882875591_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kcEIrSPoLekQ7kNvwHCnwJ7&_nc_oc=Adpms12gK5JSNW9vtltz1NUWlsI4oM9Od0XTskGxdNtYepuPsePtesJ5QMbC-4YEAEE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZQ6ejoWioEsMkXkyuFE1EuiBVr7-Hrp0fzCDY90Z5n3g&oe=6B38C924",
      "posted": "2026-11-26T07:47:11+0000",
      "caption": "【🎄朗報🎄】\n新宿のセニアクリニックです👩🏻‍⚕️🇰🇷\n\n好評につき、\n✨SNS限定✨\n平日初回価格のメニュー\nが今月も継続決定いたしました...！🎅🏻🦌\n\n・しわボトックス韓国製1部位\n￥990（税込）\n・エラボツリヌストキシン40U 韓国製\n￥1,990（税込）\n・スキンボトックス1cc 韓国製\n￥2,900（税込",
      "likes": 59,
      "comments": 2,
      "views": 33285,
-     "reach": 8787,
+     "reach": 8793,
      "shares": 9,
      "saved": 115,
      "interactions": 187,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17953809888057814",
      "type": "사진",
      "url": "https://www.instagram.com/p/DgJjcJTgR9K/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/921035502_17915794134560910_5895383535234960596_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MU4ahXRlf0oQ7kNvwF_L3bE&_nc_oc=AdpHDgow4NevEa9Nt2pCxlmXKQ3LCMrnlBWWizJNCGGZSAhnGy-96vTEZMx8dN7fanM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQafpi8EWdUxs6zILnaunuvhm_1A2ON3-nP7z7w_vku-gw&oe=6B38C2B9",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/921035502_17915794134560910_5895383535234960596_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MU4ahXRlf0oQ7kNvwGTFyiJ&_nc_oc=Adr2KMPi7QdBfOrNTiS9dm5EZEbmTB6u6gvv2wmx_2Ye_0oO6Njm5cUlc3r95_fv-7o&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaxw2q4Mh0Y53hsd-x4E0Bd6tJg_RluoN1-wSEgeM77hA&oe=6B38C2B9",
      "posted": "2026-11-25T03:24:23+0000",
      "caption": "【12月のイベントメニュー❄️】\n好評につきイベント価格が継続中‼️\n\nさらに……\n＼＼ウルセラ初回価格も継続中⭐／／\n💎ウルセラピープライム 100ショット\n　通常 ¥49,000 → 初回 ¥29,900\n\n現在直近の日程が埋まりやすくなっております！ご予約はお早めに💨\n\n━ ❄️おすすめの施術❄️ ━\n・スキンボ",
      "likes": 53,
      "comments": 0,
      "views": 31097,
-     "reach": 8799,
+     "reach": 8818,
      "shares": 12,
      "saved": 118,
      "interactions": 185,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17926447635224993",
      "type": "사진",
      "url": "https://www.instagram.com/p/DgHmqRmhwXE/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928358547_17915681268560910_3604392593238886193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lf1o9rh8d84Q7kNvwHG5AwD&_nc_oc=AdqvTkvgmhWqxkBBpUNu-xQFp-qN_KZxEYf55XwbxhpkpXD8Z7xurwPhJT1fM1T1gMk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZi63NQvQcqUmPaR3xJdwNvv9WYHln5xEZ1IKszwQDB_Q&oe=6B38C3CA",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/928358547_17915681268560910_3604392593238886193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lf1o9rh8d84Q7kNvwHV739q&_nc_oc=AdrmHt0OHUx0hbyn9rT2T5m4eICsDKcwE6R6zlzSGYOArcNoDt8pcnGpb3KTnSzraZ8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQasw29bVqDKc8UzZ5Iu9aKw_iq4QilUiO2eQX6XRYw9XA&oe=6B38C3CA",
      "posted": "2026-11-24T09:12:36+0000",
      "caption": "【ご報告】\n「全然痛くない」と好評な当院の減痛リジュランに、この度強力麻酔が導入され、さらに痛みを感じにくくなりました😭👏🏻👏🏻\n\nあの激痛リジュランがこんなに楽に受けられるなんて、正直都内トップクラスじゃないかなって思っています。🤔\n\nもちろん、引き続き水光注射の成分も入った当院オリジナルの減痛リジュランは、1度で水",
      "likes": 12,
@@ -1899,13 +2307,17 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 14,
      "interactions": 28,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18121220936022871",
      "type": "사진",
      "url": "https://www.instagram.com/p/Df6qHw4B-lc/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/916852032_17914994676560910_7141775452011851322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7N_1xJmoEaEQ7kNvwFV0uKc&_nc_oc=AdqgISzUVE__ZmwkCT5Rr7D5eTUncgfD5yzNDhVxW6oFyXBY0IU_tV93_fa_u9SXgEA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZL28Br6XbvQ3FINiQVwTx149nT6646AzMFNslqJ80Mdw&oe=6B38C457",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/916852032_17914994676560910_7141775452011851322_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7N_1xJmoEaEQ7kNvwEgvIQq&_nc_oc=Adq6BhkIPhckB7ZRSxpXder6x88QHfvC33790eXTKy5pvZ_a0yH17yahMQ8WbrAmNvc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb8Yjli_--gVkWSMnpKGIwEjJABzaJiWX_uwBcdrHdgMA&oe=6B38C457",
      "posted": "2026-11-19T08:32:20+0000",
      "caption": "もともと顎が小さくて顎が後退している方は、顎ヒアルの適応がめちゃくちゃありなので、1回で満足な変化を感じていただける場合が多いです👀‼️\n\n初回なら1回1万円もかからずにできるので、かなり神コスパです!!!!\n\nちなみに、顎ヒアルと顎ボトックスを組み合わせるのも、ヒアルでツルっと整った顎が、さらにシュっとっするのでおす",
      "likes": 7,
@@ -1915,13 +2327,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 6,
      "interactions": 13,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18071296157518912",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfycisiBMML/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/907329851_17914510164560910_2279663870174799339_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VVUSOlSD4O8Q7kNvwGnCfna&_nc_oc=AdrBxNBN9Jv388BzataCLv5hVZItrGh5lN3xYGzOAGMo0wkrFGwm3oZOQEPsaCWPAzk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbxa44KtP2UWtGU4Vy6a5A9bRBwVSAISrCZ12mskQqY6Q&oe=6B38BED0",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/907329851_17914510164560910_2279663870174799339_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VVUSOlSD4O8Q7kNvwEMItih&_nc_oc=Ado_DWOLUsf-Jq7cTehWN9jfwaFGfb69jn4cP5oy0SxyjFG3F-5dq95y1UtEcbqRjjs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQal6JxFUh0RvuDA6MTH-_e2atoGnS6DeQy03I4jcrBtuA&oe=6B38F710",
      "posted": "2026-11-16T04:00:23+0000",
      "caption": "・\n＼ ピコトーニング韓国現地価格🇰🇷でご案内中🫧 ／\n\n当院のピコトーニングは、初めての方も継続したい方も通いやすい価格でご用意しております✨\n\n【ピコトーニング料金】\n\n・平日限定初回　4,000円（税込）\n・1回　5,900円（税込）\n・5回コース　24,900円（税込）\n　1回あたり 4,980円（税込）\n・1",
      "likes": 28,
@@ -1931,13 +2347,17 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 42,
      "interactions": 72,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17908127832349545",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfrX73jh089/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/902081267_17914023225560910_5751965852499474659_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NlwWBTVkMVgQ7kNvwHpe4jb&_nc_oc=AdpwkEt25LYrtXOxubpAP1eaRFT4P7JW78ml1aEsxW1Gb5bWj5yZ2q0LoQLGxsNTFOo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQahJfcm6Sd0zx8XXDVC5QMyM-bJ9HaASsSILwM7nnoo0g&oe=6B38E37A",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/902081267_17914023225560910_5751965852499474659_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NlwWBTVkMVgQ7kNvwHYankh&_nc_oc=AdrIjfmeGbSBvDYjghC-VnOOYc-xftS6L1QpIHkIR-ElDQy_-8WCbuRUOlN3wDoOLgU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaGfPcdzHUpnyfPapGwlCTclir7iWjkG_dvT0WRugI0IQ&oe=6B38E37A",
      "posted": "2026-11-13T10:05:33+0000",
      "caption": "恐らくあまり知られていないのですが...\n先月より、さらにボトックスの価格を値下げいたしました🔥🔥\n\n当院のボトックス、都内最安値級の自信があります📢\n\n・しわボトックス\n￥990(税込)~\n・エラボトックス\n￥1,990(税込)~\n・スキンボトックス\n￥2,900(税込)~\n\n是非お早めのご来院お待ちしております💗\n",
      "likes": 31,
@@ -1947,7 +2367,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 26,
      "interactions": 59,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18121644491067411",
@@ -1963,13 +2387,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 22,
      "interactions": 35,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18474561085190139",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfT1eIGgbjL/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/886260694_17912498928560910_6172740811360289400_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=b44aryUfrzMQ7kNvwE7b3Sk&_nc_oc=AdqBRyZhYm8P2sqCkBmOpncdTDCxdLS6Ag533hrQJDBW_gLNApBOhpvfL5l3eX52kH4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbxpJgW1j3TayIoPFUuEy6xsydVG4DYHr1mErj1yiUA7g&oe=6B38DB8E",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/886260694_17912498928560910_6172740811360289400_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=b44aryUfrzMQ7kNvwFJPLlv&_nc_oc=Adqw1YcWtzYtl-DnBCONeAqFDDjQ8Xmhsm6Kd2P_2rMZflgTRu9f_RZK9xRuvpkAnwY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY5RaPK2LewO9nhNHYrgWDgERC8lhNOIhPSSqX-NH8OFQ&oe=6B38DB8E",
      "posted": "2026-11-04T06:40:43+0000",
      "caption": "【📢朗報📢】\n新宿のセニアクリニックです👩🏻‍⚕️🇰🇷\n\nSNS限定✨\n＼平日初回価格のメニュー／\n継続が決定しました😭😭‼️\n\n再来院の方も、当院ではじめて受けるメニューであれば適用になります🥰\n\nここだけの話、、🤫\nいつまで継続かわかりませんので…❤️‍🔥💦\n\n気になっているメニューがある方は、\nお早めのフォロー＆",
      "likes": 144,
@@ -1979,13 +2407,17 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 184,
      "interactions": 340,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18358283644221095",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfOt5NRge91/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/886881911_17912204850560910_7808712424558994862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iORV-M44BXQQ7kNvwG_gIcA&_nc_oc=AdpMJ-5fTIJ1tH1pGn3Gys5tTIw3UrvPzQ-Rc38H7tXYW6kuW6-2yLWB4bKBuVVu3IM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZfMclU6AVcBot5ufeRIbhDKCz98UuNN5FWIQZOvO9sRw&oe=6B38E4B6",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/886881911_17912204850560910_7808712424558994862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iORV-M44BXQQ7kNvwESW-V1&_nc_oc=AdpENmJYnfQV9JjTQ_rMVmcYNUpoctDhdK5EY3il0suHnS3peFre7b2uIulgbduUAwE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZYD5mDHuMw8qwXUVfjhd1wQ6RgycmrT8apUkYfsgL2_w&oe=6B38E4B6",
      "posted": "2026-11-02T06:58:18+0000",
      "caption": "【🚨お得な価格でご案内継続中🚨】\n\n＼ 大好評につき最大40％OFFの価格改定、今月も継続決定いたしました 😭📣／\n\nそして……\n＼＼ 大人気の新メニューも登場🎉 ／／\n✨ウルセラピープライム 100ショット\n初回 ¥29,900（税込）\n\nもちろん……\n 赤字覚悟の平日限定価格も継続中...！❤️‍🔥💦\n\n再診の方も",
      "likes": 71,
@@ -1995,7 +2427,11 @@ window.ACCOUNTS = {
      "shares": 9,
      "saved": 98,
      "interactions": 181,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18113022775814784",
@@ -2011,13 +2447,17 @@ window.ACCOUNTS = {
      "shares": 6,
      "saved": 36,
      "interactions": 77,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18118860761299519",
      "type": "사진",
      "url": "https://www.instagram.com/p/DcxM_GdgaNU/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791996286_17901842988560910_3832116562354209412_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Bi714VSbTAQQ7kNvwHPEutZ&_nc_oc=Adr9U1YkptVD4ZuhEyfniAGJqZ8FKmF6B65B3XuBmWCBuIA8AyGfLj42t8h79rdjuEA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYFQOT7souAVg2zEleUkOGl6iaFGRQvUrIESwBmmFd5CQ&oe=6B38E768",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791996286_17901842988560910_3832116562354209412_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Bi714VSbTAQQ7kNvwEh1eAU&_nc_oc=AdrmUpVi_yDcrLtb1WrjSxFBu1FFGnZvLBzFxC8WTRZKcQHZ_inrBvIIVkGgyqhKEGE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbs-PwLV6LcS3LHN1WVXuklYMbLVaGMQYhgprUcF-YI1Q&oe=6B38E768",
      "posted": "2026-09-02T02:49:59+0000",
      "caption": "【⚠️緊急告知⚠️】\n＼大幅価格改定のお知らせ!!／\n\n本日より、通常価格を大幅に見直しました。\n2回目以降もこの価格です❤️‍🔥\n\n【ピコトーニング】\nこれまでの通常価格\n￥9,900(税込)\n⬇️\n新しい通常価格✨\n￥5,900(税込)\n\n✅初回価格￥5,300(税込)\n✅平日限定 初回価格 ￥4,000(税込)\n",
      "likes": 167,
@@ -2027,13 +2467,17 @@ window.ACCOUNTS = {
      "shares": 35,
      "saved": 346,
      "interactions": 559,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17882538999617335",
      "type": "사진",
      "url": "https://www.instagram.com/p/DcBDs5VAep0/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/768667841_17898710025560910_282429176350354310_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=X7efHJTX7KkQ7kNvwF7gIi_&_nc_oc=AdrB-S8pCcL40NVHaReSbVCqsSR8F3dxbH7BVWQI6ec8JHUkGk-9a8xL0IrR5CyX3ic&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYR6EVIhyrfBZGYxE6hE7wuKUNG64fG2S1VzAzSzVaNSQ&oe=6B38C3DA",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/768667841_17898710025560910_282429176350354310_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=X7efHJTX7KkQ7kNvwERoLUY&_nc_oc=AdpGIi26V6IcV2Vaxfw1JkQZF7BBmAEhJOkdmXE30F8OT2d1Gs-f3BndlfHGDkh2SII&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYP9V7MdYo_gQ81PXFLxskjqkgIxepfxmX-XRlQsnyTNQ&oe=6B38C3DA",
      "posted": "2026-08-14T10:05:19+0000",
      "caption": "痛みが不安でリジュランを迷っている方に朗報です💡\n\n痛みに配慮したXENIA独自の施術方法\n「減痛リジュラン」が登場しました🌿\n\n通常のリジュラン成分はそのまま、\n痛みを抑えることに特化した独自メニューです。\n\n痛みが理由で諦めてしまった方も、\nリジュランが初めての方も、\nぜひ検討していただきたいメニューです。\n\n水光",
      "likes": 27,
@@ -2043,7 +2487,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 13,
      "interactions": 41,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18106848050138438",
@@ -2059,7 +2507,11 @@ window.ACCOUNTS = {
      "shares": 6,
      "saved": 40,
      "interactions": 86,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17896566030589343",
@@ -2075,13 +2527,17 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 18,
      "interactions": 29,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17940949026068333",
      "type": "사진",
      "url": "https://www.instagram.com/p/DbSRrE7AfMV/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/755878692_17895476250560910_5064926092770010481_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=en-G4C9UrT0Q7kNvwHRD7hQ&_nc_oc=Adpos-LO3lfeuobJoTyBlJVi80KndkaY6QmNRG0famptJiPE7_lg0jwzGnpMTbT51aA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbVEI73FNk3YxUlo7PDg6hsDvQbSJJ_3V7fMt5lmAFXYg&oe=6B38E94C",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/755878692_17895476250560910_5064926092770010481_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=en-G4C9UrT0Q7kNvwHdmIP9&_nc_oc=Adq-zw9Q5Bl2L5c_zR8xkgAoQjXRIx4GPhBNq99rFPo-tlPbiqIQqqOGb434Qq03R6s&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZROCqhJ_rDJltnbj4MgO-6Lcq4-l6s8IQw6YSCe6B6yg&oe=6B38E94C",
      "posted": "2026-07-27T06:03:06+0000",
      "caption": "⭐8月のイベント料金のご案内⭐\n\n＼今月の注目メニューはこちら!!／\n【フィロルガNCTF135注射 3cc(ハイコックス)】\n約48%OFFの特別価格🔥\n\n通常価格 ￥32,900(税込)\n⬇️\nイベント価格 ￥16,900(税込)\n\n【ピコトーニング】\n平日限定 初回価格が新登場✨\n\n通常の初回価格より最大￥1,3",
      "likes": 101,
@@ -2091,13 +2547,17 @@ window.ACCOUNTS = {
      "shares": 12,
      "saved": 186,
      "interactions": 309,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18606973768041039",
      "type": "사진",
      "url": "https://www.instagram.com/p/DbSOX3Egbw2/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/755870169_17895472227560910_363490659200097500_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IJHHj5RrE88Q7kNvwHNaRK0&_nc_oc=AdojK0RcuRLeDkFcsYWtGzQFdziaRHyAXiCzmXt04vek513G8mErIi9WDw3V3TpvaNE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZF7lD6-9EvZ5Smc4r0mru07_Hu_gNO-M5mkeo3gTNNjw&oe=6B38E56E",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/755870169_17895472227560910_363490659200097500_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IJHHj5RrE88Q7kNvwErqS0q&_nc_oc=AdpNHsie0hEm_vMyKjYxwg3fDWUDGXXNTZPX_Hcalm-HVEIZCKC27Ae0iNLX0r5KOnk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZGKq6TAI8wMcu3RPFRXsant3hiwTGKteBT4tpzZtx8dA&oe=6B38E56E",
      "posted": "2026-07-27T05:34:15+0000",
      "caption": "＼赤字覚悟...❤️‍🔥／\nセニアクリニック新宿院にて\nついに...!! ピコトーニング「平日限定の初回価格」を開始✨\n平日限定でパックの有無を選択可能＆最大￥1,300お得に😮💥\n\n【🔥驚異の最大24%OFF🔥】\n✅ピコトーニング\n通常初回価格 ￥5,300(税込) \n>>>平日初回価格 ￥4,000(税込)\n※通常",
      "likes": 26,
@@ -2107,13 +2567,17 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 36,
      "interactions": 64,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17890187949405885",
      "type": "사진",
      "url": "https://www.instagram.com/p/DbHiDoWgYqB/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/753007997_17894788515560910_4362381046284946148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GiyYuO3CZnYQ7kNvwGIzmLe&_nc_oc=Adrd3Paq0MXaESRNTcsq5DEd0iCWFYGunZcRZxqi47sULlSdCL3fac0dvYX2gdCTedE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa0tEBuDGscbgh8Cp6YQmJcgJnrmvifaFV0e0QBrI6a-w&oe=6B38E7CE",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/753007997_17894788515560910_4362381046284946148_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GiyYuO3CZnYQ7kNvwH6VXGm&_nc_oc=AdoODG1peXY95cyhtvydzVmDtNiscm-zr4NSmT7oc6F_9jYruhkDMUo2T6zodBqynio&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZP1H7pINg0KAjaG4_HBXFCcqIT_x6DERItYVxML20mGw&oe=6B38E7CE",
      "posted": "2026-07-23T01:54:37+0000",
      "caption": "＼赤字覚悟...❤️‍🔥／\n人気の肌育注射が、ほぼ半額に‼️\n\nシャネル注射と呼ばれ人気の「フィロルガNCTF135」が、\n明日(7/23)から驚異の￥16,000OFF😮💥\n\n【フィロルガNCTF135注射とは？】\nヒアルロン酸をはじめ、12種類のビタミン・23種類のアミノ酸・6種類のミネラルなど、53種類の美容成分",
      "likes": 25,
@@ -2123,13 +2587,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 23,
      "interactions": 48,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18107869204953254",
      "type": "사진",
      "url": "https://www.instagram.com/p/DaM0m3WARZH/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/730104167_17890781304560910_8144335768273491856_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=B0ZyTD6i78cQ7kNvwGdg7Xi&_nc_oc=AdperCAXWYnryXknCvibsgdRpqmcZouxjwdCopb3V94JzD0dpcpViCwdK8GzVDQqLwE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZEufb5M6k1VwAHHE33SXV2WZJdN6ZX8GrwPkIrfhILZw&oe=6B38DBBE",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/730104167_17890781304560910_8144335768273491856_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=B0ZyTD6i78cQ7kNvwHIlxKD&_nc_oc=AdqDQGzuEmKx3VlKeKyCDxM3iVpT6iw_PlUWCPP7SWhkelIQG_6ArvUp6P5GmGJo0aw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ1EaYDGUOSHFYI5GknEs_Mig-Dnrom5KWY4YfvuO82Sg&oe=6B38DBBE",
      "posted": "2026-06-30T06:41:31+0000",
      "caption": "🎉 7月もイベント料金継続決定！ 🎉\n\nご好評につき、イベント料金の適用期間が7月まで延長となりました👏✨\n\nさらに、お値段はそのままで…\nリジュランの容量を大幅増量！ \n\n💉2cc ▶ 2.7cc(+0.7cc増量) \n💉4cc ▶ 5.4cc(+1.4cc増量) \n\n同じ価格で、これまでよりたっぷり受けていただけま",
      "likes": 172,
@@ -2139,13 +2607,17 @@ window.ACCOUNTS = {
      "shares": 19,
      "saved": 228,
      "interactions": 427,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18140412439551344",
      "type": "사진",
      "url": "https://www.instagram.com/p/DaMzyVkAQsw/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/722215327_17890780608560910_6222369578854979569_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QuSsQMj1V0UQ7kNvwGJ0mR2&_nc_oc=AdpWIFtZqwe4y5nylirIa10dLQQ2NroJcaAF8Fhob-Wca7000fd05NbYkZF_oDu4tdk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaUdhSfmUZu0MXGFJoo25jVy-129SG9puor7zUVWEKJHQ&oe=6B38BFBF",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/722215327_17890780608560910_6222369578854979569_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QuSsQMj1V0UQ7kNvwFWnwe9&_nc_oc=AdqLsQNyyuPOM_0oywDmyq_Cni5dvRLEGZl63adzTZtBNiCQBECE3MDBrVBT_QEr7S4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb91NuOP9HuCWSJMi30rRn8PqV8ZDZjwklK4w4yjq7RFQ&oe=6B38F7FF",
      "posted": "2026-06-30T06:34:21+0000",
      "caption": "【要確認📢】リジュランの容量変更についてのお知らせ\n\nこの度、セニアクリニック新宿院では価格はそのままに‼️ \nリジュラン容量が増量となりました👏✨ \n\n💉2cc ▶ 2.7cc(+0.7cc増量) \n💉4cc ▶ 5.4cc(+1.4cc増量) \n\nご予約ご希望の方は、お早めのご予約がおすすめです🏃💨 \n\n🔥リジュラ",
      "likes": 24,
@@ -2155,7 +2627,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 18,
      "interactions": 44,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18141914584507488",
@@ -2171,7 +2647,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 43,
      "interactions": 72,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18567881815008713",
@@ -2187,7 +2667,11 @@ window.ACCOUNTS = {
      "shares": 67,
      "saved": 873,
      "interactions": 1310,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17937158973112866",
@@ -2203,7 +2687,11 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 56,
      "interactions": 192,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18071546708104965",
@@ -2219,7 +2707,11 @@ window.ACCOUNTS = {
      "shares": 6,
      "saved": 72,
      "interactions": 157,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18106266877708015",
@@ -2235,13 +2727,17 @@ window.ACCOUNTS = {
      "shares": 197,
      "saved": 1072,
      "interactions": 2229,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17883167697331858",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTH5-AyAZQj/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/610632564_17861867463560910_5103508459192629086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qkx9rgP_YdwQ7kNvwEdN9kf&_nc_oc=Ado1DzYMyq9y57K00Cw1M66WrR88XDzuZ4s-v06Tkv-8V444Jn-5rrPcjyeoYJNbNTw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY2VBPqkJurFj1W6QdFc6q4tSsnJ0qUWZv7sA-JMlAaFg&oe=6B38CCF0",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/610632564_17861867463560910_5103508459192629086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qkx9rgP_YdwQ7kNvwFRDV68&_nc_oc=AdoGg-ttht0Pe0WBEKp__MHEEjpSVvowWOvuGIzGJkmQqKezbMteXRInZjgiFBfh1rQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ83cxsbt9I_BDRvnnAVKep5MU70dZP6MqL5fx4hSajoA&oe=6B38CCF0",
      "posted": "2026-01-05T09:12:24+0000",
      "caption": "皆さま、新年あけましておめでとうございます🎍\nいつもセニアクリニックをご愛顧いただき、誠にありがとうございます💖\n\nこの度当院は、1月12日より「セニアクリニック新宿院」をオープンすることとなりましたので、こちらでご報告させていただきます✨\n今後はこちらのアカウントにて、オープン特価や最新情報を随時お届けしてまいります",
      "likes": 51,
@@ -2251,13 +2747,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 5,
      "interactions": 56,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18098490673867973",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTH5vKnAUTj/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/610528427_17861866743560910_874433406729375131_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3KAscqumWc0Q7kNvwHCA9RP&_nc_oc=AdqTaNlx8ualYyv-cFDuCJzU2g9j72hR0eV14Gh6uHFBNKNY4F3CoQbLaB2IF7bgMtE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQabx7UQMJP1-UuGSk8I4ybFX-tao-XOtsHvbKCbawTMOw&oe=6B38CB95",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/610528427_17861866743560910_874433406729375131_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3KAscqumWc0Q7kNvwGaZzOh&_nc_oc=AdqhW07_yZs5wZvOMMkaPvJ59JqLypgrTwKexqjH3KWESUrf0GC8OrqfJuDuwNKdxzc&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYvy15EafgXPSrocxmxt5n-ETh1tj9EJVoS2-m-rRov7w&oe=6B38CB95",
      "posted": "2026-01-05T09:10:23+0000",
      "caption": "セニアクリニック新宿院がついに1/12グランドオープン💗\nご予約はプロフィールの予約サイトまたはLINEからお願いいたします😊\n⁡\n#セニアクリニック #xeniclinic",
      "likes": 23,
@@ -2267,13 +2767,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 23,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18126228724520433",
      "type": "사진",
      "url": "https://www.instagram.com/p/DTH5eHOAbsK/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/610177166_17861866443560910_3270781408115905970_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Xt9WblQumtwQ7kNvwHnBEYk&_nc_oc=AdpTK2Ao8fEiOe9Vi8iuIYXYBvP1QdW1Ma71oiUB2vjO7Kb9PXDt7-mPN1JAVcpUoNo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QnzQ0QRU8nC5M7ZDTtAcqA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYLFrRUwCDyqqMYKSlNL-LwNCdy5eg2YPXMIIEF5FkovA&oe=6B38E01F",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/610177166_17861866443560910_3270781408115905970_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=U6VWe1Wvz7IQ7kNvwHhw5eu&_nc_oc=AdoNEiXNMnNAiksmtd-s13d_J4sKyuucRgZ2A3b1l8dMo0NukRsa8pN2cZw6T35pYpc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Mb1DrEiaowaQmfKKjJynPg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYHunrWWCZ3Hp3hkZ5oluqYBpwD3FA4kCUpDkIhTC6mSw&oe=6B38E01F",
      "posted": "2026-01-05T09:08:03+0000",
      "caption": "セニアクリニック新宿院がついに1/12グランドオープン💗\nご予約はプロフィールの予約サイトまたはLINEからお願いいたします😊\n\n#セニアクリニック #xeniaclinic",
      "likes": 48,
@@ -2283,7 +2787,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 9,
      "interactions": 58,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -2305,7 +2813,7 @@ window.ACCOUNTS = {
    "name": "Xenia shinjuku.en",
    "bio": "Xenia Clinic Shinjuku, dedicated to your beauty\n⏰Hours: Mon-Sun 10:00-19:00\n📍8F Ad Building, 3-1-22 Shinjuku, Shinjuku-ku, Tokyo 160-0022",
    "website": "https://wa.me/817054916177",
-   "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/869558423_18147689308528531_1872157922867575402_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Z-XODNOzCYoQ7kNvwG4YWvc&_nc_oc=Adosx3qEj0bVdRwUUdstJNhun51vrN3CjA0BF4PgXRPOmo42Vp7oldP9Hpx3gshsSdA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQb87TyMxsO0Vu2Qk3F0sGr5YQzfY0OwusD_ylFlimE2gQ&oe=6B38BE15",
+   "avatar": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/869558423_18147689308528531_1872157922867575402_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Z-XODNOzCYoQ7kNvwHbywvx&_nc_oc=Adp9D8Uqyab8i4Cb21_bgwcPX1jLqSJMf9cOJIaA2xUjUb1LurHqjicLv0FasyQrzAk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQaY62D_-KTJSzsKT4Z2-exVNhE0CnMyFYipgj4IUmnGnw&oe=6B38F655",
    "followers": 38,
    "follows": 0,
    "media_count": 6,
@@ -2315,7 +2823,7 @@ window.ACCOUNTS = {
      "id": "18193140601392927",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYTYiB669/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/871362576_18147691921528531_2198658141321218845_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nAfYrMQv-QYQ7kNvwFbHmOe&_nc_oc=AdrHKvTbHzUjYmn4uCXw7ODNwVx_5-KM7TI2mqtLE8d8wjAxTSdkAn1TNIH0ptsx6IQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbnGotLyAwhQmJX9uLWLoeCczNTVxL1YjDFfFZAYyteRQ&oe=6B38E839",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/871362576_18147691921528531_2198658141321218845_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nAfYrMQv-QYQ7kNvwGtVYU2&_nc_oc=AdoOwwgomwQa4sLOy8OkcA9HFrpkcLFeCUTLnpIODvz91zhUgs3xAMNk6ebD0e7eJjU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYEq8ORCeeE-5M9zsblDQdg3RY-Eyk_OwxVlo4p2RKh4w&oe=6B38E839",
      "posted": "2026-10-28T02:39:33+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2325,13 +2833,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18121722826985870",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYRrKhkQ9/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/873850370_18147691687528531_342749495235065744_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bY1zHlW_mb0Q7kNvwEh9hUx&_nc_oc=AdpY5PZg96W0tRb10tK25pMSWCo-obfBeyg1FkfB3KYvFcHCPnlB54avnupq_edBmSg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaw98KY3KwZqkELM09ah6bZtlk8t_WQPiqqsDNIEv-ozw&oe=6B38E6F2",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/873850370_18147691687528531_342749495235065744_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bY1zHlW_mb0Q7kNvwGQ6nsa&_nc_oc=AdpeSgS8HAl4yk9ZdbyDw54myF23BbLBpRu0Furr9rVyukuQExayJP7Thu6OKlj31mY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY8xAq-_WFPI_Nw_fhoi62NGOw4JpeJmagFErce_Qo5sg&oe=6B38E6F2",
      "posted": "2026-10-28T02:39:18+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2341,13 +2853,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18116638046040504",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYNpChSd-/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/865703079_18147691513528531_6903601032267066411_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KbqjUPmfxg0Q7kNvwEcpr8f&_nc_oc=AdrpsMkyBkpQtdLrIraCGIrF8VyL91iX1_-b4WDNUSldNNgA61i1oCfVM-Kgo2vTnbo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ24T_SlkZRCW9RuytfJ8ffUgvpHblGbBtfRT6zNPSp9g&oe=6B38DBEE",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/865703079_18147691513528531_6903601032267066411_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KbqjUPmfxg0Q7kNvwGe-hpC&_nc_oc=Adp1vGwkRoeDi8_kZ6zA2WhVBFdvDdTjHrKIS-1vwgzjUOtY1javHkHx02vMunTGR_E&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYat9b6tBDxltHF2SjY6nh8Dd0dyZoyLmcFkMjHyQbn8w&oe=6B38DBEE",
      "posted": "2026-10-28T02:38:46+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2357,13 +2873,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18117110342011101",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYJeBhyOB/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/871362580_18147691369528531_7182384407510482202_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OHnIGY_N30sQ7kNvwGQfWbE&_nc_oc=Ado-Q7IwyhCf6fZbJFz7ZBKBjMBsmfdqd2qgQau2Uxqh-_5QnB3MRyXTa6kAs7ECvsg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ0w9zhHQNiRZgRTsRjI6nH1HsrK2R_YA15YWOFQjydXA&oe=6B38D20E",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/871362580_18147691369528531_7182384407510482202_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OHnIGY_N30sQ7kNvwFbYHTR&_nc_oc=AdpqxYimp_GAifDF9BtqeQhoQY4xAGf5uG8f2duoMuiFpmgp_5KNuubPOXa0zRxBFcE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbzviKGvtkKVmnbIq7A1NW4ML-4r4m_fCHJQaisYpxSZA&oe=6B38D20E",
      "posted": "2026-10-28T02:38:12+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2373,13 +2893,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18095211044162989",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYGi2h6eO/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/871215757_18147691276528531_3881118681664495511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sdtmoo4tCV0Q7kNvwEzdqb6&_nc_oc=Adqm5oFRWDDKYkydkgarJwoa1HBUJuC__fh1y_-upEHG_DvE0-OZlUs7tJ-RKPo6l48&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQao7HRnmX8wEmVFY1HVmEooptVp49p9ZydfGnwfGVne_A&oe=6B38E92D",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/871215757_18147691276528531_3881118681664495511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sdtmoo4tCV0Q7kNvwHAL8ub&_nc_oc=AdoDbHSOMS1HdqkJbKFDg33PnFkUtMd1mfbnGD2MHJCC-uj5_1TYBiC_VpKRs7XtiL8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY1rj4qyBDNjzV-biJxbUmCOUJuo2oyPg5nzqJycchAwA&oe=6B38E92D",
      "posted": "2026-10-28T02:37:48+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2389,13 +2913,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18135717184778884",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBYEWph0C_/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/869682606_18147691003528531_8276903934955389135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0pwkcRgZ4o8Q7kNvwF3unVx&_nc_oc=Adr6vaerHqxL_C5rm_ckXLNxfz4TEOKvudBpwE9n0kLyLQgCycHg1uUxq72N7pj9q-8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kFcbORug31GGInjbO0f0Gg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYM6oCqExGtMTbagulBmTKYpIcbXvMylUOC53N-KgqOmg&oe=6B38C5FD",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/869682606_18147691003528531_8276903934955389135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0pwkcRgZ4o8Q7kNvwGJ3hPC&_nc_oc=Adpsw9XiYtF4xRvL-Flxi25gRSXZ-oT-X_gmfb_cCpk6QucCnyBHbQ45Y-b_09lqB9Y&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=D35ReC6v_5IZob954M4u6A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbpi94Q4QRzHCB95H2-vj4HNAR__4tJXf6BUN_6t2mN3A&oe=6B38C5FD",
      "posted": "2026-10-28T02:37:30+0000",
      "caption": "📍8F Ad Building, 3-1-22 Shinjuku, Shinjuku-ku, Tokyo 160-0022",
      "likes": 0,
@@ -2405,7 +2933,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -2427,7 +2959,7 @@ window.ACCOUNTS = {
    "name": "Xenia shinjuku.tw",
    "bio": "追求美麗的 Xenia Clinic 新宿院\n⏰營業時間：週一至週日 10:00-19:00\n📍〒160-0022 東京都新宿區新宿3-1-22 Ad Building 8樓",
    "website": "https://lin.ee/QCYK64e",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/870533135_17936818413143072_973107390907136231_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=mcLCeZUtCSQQ7kNvwGWzNKV&_nc_oc=Adra3kKBHt_-Imxhedpxh7u1A667bwrPz6Ij3cu5ToZdFhEjCnATuQJfd_vm1EDm7Dg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQYd_OaB6LlvEYd3t3oMj7bK0FgprB6dZdZJSvPqHtdknw&oe=6B38D24C",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/870533135_17936818413143072_973107390907136231_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=mcLCeZUtCSQQ7kNvwEjOiPl&_nc_oc=AdpQso-qcR_J3COlrgbwoMm4UQqkXOin3LwLOiKxRdaOnX5OE3B1aYqObSr2sdCLamg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQbtyb72fl3qOPVsdd6KZ9DsB0dx23qL4dktvxxN567tnw&oe=6B38D24C",
    "followers": 4,
    "follows": 0,
    "media_count": 6,
@@ -2437,7 +2969,7 @@ window.ACCOUNTS = {
      "id": "18454472527127917",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBX-tNk0yW/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/870245986_17936820276143072_2191677759011507073_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g1rQtzFfjzEQ7kNvwEF1tIP&_nc_oc=Adq2rYymNwgY34mEhcOui72cYSABcvvk1sun-2lpnu53ugqgy5IBijKqAVylEQQgxQo&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa5kHip5TrkslVTCLkVo5MVoCH1dBKyWHLAIsf0fVNhjQ&oe=6B38EC7D",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/870245986_17936820276143072_2191677759011507073_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g1rQtzFfjzEQ7kNvwGZwPLC&_nc_oc=Ado12p_hyzOSJzSAg3TX3iFORAtKJgr8zzLtK-vzJ5eNA_Aruf34AeIvJypFoZfFZVA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa1NkI7Z49V2g9tJ2Pz3aMTz3HQ8pawN1k6K48mZkkNMQ&oe=6B38EC7D",
      "posted": "2026-10-28T02:36:41+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2447,13 +2979,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18152468338505072",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBX52Bk5eB/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/867441125_17936820090143072_2972984244412941616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=b0e5FyONhJEQ7kNvwEiIvdC&_nc_oc=Adpv6_w3khZIT_iKs6kAK5uhncFshEHCi2L0-7iae0KQmL-0BG2fSpcrUmSFcLYpWe8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYYmzmHxaQijzGv1SubuOqczeoIyEzDfEscwSLqHyh4ug&oe=6B38E619",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/867441125_17936820090143072_2972984244412941616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=b0e5FyONhJEQ7kNvwH92CMM&_nc_oc=AdoIZ6BBlltgvmmx5cCaB7M4_Lz7eobH_3EhNbSWSJSKv41NHTGKbJmZQEVQhMCzoXs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYOPTk70iV9DvBpIaoNvMtcjCzBQoy3V-kCSAMB1nIVSw&oe=6B38E619",
      "posted": "2026-10-28T02:36:02+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2463,13 +2999,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18427775944144877",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBX3sXExzj/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869428005_17936820063143072_7817379311159239031_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CXXMT0HcpsIQ7kNvwE0bkBD&_nc_oc=Adp_aR8akvMHCiyhAu0Kec9JTRiwhpbjZiRKTMPcLWGzBvHK8K3w191V5g0jUNwDuf0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbfpR67vwF4AktQTxhQm5Y5m-8O6Jnt-y1ib-iDx7thsw&oe=6B38F3AA",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869428005_17936820063143072_7817379311159239031_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CXXMT0HcpsIQ7kNvwHqeypR&_nc_oc=Adp5GMNTIdJMvlPXj0ThEcvv89wSF2MdB-L4SKoLQsuJgwqJQl85_Tfxfj9o_LEMVj0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZCuzK4f_WJ3mhg23cS3rZvkgjzDL0saYx6Q1KRd59tJg&oe=6B38F3AA",
      "posted": "2026-10-28T02:35:44+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2479,13 +3019,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17987148036091934",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBXz_rkyfY/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869228670_17936819823143072_1348754729863108805_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w0-NmV1iOJ0Q7kNvwGKuI4A&_nc_oc=Ado35DoiiRjDvrIy2eH1tZA3f_gWUGTtVYlfADpjos3Cdbv9f-FPdaSWFwsQiWAVZPU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbbe0ahDHecEMZUV8i-jagvGfwA3Ls-yoSfIocEx-wLGg&oe=6B38E2D5",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869228670_17936819823143072_1348754729863108805_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w0-NmV1iOJ0Q7kNvwEygTwJ&_nc_oc=AdrH0g63WNCQ9b-0CucvcoIVqS1nXs66EOXC5A3sEpHCcrFcjohotaFTfM7joc6U3lQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQa2YHP3xRxJKML18tRWcTqEdgzwcBugOXrWGLGh3ee_Ow&oe=6B38E2D5",
      "posted": "2026-10-28T02:35:14+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2495,13 +3039,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17980073006914661",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBXvGfk5z9/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869130140_17936819688143072_363574123107562700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Pl9TkMHs46QQ7kNvwF7gp-b&_nc_oc=AdqT8loaRywJxFlyiZCDV2UcCBKas3zTrY8TcvRp7rWeuAkm82uonGFw7ZnhgiN03pI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYWhqXlNlnhmou1y3rIrEt5XerAvOqf03O63GfEvkOhAg&oe=6B38E3FA",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869130140_17936819688143072_363574123107562700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Pl9TkMHs46QQ7kNvwEnCovr&_nc_oc=AdoZexfe8NwOnuT3gTnq-rLufYEDBk6Imv9f32aJ79SkJjAKNADZxAgE2pEqXDA9598&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY6yRf9W9JC6wa32CdK22MisrWOOhAq_yFyhKOUAb4ZfA&oe=6B38E3FA",
      "posted": "2026-10-28T02:34:34+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2511,13 +3059,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18234832153322277",
      "type": "사진",
      "url": "https://www.instagram.com/p/DfBXq18E9hS/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/868408587_17936819544143072_4525522603834314207_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Zs2NMc-hskcQ7kNvwHMobB2&_nc_oc=AdpdA9t2HQvJnntjMJqhz4WBniUqIR4PRz8B5hpnBuftdFf29EWtCYf9GrA3dETnRtk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ymLO2FLYWHdEa-Y-XZWtKA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaj8ILfkz0xRJ_yrMMvtRSWN74ALfIst2rjsvGMDKv7bA&oe=6B38C297",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/868408587_17936819544143072_4525522603834314207_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Zs2NMc-hskcQ7kNvwE1u2YO&_nc_oc=AdoQX9Kblfg9mOADOV4WZhX2PwSC5-v_1goKEbLDBFx2QTpZPGhyJeSw33Ivi9XPzko&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Xj7ewQ2Amy9NH6nrX8FAqw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYC3UT82QX3q6EeZ0mR6ImxgrLMH1FpQT5378mimckHfg&oe=6B38C297",
      "posted": "2026-10-28T02:33:59+0000",
      "caption": "Xenia clinic shinjuku",
      "likes": 0,
@@ -2527,7 +3079,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -2549,7 +3105,7 @@ window.ACCOUNTS = {
    "name": "Xenia Clinic | Korean Skincare • Diet • Kbeauty | Seoul Gangnam",
    "bio": "Xenia Clinic \nKorean skincare clinic located in Gangnam, Seoul\n💌Whatsapp(eng) +821027694410\n💚Whatsapp (🇭🇰) +821059494410",
    "website": "https://xenia.clinic/en/",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/671215573_17933515962236409_5205550916449573497_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=NmXlZsMR7YYQ7kNvwGLoiI4&_nc_oc=Adp0JBevrogOtwAHJPSRkMIKmrP1Hf8ADAnlqk_PRixdynPTljr7MkwuowxhF_QAzQE&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQZ0kBsYCyjeYimU91ZKAk0K3BJ4Zn5L-bl7HEdZY9IhwA&oe=6B38C0DE",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/671215573_17933515962236409_5205550916449573497_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=NmXlZsMR7YYQ7kNvwEESpVA&_nc_oc=AdqerqEBFpuRkLK1hEYTusPFyNGC_aQqMnOkpdDZBKuk1kwWOGFr-oHW6ATuTTDLHWI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQa6kz4RLH0Vd_Lk3tEQab30tCLaFeDq2x3QlVnvPUSQ9g&oe=6B38F91E",
    "followers": 398,
    "follows": 21,
    "media_count": 10,
@@ -2569,13 +3125,17 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 2,
      "interactions": 9,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18094872889884952",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXYO_8zgS80/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/670913274_17933490702236409_3039645950249962921_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Tk9w9nFt0asQ7kNvwGm0XWs&_nc_oc=AdqgqEHuNJVRvwpZBtKJoJjlwVDcSZFRVP91BkBo_sL9LLnjk_TnvhRoyWiCzTAqMW0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaHJ1cX6TUnjkzOXwidZPw2lhcJU2Wt8CtyIOfQJ8yEBQ&oe=6B38E44D",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/670913274_17933490702236409_3039645950249962921_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Tk9w9nFt0asQ7kNvwETtTyH&_nc_oc=AdooCegvnBYA9aLW7g2VkxVXRF0rMG9K2ZpHMR9IBzx1sjTo29nVTt0RQ2HowqImFYU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYpUkNpTV-JFtsX7AqmQbqA7k4bIOVcMn-hd_fyhKFjFA&oe=6B38E44D",
      "posted": "2026-04-21T03:29:36+0000",
      "caption": "Xenia Clinic\n\n✨ Building 1 Address\n4th floor, 13th floor, 441, Gangnam-daero, Seocho-gu, Seoul, Republic of Korea\n\n▶ Straight from Gangnam Station Exit 10 (4 mi",
      "likes": 0,
@@ -2585,7 +3145,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17960001978111632",
@@ -2601,7 +3165,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 3,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18091673171180068",
@@ -2617,13 +3185,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18032817788066858",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWLAUh-E4/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/622363442_18092055194066858_3587555959545050405_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kw6VKyVt5-4Q7kNvwGGaYap&_nc_oc=AdphreUIdJ_XcbFrZ7lEiAFdt13iAtD6uN-ZJRd1eEJ7xyyhYsKk9d0VP4Uyru763uc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb5xlgaA0hMRGB_Tp9m5_VizwQhttLSbhF976Cpcwdeug&oe=6B38E82F",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/622363442_18092055194066858_3587555959545050405_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Kw6VKyVt5-4Q7kNvwEHT8hn&_nc_oc=AdpIT8h3ImH2-_u0MgGpOLxI2HUOkZYABH2ML6_DhpZgrfyEOmaLWFiiKPgKLMingAs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaugzFBmqR7TTmmh0t2uori4PfkLhddTTDIjp6zWaShZQ&oe=6B38E82F",
      "posted": "2024-06-12T02:38:18+0000",
      "caption": "❤️",
      "likes": 1,
@@ -2633,13 +3205,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17851215924186410",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWHxYBKLX/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/620437176_17904262299186410_169029195480661842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=r6En01uJIEMQ7kNvwFFDot_&_nc_oc=Adp3P0_RwHM94nzY_2SnMOkp9_V4aj_Rr8IIrDKR0DWtFWbwKK0JD3nQgMwR8uvqpZM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQak0TNJwhXKEzE_1zXY_3yM0I0zqmCuYUNljXI64L3qiA&oe=6B38DA92",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/620437176_17904262299186410_169029195480661842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=r6En01uJIEMQ7kNvwFSHYp6&_nc_oc=Adq6jF-eXn13LNm35FD8-zUave7amL4xtpt2uzKxk1Gbta7jTo4SXljb6ZA66RO9LbU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbaROYcyoK3f49UVnUwToWaKAQpC3urRs_CwLHyXPHl0w&oe=6B38DA92",
      "posted": "2024-06-12T02:37:52+0000",
      "caption": "❤️",
      "likes": 0,
@@ -2649,13 +3225,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18028594553503231",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWGkphNbq/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/624273107_18097006982503231_208578774150671757_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q4cQxG7rXmYQ7kNvwHyc1xh&_nc_oc=AdrhawFxt-iM3rWE34fdiS85oDef1esqB2e4mcoQ0XkaHVtjGvhnUstM-CbSvxYuAw0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZHZodzzTb0Vnsrsr3N6aLarlkFnkYIUKJXYEIFMC0SmA&oe=6B38E13A",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/624273107_18097006982503231_208578774150671757_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q4cQxG7rXmYQ7kNvwEFe9Ce&_nc_oc=AdoTxbHgNXqv__pFlmxv_6MHQbJOUfm5FysjoDZWbYgrkyt5vi3_-dI2-JV1JLUVX4k&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQalumvGx4dqvXUFmYNPjXdpXV88k3N9AzGya1UILHtMvQ&oe=6B38E13A",
      "posted": "2024-06-12T02:37:42+0000",
      "caption": "❤️",
      "likes": 0,
@@ -2665,13 +3245,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17919082484830834",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWE6wB4sy/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/624604343_17973718967830834_2773025249370051532_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1v64L7l6Qs4Q7kNvwHKw79N&_nc_oc=AdodADYwmW6JsXfHWfoi3KNlyf41xrRqnBk9J3RtUOktdKlEgs3dct8gpweyCDXZPrY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZLmnKTpRYhF3E-EskA-b3O-rIvFYpBq9yPUK6E2xmRRQ&oe=6B38EBFC",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/624604343_17973718967830834_2773025249370051532_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1v64L7l6Qs4Q7kNvwF7veAs&_nc_oc=AdqINC8Sucs9fQOBVbcEPr56qyzJo2rcZTb05sbeEMkM3ZZN3GhSoReeC31heg7pdy0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZk6kIUEAubU4uYbKlnteONdMMD2ys6GufV_juihcrMPQ&oe=6B38EBFC",
      "posted": "2024-06-12T02:37:28+0000",
      "caption": "❤️",
      "likes": 1,
@@ -2681,13 +3265,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17864022564152947",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWDhNhMek/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/621159215_17934359319152947_3822945238435414633_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9TgnU9QzK0MQ7kNvwHhwJQo&_nc_oc=AdraEboLik3X-YuAxO94DiYJIuEg-G3RGAGIDdXFp53P0dEr6_InIXG9eNWY6N6T9Mg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYpXE1cVwu7ThFMehrEjkR9LSQrfeWs5c_4LvIKguD1Ew&oe=6B38E2F8",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/621159215_17934359319152947_3822945238435414633_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9TgnU9QzK0MQ7kNvwEcgBLR&_nc_oc=AdpSu4sGTO-cld_YKtxqK_YQ6osrrk0PBTfFqycSEH_SBa8cgMoDNTFXmxNlDj88VT0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZiO0tuTLONbD1cYG8VMaC0wwjz_0ZA4RTbaw8X1lFkSQ&oe=6B38E2F8",
      "posted": "2024-06-12T02:37:17+0000",
      "caption": "❤️",
      "likes": 0,
@@ -2697,13 +3285,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18100984837407046",
      "type": "사진",
      "url": "https://www.instagram.com/p/C8GWBQBBDjI/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/626048718_18161738560407046_7087302710387832254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q_vXtCkKYjoQ7kNvwGBrKvE&_nc_oc=AdqwfsgpBGvD7yFGgnXup1Jm3R_p5P1X4XCVjjtzz1R57MAV14unCHXbcn6WsyjcfLo&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=PSGWVNbQuCDVOuPtYjP3GA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY_Ndein7vl2gCPDvQOnPOwtpE_Uadje3eZiGiD0F-OBg&oe=6B38E5C2",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/626048718_18161738560407046_7087302710387832254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q_vXtCkKYjoQ7kNvwE1qKrg&_nc_oc=AdqwzHqnzrBv00loh5BJqCEcMgqVEvCmfTFfAns0eEN7AVMeIDN_06eWjRfTe2eFYtw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=IkKDBuYhZwp7jdDk8BCDkQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaGB675S2PASsMa1NznAzc5y0ksYMzbLWsAA7YXp7k0xg&oe=6B38E5C2",
      "posted": "2024-06-12T02:36:58+0000",
      "caption": "",
      "likes": 1,
@@ -2713,7 +3305,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 0,
      "interactions": 1,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -2735,7 +3331,7 @@ window.ACCOUNTS = {
    "name": "민원준",
    "bio": "✨ซีเนียร์คลีนิก gangnam station exit 10\n🪞โบท็อก/ฟิลเลอร์/ยกกระชับ/เลเซอร์ และ อื่นๆ\n✨ มีล่ามไทยบริการ",
    "website": "https://link.inpock.co.kr/xeniaclinic_th",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/671786335_17986237001980990_321674710806327657_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=b0Ti2KEzZ-IQ7kNvwFP_ef8&_nc_oc=Ado8m_wrx-ky5B_g9dK9KEk3qX6-pzebnBqVr2XNGq3f6qy5UJfXqoR2W3jbu-vpvGk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQaAjfuM-6y_yeRVscdXhYb2GAOGqMhRpFL78Kixou_eHA&oe=6B38E533",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/671786335_17986237001980990_321674710806327657_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=b0Ti2KEzZ-IQ7kNvwH43arF&_nc_oc=AdrqHpg_TVxbnKKRF8xkYsHQd1Q6CLEHeYCyX4O2B-RBgo4ZcIMh1WLmAta2fhfTQs8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQbVC4AfY8xOd7hpn6JqNleAtVMMeOsDj3OLn1W6Z_o4Ew&oe=6B38E533",
    "followers": 8919,
    "follows": 4,
    "media_count": 1264,
@@ -2745,7 +3341,7 @@ window.ACCOUNTS = {
      "id": "18075122177659794",
      "type": "사진",
      "url": "https://www.instagram.com/p/DY6xYERmgyW/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/710746088_924566233961125_786992337336235875_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZpDxrYBMITQQ7kNvwGhXdwz&_nc_oc=AdogXt4OrZvkPbaA8kzM6Q7HbzPs2akr4R-E0fRr6a1eyYsMFiWE6upKNzw44MS3MOg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYWKiLwYYqW-QfHF6jb8T3KfflsW16Vf_ObPYCTISX3iw&oe=6B38D465",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/710746088_924566233961125_786992337336235875_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZpDxrYBMITQQ7kNvwGnF000&_nc_oc=AdqkC_ygX0iPVqdCewhJNVMnpZX5ATqHNynYpSOBaWosqe313SyZI_DzZBnx-o8L-h8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZz0ooLVRmhfVcXd--vMeyamaapN5xKYDjCu3laT6_x2g&oe=6B38D465",
      "posted": "2026-05-29T09:55:34+0000",
      "caption": "🌟 ประกาศเวลาทำการช่วงวันหยุดนักขัตฤกษ์ Xenia Clinic🌟\n📆 วันที่ 3 มิถุนายน \n\n🌗 เปิดให้บริการแบบครึ่งวัน\n🕙 เวลา 10:00 – 19:00 น.\n⏰ รับคิวสุดท้ายเวลา 17:30 น.\n\n🙇‍♀️",
      "likes": 5,
@@ -2755,7 +3351,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 6,
      "interactions": 12,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17927434512316116",
@@ -2771,13 +3371,17 @@ window.ACCOUNTS = {
      "shares": 86,
      "saved": 39,
      "interactions": 161,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18110152318860581",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXtJFejCWNa/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/684688763_899254173158998_4272119387886166475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=71fi8JDukrkQ7kNvwHbD-Bq&_nc_oc=AdpMBfd0pT0JWvX9ihywLoqCfAdFKAyZ3E3vme1ILiUsm3oySEhskzF-QVxoQB__73E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb7PCZ4twsAUdbMiceqUe3l1yoZ-Y9VFe0uRr1jIAnBPg&oe=6B38F061",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/684688763_899254173158998_4272119387886166475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=71fi8JDukrkQ7kNvwHEemif&_nc_oc=AdpfSWBWcwlEm3J2GgS2F1h8TP6D1Nt4BvtyidNgQjJ50Te2uCT9c0dFwERTZB1V1BE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZBwVcT7CDhff3f03WmCoTbZe7C6zTeNWVooRLA9I59ug&oe=6B38F061",
      "posted": "2026-04-29T06:21:59+0000",
      "caption": "🌟 ประกาศเวลาทำการช่วงวันหยุดนักขัตฤกษ์ Xenia Clinic🌟\n📆 วันที่ 1 พฤษภาคม \n📆 วันที่ 5 พฤษภาคม \n📆 วันที่ 25 พฤษภาคม \n\n🌗 เปิดให้บริการแบบครึ่งวัน\n🕙 เวลา 10:00 – 19:",
      "likes": 2,
@@ -2787,7 +3391,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 2,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17884798452517110",
@@ -2803,7 +3411,11 @@ window.ACCOUNTS = {
      "shares": 43,
      "saved": 18,
      "interactions": 79,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18333578806223731",
@@ -2819,13 +3431,17 @@ window.ACCOUNTS = {
      "shares": 59,
      "saved": 34,
      "interactions": 120,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17935115733187699",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVPw7jggeJ9/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/642174807_850132174737865_9066265895420210095_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uX3fcffUu9gQ7kNvwGZspb_&_nc_oc=AdrlWfc8RAjlwgdCWsil0u2_yzEX4XbsZPI8LHBk8SXMBvWvpSPfdPLBpLBF5i7OHW4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaeTgQnezrsYLq4pFdeXFGMnzlounHs9GHXMHIY6DzM8g&oe=6B38D6EC",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/642174807_850132174737865_9066265895420210095_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uX3fcffUu9gQ7kNvwF2mnif&_nc_oc=AdokGPcfS8gHR3x5xqTtAGKyMB_7oVnlnjry4I3bdUFbM3-vt47kMt5WcFX5S_o9ZGc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZmjoJVuvNK2qc1bWw7xUm3jzifOa1jbOq_EilIvZpYaA&oe=6B38D6EC",
      "posted": "2026-02-27T03:30:09+0000",
      "caption": "🌟 ประกาศเวลาทำการช่วงวันหยุดนักขัตฤกษ์ Xenia Clinic🌟\n📆 วันที่ 2 มีนาคม\n🌗 เปิดให้บริการแบบครึ่งวัน\n🕙 เวลา 10:00 – 19:00 น.\n⏰ รับคิวสุดท้ายเวลา 17:30 น.\n\n🙇‍♀️ ขออ",
      "likes": 4,
@@ -2835,7 +3451,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 1,
      "interactions": 7,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18109901761664782",
@@ -2851,7 +3471,11 @@ window.ACCOUNTS = {
      "shares": 82,
      "saved": 48,
      "interactions": 154,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18003627881701118",
@@ -2867,13 +3491,17 @@ window.ACCOUNTS = {
      "shares": 51,
      "saved": 22,
      "interactions": 88,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17886014088427377",
      "type": "사진",
      "url": "https://www.instagram.com/p/DT1149xgfOK/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/619378192_820474857703597_8848450136080355948_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sqYgLmaZVJEQ7kNvwFOGgoS&_nc_oc=AdqJcX0rK0ww5LJRO3ljJ5suPKaoWuoeww9jTkOz1mHVw3AONPw6i9OG73nftb6xt_I&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZrNr-uqZ1bXYLDpgH1DkoEMhof3VHHoTuqMcPKbOo4xg&oe=6B38CAD1",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/619378192_820474857703597_8848450136080355948_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sqYgLmaZVJEQ7kNvwHAIWIc&_nc_oc=Adq-c2TG1CRbH5RQqJdEbFgdceBKHWFcy0qkH2Yt9ysoRIFKSggWFou0XYNxK_w3pqU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYh0-H6RkZhuHpc0x-MAQgxC10EM8nMQpk5Bt97C_UT_w&oe=6B38CAD1",
      "posted": "2026-01-23T05:21:50+0000",
      "caption": "🧧 แจ้งเวลาเปิด–ปิดทำการช่วงวันหยุดตรุษจีน 🧧\n✨ ทางคลินิกขอแจ้งวันหยุดพิเศษเนื่องในเทศกาลตรุษจีน\n📌 วันที่ 17 กุมภาพันธ์\n❌ ปิดให้บริการ 1 วัน\n\n⏰ วันที่ 16 และ 18 ก",
      "likes": 6,
@@ -2883,7 +3511,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 0,
      "interactions": 11,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17906890236299549",
@@ -2899,13 +3531,17 @@ window.ACCOUNTS = {
      "shares": 32,
      "saved": 29,
      "interactions": 74,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18106777798642501",
      "type": "사진",
      "url": "https://www.instagram.com/p/DScJzRRgSb0/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/600217438_794097627007987_6989577209386200506_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q5UhGPh9SoMQ7kNvwFkGmjZ&_nc_oc=AdpW7bI7ahtV-xWaFE7SSScNNdp3CeQeA341afWqkzDUumjjQElfKfekyXkml0XpQsc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZSt6ss8fUdvV7eq81sOlzfjwU_LVryPdD1ob45FQkF3A&oe=6B38C0AD",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/600217438_794097627007987_6989577209386200506_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q5UhGPh9SoMQ7kNvwFqzdhi&_nc_oc=Adpc95_wyS0oiqYYl5p0azwtNQwGbcP3ot0-RrV7wDAyhPl700jwojslkzLRx9CtClE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZB4AJOa8PywtDWq5TTevp926kzx-VMegs5rw3HI-H0fQ&oe=6B38F8ED",
      "posted": "2025-12-19T09:24:11+0000",
      "caption": "✨บริการชำระเงินล่วงหน้าเพื่อรับ Tax Free แบบไม่ต้องเดินทางมาซีเนียร์✨\n❣️ ถึงจะไม่ได้อยูู่เกาหลี ก็สามารถสมัครออนไลน์ได้ทันที!\n❣️ หากชำระเงินล่วงหน้า (วางเงินมัด",
      "likes": 8,
@@ -2915,13 +3551,17 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 3,
      "interactions": 19,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18072538628596111",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSJZBz8gX12/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/596519686_788700817547668_1795214933144624314_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ev6Ku7yeyvgQ7kNvwFxHSDv&_nc_oc=Adq157qgkjQn7cL35pkxu3ePrQmVsDGbS0aN6boFDFoTWg4CTfmUHCwtTpeIWfYFQHA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaqAVlz6E4cF7yjhPsOnkzdxjNNNqyJ1CA9Z7GxLtAL_g&oe=6B38EBEB",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/596519686_788700817547668_1795214933144624314_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ev6Ku7yeyvgQ7kNvwFgDUz0&_nc_oc=AdrwlwXBpfgGxU7NUvuvnuf91sTdx85A9tM68oyFD7U1ZJOBp_UyPI-9XQvN7DYxW04&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbRL_COADrM_zcPkFWaNBlS-1qZGkybLuPSt1QXr9GG9w&oe=6B38EBEB",
      "posted": "2025-12-12T02:31:40+0000",
      "caption": "📢แจ้งเรื่อง Tax Refund (คืนภาษี)\nเรียนลูกค้าทุกท่าน🙏\nตั้งแต่วันที่ 1 มกราคม 2026 เป็นต้นไป ทางคลินิก จะไม่สามารถออกใบ Tax Refund ได้แล้ว\nเนื่องจากเป็นนโยบายของร",
      "likes": 12,
@@ -2931,7 +3571,11 @@ window.ACCOUNTS = {
      "shares": 22,
      "saved": 2,
      "interactions": 36,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17954598545898560",
@@ -2947,13 +3591,17 @@ window.ACCOUNTS = {
      "shares": 83,
      "saved": 28,
      "interactions": 135,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18082948325121620",
      "type": "사진",
      "url": "https://www.instagram.com/p/DRjESHhAaOE/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/589067560_777562688661481_7839412042002891917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tz8ri4P0xhcQ7kNvwEkTynG&_nc_oc=AdoR9lWlfOC7HEy5NutoShIXf3BSp21LgR5LC9ohoP7T-9ENa2uKGm1QtNGH_EzxD4U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaRQymcrTOq6texlIhIeqAfAks53sqScY26cai0fpWa3Q&oe=6B38DF12",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/589067560_777562688661481_7839412042002891917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tz8ri4P0xhcQ7kNvwFJ8Xk0&_nc_oc=Adp-PXVIrHP7eJRBLbwbgrlaB7mvqwo_utQuYzqr23uJhyarftsUoD32v90G-Ww46Ak&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbyqstzRnixk2WKwlicozcI6lolJQG1CeCDjnwM18kfuQ&oe=6B38DF12",
      "posted": "2025-11-27T05:19:15+0000",
      "caption": "⏰แจ้งเวลาเปิดทำการวันหยุดนักขัตฤกษ์\n✨วันที่ 25 ตุลาคม/ วันที่ 1 มกราคม✨\n🍑 เวลาทำการของ Xenia Clinic จะมีการเปลี่ยนแปลงดังนี้🍑\nกรุณาตรวจสอบเวลาก่อนเข้ารับบริการท",
      "likes": 2,
@@ -2963,13 +3611,17 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 0,
      "interactions": 4,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18027862865561323",
      "type": "사진",
      "url": "https://www.instagram.com/p/DQ8po81gXZr/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/582439604_765966666487750_7632020522345147710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w2S-G0dPmiAQ7kNvwGQmWxR&_nc_oc=Adpjo_Q6Rp2BfOq3o2d-Eb0-mnO6G20CjRBHYDPKlclqwWW9vAZEDkBuAabhot8ys0Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYHT0kykjW_395Lru4-1lqv8K-6Tg8I1afrT1SU9daMYA&oe=6B38EE87",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/582439604_765966666487750_7632020522345147710_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w2S-G0dPmiAQ7kNvwF-XO-m&_nc_oc=Adqptx8epWJwP8Hum0tDS4Hf9X0Mt8EVFRxE9ZYJm1i_5NbH-xsnBr3XXkXZDdHZpUk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbOBlK6f1Y2KKGFH9kESxxeVYkTKJ2QiuKZtm-4uXL8uQ&oe=6B38EE87",
      "posted": "2025-11-12T07:15:18+0000",
      "caption": "⏰ประกาศเปลี่ยนแปลงเวลาทำการของคลินิก \n✨ตั้งแต่วันที่ 9 พฤศจิกายน 2025 เป็นต้นไป✨\n🍑 เวลาทำการของ Xenia Clinic จะมีการเปลี่ยนแปลงดังนี้🍑\n กรุณาตรวจสอบเวลาใหม่ก่อน",
      "likes": 4,
@@ -2979,7 +3631,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 8,
      "interactions": 15,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17911728585246412",
@@ -2995,7 +3651,11 @@ window.ACCOUNTS = {
      "shares": 73,
      "saved": 54,
      "interactions": 156,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17936374410083945",
@@ -3011,13 +3671,17 @@ window.ACCOUNTS = {
      "shares": 106,
      "saved": 41,
      "interactions": 174,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18062296925075034",
      "type": "사진",
      "url": "https://www.instagram.com/p/DONfoQvgRwB/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/544733576_707678085649942_7772465558459682821_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ebs3riNzX_YQ7kNvwE_TmKv&_nc_oc=AdpVej4_djaYCyiCVxRNUakBsPVRbiTdWohM7AB_NKeq6G50GnqJZHIj1VcpDjU11yE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY9g3WIDHE2LhotWzUq3mDLOmsqYiaJHsLeOD__ih5zAw&oe=6B38C53F",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/544733576_707678085649942_7772465558459682821_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ebs3riNzX_YQ7kNvwEP0JHg&_nc_oc=AdriUHKFbC3ANWnG-d9-q6VYbS8nCj72V783IVgOGebiHmF-B251BqRjfzu5g2RWkrY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbHvXGcOJnY4p9F0SPH657JjTuUma-Usb-Hvdp_QTogbg&oe=6B38C53F",
      "posted": "2025-09-05T06:40:43+0000",
      "caption": "📢ประกาศจากซีเนียร์คลินิก📢\n👉แจ้งการเปิด-ปิดทำการช่วงเทศกาลชูซ็อก👈\n ทางคลินิกเปิดให้บริการ ดังนี้: \n\n⭐วันที่ 3 ตุลาคม (เปิดให้บริการครึ่งวัน)\n‼️วันที่ 6 ตุลาคม (ป",
      "likes": 5,
@@ -3027,7 +3691,11 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 8,
      "interactions": 18,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17935392810080261",
@@ -3043,7 +3711,11 @@ window.ACCOUNTS = {
      "shares": 139,
      "saved": 70,
      "interactions": 264,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17960968715822730",
@@ -3059,7 +3731,11 @@ window.ACCOUNTS = {
      "shares": 62,
      "saved": 52,
      "interactions": 140,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18012395228589886",
@@ -3075,7 +3751,11 @@ window.ACCOUNTS = {
      "shares": 41,
      "saved": 36,
      "interactions": 97,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18066972683278688",
@@ -3091,13 +3771,17 @@ window.ACCOUNTS = {
      "shares": 27,
      "saved": 26,
      "interactions": 76,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18054418922098504",
      "type": "사진",
      "url": "https://www.instagram.com/p/DLlyzBFzsFL/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/514230115_17952516746980990_3217453443110215500_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-KIhAmdzuWUQ7kNvwFdvmeE&_nc_oc=AdotEgSaUBgmXslVNi7V9FPMXOYtSQu6NQffujjxJOX-zrCGaYhXGrVE5D7G7UZMWog&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQapM-GwXSjYxejeks5Kn_6ps3cakUVMGhYG78pK4YRFqA&oe=6B38D7FD",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/514230115_17952516746980990_3217453443110215500_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-KIhAmdzuWUQ7kNvwGj3Ncc&_nc_oc=AdpeR5hHNUFelmmOInW0ec9_QACW4tGxfxs6cMgFfEJXxg5fTff0Mpo5y_I1PjH20wM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbDzHBTExqZ3WWZfE_FpTrdVWZnguRoZuK7i4iXN2mWVA&oe=6B38D7FD",
      "posted": "2025-07-02T03:35:48+0000",
      "caption": "ทางคลินิกขอบคุณลูกค้าทุกท่านที่เข้าร่วมแคมเปญ “แท็กเพื่อนเปลี่ยนผิว” โดย Volnewmer x Xenia Clinic มากๆเลยค่ะ✨❤️\n\n📣สำหรับลูกค้าท่านอื่นที่ยังไม่ได้รับรางวัลในรอบ",
      "likes": 21,
@@ -3107,7 +3791,11 @@ window.ACCOUNTS = {
      "shares": 6,
      "saved": 2,
      "interactions": 34,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18172749001330166",
@@ -3123,7 +3811,11 @@ window.ACCOUNTS = {
      "shares": 35,
      "saved": 21,
      "interactions": 70,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18087662209716817",
@@ -3139,7 +3831,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 3,
      "interactions": 8,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18052636739251676",
@@ -3155,13 +3851,17 @@ window.ACCOUNTS = {
      "shares": 26,
      "saved": 27,
      "interactions": 71,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18065930483294515",
      "type": "사진",
      "url": "https://www.instagram.com/p/DIyOU-ZPaNy/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/492089519_602843042800114_7539906598257044003_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V85w6l63v2YQ7kNvwGN1Ulx&_nc_oc=AdrLKl24O7WZROA9UhIBt-IrUL91JJt5jjjKzvhoNf-jC5PvM1kMlXACwzmqT2H4f7E&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=cZDQ1ezqs_TvVCpQWWcBdw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYP3LR6Yr_8MMgz5VcFI4m8vW2GyTzDlp_UTxoh-EwDJA&oe=6B38D0F5",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/492089519_602843042800114_7539906598257044003_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=V85w6l63v2YQ7kNvwFLzmyK&_nc_oc=AdrFgaqe8reQcgEfPvOOgT3V0msV-DLZxpuEC-GM6EbnkCS68Im4uiUsa2jICdYMaME&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hskcwqp0yZa7JnIq3VWhCw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaN_blH0IHxK8u8jO7Pq1lGVmruiDnsGbunkf0Nk08lPQ&oe=6B38D0F5",
      "posted": "2025-04-23T09:53:05+0000",
      "caption": "ประกาศจากคลินิก❕\n5️⃣ช่วงวันหยุดเดือนพฤษภาคมนี้ คลินิกของเรายังคงเปิดให้บริการตามปกติ\nแต่จะมีการปรับเวลาเปิดทำการเล็กน้อย ดังนี้: ‼️\n\n❕วันที่ 1 พฤษภาคม (วันแรงงา",
      "likes": 8,
@@ -3171,7 +3871,11 @@ window.ACCOUNTS = {
      "shares": 6,
      "saved": 4,
      "interactions": 18,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18009059078720998",
@@ -3187,7 +3891,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 4,
      "interactions": 7,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18050001968344274",
@@ -3203,7 +3911,11 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 6,
      "interactions": 18,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18111300556425410",
@@ -3219,7 +3931,11 @@ window.ACCOUNTS = {
      "shares": 104,
      "saved": 74,
      "interactions": 215,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -3241,7 +3957,7 @@ window.ACCOUNTS = {
    "name": "韓國江南詩麗雅皮膚科",
    "bio": "｜韓國醫美｜首爾醫美｜韓國皮膚管理｜\n🤍XENIA CLINIC 詩麗雅皮膚科🤍\n💌客服時間(韓國時間)：週一~週六9:00~20:00💌",
    "website": "https://line.me/R/ti/p/@986mexfp",
-   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/672327970_17946984675174203_2336450650542302537_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=KxVQqfMadPMQ7kNvwHhvaln&_nc_oc=Adpsg47EpYnH9BswWl-gMgLoLujV9Ydbvvs4kJpYAI8IK01g9hvnJavVt8B1TqZjd2M&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQY8VeNKVyHNiCS1cJ_jR6BHxrSVgHXpqDjcY3PuWvv5FA&oe=6B38C356",
+   "avatar": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/672327970_17946984675174203_2336450650542302537_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=KxVQqfMadPMQ7kNvwGzNlJa&_nc_oc=Adpa10MxWGpKKvOiWPYk3Ikl5JccIZkui5vVcb_z6O1MVb4uB6nnDHVXMcGQQQ23YIM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQbSVg3OR2SA3EHRoGhIuz1pCZclVRNUqyBEeqmZw8lu1Q&oe=6B38C356",
    "followers": 35486,
    "follows": 15,
    "media_count": 1152,
@@ -3251,7 +3967,7 @@ window.ACCOUNTS = {
      "id": "18113781254248900",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DgMbqXzSiYW/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/929480199_1193318233366927_7980957235608985649_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Rc2mBA2hHtgQ7kNvwHS-mZP&_nc_oc=AdrAv6sc9GsI_QtNSu4q5iKyViUC5Z5rSPGe0O14jY4Ls9iAe7QbXsu8sSC9qTHTqnU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_tpa=Q5bMBQLFD91aSUY_QtCqhvkDw7uCijBynkywwbCdTSXiGgQ9DyDlAA9xTsR2oyjl8KSULQrIC6-1go0mbw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYuHBYVaJxEV_nGEvabR9NzE6AXITJ_7Zn_FKPVi7Usfw&oe=6B38F568",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/929480199_1193318233366927_7980957235608985649_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Rc2mBA2hHtgQ7kNvwEESN7N&_nc_oc=AdoP4pk9eluOGy5go3HFVmiUXGJCSbHBkrfUZZUrd1SEAEephbo493Iv29qzUFcyXwc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_tpa=Q5bMBQLBvpPofNZFeot9Sa1r4MKqAbYDbUWG0KLTNMazhe9waMxgDd1dZFmX3_-hzy3-6u2bOFykwWWgnw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQb9EDhG_KRthLvFm_XTE2N3DI5qhjvck882X4_YEgrOfg&oe=6B38F568",
      "posted": "2026-11-26T06:14:50+0000",
      "caption": "【為什麼鳳凰電波與美國音波經常搭配施作？】\n\n肌膚老化，並不只是膠原蛋白流失這麼簡單。\n\n從肌膚的緊緻度，到深層組織的支撐結構，不同層次的老化，需要不同的管理方式。\n\n▍鳳凰電波 Thermage FLX\n著重於膠原蛋白重塑與肌膚緊緻。\n\n▍美國音波 Ultherapy\n透過聚焦式超音波，針對特定深度的組織進行拉提。\n",
      "likes": 5,
@@ -3261,13 +3977,17 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 5,
      "interactions": 15,
-     "avg_watch_ms": 6577
+     "avg_watch_ms": 6577,
+     "skip_rate": 74.2,
+     "total_watch_ms": 11004896,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "18093188588349015",
      "type": "사진",
      "url": "https://www.instagram.com/p/DZCXcpzxD0r/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/711802549_17953683915174203_4267716919035105666_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vl0EfXEDe5wQ7kNvwEuIxET&_nc_oc=AdqaFtCEQlr4Mui8Cw4SNWS3hdXBUL3mr2Qd10aD8EJZ6vtTRntLCy9Jo124UABpQD4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYS2ZtY6Xq2e_mHjS_W3dS7cD37XBYi_n6dgsi7czKCKw&oe=6B38EE57",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/711802549_17953683915174203_4267716919035105666_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vl0EfXEDe5wQ7kNvwGJH0ZC&_nc_oc=Adr_Xk_k7EUTUu20GEsbrCKltIpFqB3-qBx80GxMrAHfYBG_A83Fo6fmGVkDn3OPs4M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbB7x1DQ_iwv0t3NZ5-DtGxMczu5GlJfsLZvtt7e2v0UA&oe=6B38EE57",
      "posted": "2026-06-01T08:42:57+0000",
      "caption": "",
      "likes": 2,
@@ -3277,7 +3997,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 2,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18100696811284175",
@@ -3293,7 +4017,11 @@ window.ACCOUNTS = {
      "shares": 183,
      "saved": 79,
      "interactions": 312,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18023170646650876",
@@ -3309,13 +4037,17 @@ window.ACCOUNTS = {
      "shares": 107,
      "saved": 35,
      "interactions": 178,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17934225627248777",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXtXNC3FAlk/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/685736054_1279723240934957_4700082163688055586_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=D8dkHGFZ5T8Q7kNvwHLMQPa&_nc_oc=Ado_FaLUFA3Mre0fxczG2mfZ58ZqLiWOZRQHSGX7NfImhI6zxZWkX4w9p6QsavID50U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbU-KR_luozsSfTLJfnSF_fBY0x-GyFbD2bx85UVjsBEw&oe=6B38BE13",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/685736054_1279723240934957_4700082163688055586_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=D8dkHGFZ5T8Q7kNvwGm8Pj0&_nc_oc=AdrSgzoVU-GtpA6SMgwZhz8K2v19rE-CSzHWVTR5fkOaH5LPfeqb8hPSyYT6u0uon3g&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZHbUTWUG4cXckAAN9i0EUhyng18wIr74pPX4YstJk40w&oe=6B38F653",
      "posted": "2026-04-29T08:25:21+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n5月因逢韓國國定假日及補假\n本院診療時間將提早於19:00結束\n報到截止時間為17:00\n煩請多加留意，以免耽誤行程🙇🏻‍♀️\n預約或其他問題，歡迎留言或私訊我們ㄛ😘",
      "likes": 5,
@@ -3325,7 +4057,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 5,
      "interactions": 11,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18044445062765523",
@@ -3341,7 +4077,11 @@ window.ACCOUNTS = {
      "shares": 88,
      "saved": 34,
      "interactions": 160,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18083527538242773",
@@ -3357,13 +4097,17 @@ window.ACCOUNTS = {
      "shares": 90,
      "saved": 45,
      "interactions": 180,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18042394724771271",
      "type": "사진",
      "url": "https://www.instagram.com/p/DVKjQ4TjRvD/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/640322127_1230163555890926_2290628989220563834_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kBIVPNaloNoQ7kNvwFv7Y2y&_nc_oc=AdoPoI6P3ywZrU8mykyxaUDeI3mDNDI4tSAE5T5n9Jhb8PVZpxjzL-TePVQKAuXB_Fw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYtmRG2oBkwPWqtwGx39-PkMk_LeC274jywhL222xlMmw&oe=6B38CC14",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/640322127_1230163555890926_2290628989220563834_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kBIVPNaloNoQ7kNvwGBP-8F&_nc_oc=Adppf3SUl9Q_GkuwEPgAisAbUVzKqgSEC1yeCcp4zNo1liqYeaT56QFI9JW5ONzgbhE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ8MFFu3-Oda1F6CR8aKS3f_42mH0m2uvDjrKebMLAoGA&oe=6B38CC14",
      "posted": "2026-02-25T02:54:31+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n3/2(一)因逢韓國國定假日補假\n本院診療時間將提早於19:00結束\n報到截止時間為17:00\n煩請多加留意，以免耽誤行程🙇🏻‍♀️\n預約或其他問題，歡迎留言或私訊我們ㄛ😘",
      "likes": 3,
@@ -3373,7 +4117,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 0,
      "interactions": 5,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17848685787634474",
@@ -3384,18 +4132,22 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n寒冷的冬日為大家送上熱騰騰的2月優惠活動♨️\n\n本月精選項目\n👑EMFACE菲斯波\n同時針對真皮層與肌肉層的鬆弛肌膚進行強力拉提\n👑詩麗雅PRP幹細胞抗老化注射\n利用可長成多樣組織形態的新生細胞組織進，促進肌膚再生並達到根本性抗衰老\n👑PLA煥膚\n白金抗老成分結合 PHA·LHA 溫",
      "likes": 26,
      "comments": 0,
-     "views": 15522,
+     "views": 15523,
      "reach": 6474,
      "shares": 51,
      "saved": 28,
      "interactions": 105,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18527801872064178",
      "type": "사진",
      "url": "https://www.instagram.com/p/DT2jeHpgWBK/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/617714492_1203006388606643_5934945543312987532_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=aSWWvLLtfuAQ7kNvwGJlI3j&_nc_oc=Adro-007TjAkH97kd-CJTKtKm7MxWlrOnJI5KMR5N2KqsfWkFKgGExHHoMuDI79-rIQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZQnOZNzRy16gv0aPvyFrILTTTUa0Fxqe0qCM0sL3Ofkw&oe=6B38C70E",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/617714492_1203006388606643_5934945543312987532_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=aSWWvLLtfuAQ7kNvwFqmX1e&_nc_oc=AdoN5RmD4SxV6detqYbCwKo3x3hDh4embWOHVdf1-EDa0NEZaH3N7dvJPnLIEAUi7uI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZSAmwgwPBz88uUtaGjZZyzzolP4IR6jQ55A1AD3_aM-w&oe=6B38C70E",
      "posted": "2026-01-23T12:00:08+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n詩麗雅於農曆新年期間營業時間將有變動，\n請留意異動後的時間，以免影響您的旅遊行程🙇🏻‍♀️\n\n【春節假期營業時間】 \n🧧 2/16 (一)  10:00 ~ 19:00 \n🧧 2/17 (二)  休診\n🧧 2/18 (三)  10:00 ~ 19:00\n🧧 其餘時間一律照常營業\n\n🧨",
      "likes": 7,
@@ -3405,7 +4157,11 @@ window.ACCOUNTS = {
      "shares": 5,
      "saved": 6,
      "interactions": 18,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17935216749151087",
@@ -3421,7 +4177,11 @@ window.ACCOUNTS = {
      "shares": 11,
      "saved": 17,
      "interactions": 34,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18055332497355848",
@@ -3437,7 +4197,11 @@ window.ACCOUNTS = {
      "shares": 10,
      "saved": 10,
      "interactions": 24,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18121036024563580",
@@ -3448,18 +4212,22 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n迎來2026新年，為大家送上1月優惠活動🤍\n\n❄️單次體驗價\n初訪詩麗雅的顧客可享體驗價優惠⛄\n❄️一日套餐\n多次療程精華濃縮，一次改善肌膚困擾⛄\n❄️特餐優惠活動\n多樣化組合套餐，針對您的需求提供最低價優惠⛄\n\n▶️所有項目價格須另加10%附加稅◀️\n\n🔔詩麗雅小叮嚀\n本院每個月的",
      "likes": 34,
      "comments": 0,
-     "views": 20496,
+     "views": 20497,
      "reach": 7829,
      "shares": 82,
      "saved": 34,
      "interactions": 150,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18078185131982541",
      "type": "사진",
      "url": "https://www.instagram.com/p/DScUz7UjX8B/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/598119778_1177927807781168_5584114107559501814_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FAgcTCiJpHAQ7kNvwHe2_5f&_nc_oc=AdoLof21lug2PWal-iHiCn12MRo6_xB-ntujrrAp399TOJ23ZBlnbvm95e9_KcC-e2Q&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYZap_uCokntBTMG7YJxugDYKtBRd717OFfRzW9hbAXgw&oe=6B38D869",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/598119778_1177927807781168_5584114107559501814_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FAgcTCiJpHAQ7kNvwGEmdKe&_nc_oc=AdpVfsjZVMbcdnyRHS4-DxJTLKOVRSnGStjcGe9vFjZzAGzCtUWaSbDwoketwllzphQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQajYE4mN-tXNx1kIifTN--hh9nJ7HYULNBLr7_QnANiHg&oe=6B38D869",
      "posted": "2025-12-19T11:00:23+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n韓國醫美退稅服務倒數2週‼️‼️\n為了讓大家能及時享受退稅，詩麗雅幫大家準備了⚠️限時線上預付服務⚠️\n只要2025/12/31前在詩麗雅預付儲值，明年才來做醫美也能輕鬆退稅✨\n\n☑️預付儲值截止日: 2025/12/31\n☑️來院使用期限: 預付日起3個月內 (2026.3.31前",
      "likes": 23,
@@ -3469,13 +4237,17 @@ window.ACCOUNTS = {
      "shares": 46,
      "saved": 17,
      "interactions": 86,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18100905763761187",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSKaHnXDdAp/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/597276869_1172835314957084_4736566965480901862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BGlhHC3QTyMQ7kNvwFn34M2&_nc_oc=Adq-zltatLgfK_kporKGS3gkV51sUEoyeUgKPnjDMvN1Xc_zES3QdzC0qu6kekWjhSY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZIyIkrSZTejHCIaZFjiZP5O-PpkIh7zuB7wU-2WY8wwQ&oe=6B38D7E1",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/597276869_1172835314957084_4736566965480901862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BGlhHC3QTyMQ7kNvwGwSiId&_nc_oc=AdrAuGI6P7icegy0fWE7q8ihWZED_LOWFo9bBIoq4SSry8WiyKHEEgTxuLVOojOi0gw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYmKKoqYSjbgXyaUgE_KMVDtt-2uV_SHSIU5x0AdW7haQ&oe=6B38D7E1",
      "posted": "2025-12-12T12:00:26+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n\n⚠️韓國政府正式公告: 醫療美容項目退稅服務將於2025年12月31日結束⚠️\n凡於2025年12月31日前(含當日)之消費皆可享受退稅\n2026/01/01起，醫美相關消費退稅皆不受理\n\n感謝各位顧客一直以來對本院的信任與支持✨\n若造成不便，敬請見諒🙇🏻‍♀️\n\n🎀營業時間🎀\n星",
      "likes": 40,
@@ -3485,13 +4257,17 @@ window.ACCOUNTS = {
      "shares": 24,
      "saved": 5,
      "interactions": 69,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17853695499584632",
      "type": "사진",
      "url": "https://www.instagram.com/p/DRwqLTtDeLm/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/591196724_1165678789006070_8797579562909543801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OcYk-8M10FMQ7kNvwFV5xo8&_nc_oc=Adom-8UgxjN30M_8mro-cJBaVQbXj_o-bqbYPQRGZXI05P5BB7gFYzAu-H1yhl808yE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYtI-N-nIKaEU2Pt0oKtYckeqpKF9JedT4q95r6Uuxwiw&oe=6B38C7BE",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/591196724_1165678789006070_8797579562909543801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OcYk-8M10FMQ7kNvwHDEE3s&_nc_oc=Adp2lyPQN2bpFzIpzWSpvs3xTgpHSvdSuQhmW4qGur0UpWIuyB0O0pM0T1CICK_ZdoA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYZJHJjDJko3Ekxu1wcy0B3Y8W6Hud_4UJBUJTo0t2MTQ&oe=6B38C7BE",
      "posted": "2025-12-02T12:00:29+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科🤍\n\n🎅🏻12/25(星期四)🎅🏻\n營業時間縮短至19:00\n最晚可預約時段為17:00\n\n🎆1/1元旦(星期四)🎆\n營業時間縮短至19:00\n最晚可預約時段為17:00\n\n煩請留意變更後之營業時間🙇🏻‍♀️\n預約或其他問題，歡迎留言或私訊我們ㄛ😘",
      "likes": 5,
@@ -3501,7 +4277,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 3,
      "interactions": 9,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17900085657340595",
@@ -3517,7 +4297,11 @@ window.ACCOUNTS = {
      "shares": 133,
      "saved": 56,
      "interactions": 240,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17951119958905029",
@@ -3528,18 +4312,22 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n為您送上11月的🎉優惠活動通知🎉\n氣溫驟降，大家要多多注意保暖別感冒囉~🥺🫶🏻\n⚠️11/9日起診療時間異動已另行公告，敬請多多留意⚠️\n\n🍂單次體驗價\n出訪詩麗雅的顧客可享體驗價優惠🍄‍🟫\n🍂一日套餐\n多次療程精華濃縮，一天內改善肌膚困擾🍄‍🟫\n\n▶️所有項目價格須另加10%附加稅",
      "likes": 99,
      "comments": 4,
-     "views": 70353,
+     "views": 70354,
      "reach": 10411,
      "shares": 258,
      "saved": 118,
      "interactions": 481,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18048277328361444",
      "type": "사진",
      "url": "https://www.instagram.com/p/DP6NrRhjBGg/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/561477017_1129641995943083_1081750803819130222_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lNxOibEUmXcQ7kNvwEqg6XE&_nc_oc=AdrzbUD9VxSXsuNCKvD0MKgRFhGsIy_h5_DHciwt8AhQEEgA2oWFC6y8zKothZ6Vx7Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYqWC6TfE87FYyDAeaVmh4aD-X5UXnYwfnUToYRoHwSVQ&oe=6B38F410",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/561477017_1129641995943083_1081750803819130222_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lNxOibEUmXcQ7kNvwFkvbpI&_nc_oc=AdrM0Q8BsQg6kqimfB5wWYOKoeT5vFn5BTDzlEXrbT2WMjUZJIehNRctRePlLdPofeQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaNgs8SdG62-xKx8gmDAJ4MVPJMKeQni2szO3T9dj9aFA&oe=6B38F410",
      "posted": "2025-10-17T12:01:04+0000",
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n在此通知各位顧客: 2025/11/9起我們的營業時間有做變更‼️\n\n⚠️變更後診療時間如下⚠️\n✔星期一五 10:00 ~ 21:00 (最後預約時間19:00)\n✔星期二三四 10:00 ~ 19:30 (最後預約時間17:30)\n✔星期六日 10:00 ~ 19:00 (最後預",
      "likes": 26,
@@ -3549,7 +4337,11 @@ window.ACCOUNTS = {
      "shares": 19,
      "saved": 26,
      "interactions": 71,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18106593127589514",
@@ -3560,18 +4352,22 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科👋\n為您送上10月的🎉優惠活動通知🎉 \n⚠️10月初因逢連假期間，營業時間異動已另行公告⚠️\n\n🌷單次體驗價\n初訪詩麗雅的顧客可享體驗價優惠✨️\n🌷一日套餐\n多次療程精華濃縮，一天內改善肌膚困擾✨️\n🌷套餐優惠活動\n多樣化套餐，精準針對各種需求✨️\n\n▶️所有項目價格須另加10%附加稅◀",
      "likes": 92,
      "comments": 2,
-     "views": 63791,
+     "views": 63792,
      "reach": 10691,
      "shares": 195,
      "saved": 121,
      "interactions": 412,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17908450968219311",
      "type": "사진",
      "url": "https://www.instagram.com/p/DON9XTVD0SV/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/542690767_1094065506167399_1020427678191047046_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RF8ddJCMvQ8Q7kNvwGce9C9&_nc_oc=Adp9jnt6PNFp3ZH3JLHn-ZPKr5ZcnDsy-2PvHV_AvNM-Gakt96JkHS9Ta7c2czn73RA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZv7ktsPF-MJ-QjhlI6RAj0h7pHOyDRtMZhtrq0qNJwRw&oe=6B38C286",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/542690767_1094065506167399_1020427678191047046_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RF8ddJCMvQ8Q7kNvwFab8yZ&_nc_oc=Adqx4atZkqfJ5q9dwbrnS8PQoGcZV7z36kSum_-swMoBbZEXUcFZ54PItTGlUBKvqrA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZwlW1hFUwWjDGWaq_KmD-iinj5waBbxUTlsJnBTW1_pw&oe=6B38C286",
      "posted": "2025-09-05T11:00:33+0000",
      "caption": "您好~這裡是韓國首爾江南的詩麗雅皮膚科👋\n\n⚠️10月韓國連假詩麗雅營業時間公告⚠️\n🕊️10/3  診療時間縮短 (10:00-18:00)\n🕊️10/4  正常診療 (10:00-17:00)\n🕊️10/5-10/6  休診\n🕊️10/7-10/9  診療時間縮短 (10:00-18:00)\n\n預約或其他問題，歡迎",
      "likes": 14,
@@ -3581,7 +4377,11 @@ window.ACCOUNTS = {
      "shares": 12,
      "saved": 18,
      "interactions": 44,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18099635926614260",
@@ -3592,12 +4392,16 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國江南詩麗雅皮膚科🤍\n韓國的天氣開始漸漸轉涼，9月正是訪問韓國的大好時機呢⭐\n吃喝玩樂之際，別忘了來詩麗雅做皮膚管理放鬆一下喔~😉\n\n🎇詩麗雅幹細胞注射\n以自體再生細胞根本性抗衰老💫\n🎇ONDA套餐\n利用極短波緊緻肌膚並重塑膠原蛋白再生💫\n🎇鈦提升套餐\n3重波長兼顧美白與肌膚彈力💫\n🎇新美版超聲刀2代套餐",
      "likes": 97,
      "comments": 0,
-     "views": 60777,
+     "views": 60778,
      "reach": 11016,
      "shares": 187,
      "saved": 82,
      "interactions": 367,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18382908445124051",
@@ -3613,13 +4417,17 @@ window.ACCOUNTS = {
      "shares": 66,
      "saved": 44,
      "interactions": 169,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18054199295385760",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DMw2GxkRxhZ/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/526327877_17913892269174203_5034077593472808377_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xTSkorF5Z6UQ7kNvwGfTSXy&_nc_oc=Adp5y93ao1c__wW2vN0ZS0vH7S0fcxxVxST4AxhuVrAScawg2_9WqtHKyRXAmeJ8pQc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_tpa=Q5bMBQJfgnPN3CYJuLNjcq-Obp5UAnPbcyDp8RrV0oNRgpLWYmkDs_v-RIe4GBTdCJNY6lo0X35NsNpwIw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbpsgGUPEA1DrHCFx7Yr3-t0XDwuSAIK0VRJXhBnf8h6w&oe=6B38F18F",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/526327877_17913892269174203_5034077593472808377_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xTSkorF5Z6UQ7kNvwFjqGp5&_nc_oc=AdrwyW_c7GEmzluVUlD6QDevVQDHWXL6_5HAsVeMEYlYFQhUMqPhztDMuZw7vDsQ6Y0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_tpa=Q5bMBQIqyt_YzzhK1f0zNJWcsEPv_l7zG3BERacwbU_s9PTCHBAnFtzqTAZjTp-Y76tlbQ3BpPEEKLvrRg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZJlhqPI8OGCi7Ac1r4hTWVEKUErcQl0xjndP6H359uHQ&oe=6B38F18F",
      "posted": "2025-07-31T07:08:05+0000",
      "caption": "",
      "likes": 6,
@@ -3629,13 +4437,17 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 1,
      "interactions": 9,
-     "avg_watch_ms": 4329
+     "avg_watch_ms": 4329,
+     "skip_rate": 86.7,
+     "total_watch_ms": 28088231,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "17893235601276345",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DMw2CWrxrCK/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/526303475_17913892143174203_1462605885417036916_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fAp7fY7aVnsQ7kNvwEcWE9i&_nc_oc=Adqp6G2iGMg2Hvy45D2n640oD_xHh44_oa1_asgiGdS7d8G_svtI3eVEJB22XLYYqaE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4OYxiLKrdmShkJq5GAJI4g&_nc_tpa=Q5bMBQKaWvwBHmn82adfUnSbuDYPvsVZuEO3SQf-gP_OlkzCKE_JZHnrswrixh0omwY-eQBrimOc-Axpuw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYRZaMWpLIfkV-37RKgo2hcSnj_ROgaCmmBurCrHu3vYw&oe=6B38F1BB",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/526303475_17913892143174203_1462605885417036916_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fAp7fY7aVnsQ7kNvwEvnQ00&_nc_oc=AdqJwPoo6TfKy9Rm3wsGGO70cjfNDuWmb7g9Y8pG1UDGiWpTI9y1eq9c4vmVhPBiLvc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=byfdwlx8KnkrEW_6cxfHbQ&_nc_tpa=Q5bMBQK4cfBPXKWbhcfSXyINrymtmx6tmkrzLgk1UHWR_RfqaubetE_sHgEmdRug3OF0_EOnk_dP_GFwTw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZoQ-7ca31gqalQcB3I7PCLgNseb_klscYvLxCB5VGOrQ&oe=6B38F1BB",
      "posted": "2025-07-31T07:07:27+0000",
      "caption": "",
      "likes": 3,
@@ -3645,7 +4457,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 3,
      "interactions": 8,
-     "avg_watch_ms": 5374
+     "avg_watch_ms": 5374,
+     "skip_rate": 83.2,
+     "total_watch_ms": 42692267,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "18082664905700050",
@@ -3656,12 +4472,16 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國首爾江南的詩麗雅皮膚科👋\n為您送上8月的🎉優惠活動通知🎉 \n炎炎夏日趕快來詩麗雅避暑順便變漂亮吧☀️😎\n\n🔥詩麗雅幹細胞注射\n以自體再生細胞根本性抗衰老‼️\n🔥鈦提升套餐\n3重波長兼顧美白與肌膚彈力‼️\n🔥ONDA套餐\n利用極短波緊緻肌膚並重塑膠原蛋白再生‼️\n🔥新美版超聲刀2代套餐\n改良獨家技術，針對",
      "likes": 87,
      "comments": 6,
-     "views": 67098,
+     "views": 67099,
      "reach": 11941,
      "shares": 217,
      "saved": 135,
      "interactions": 446,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17945938205878063",
@@ -3672,12 +4492,16 @@ window.ACCOUNTS = {
      "caption": "您好~這裡是韓國首爾江南的詩麗雅皮膚科👋為大家大家送上七月的🎉優惠活動通知🎉\n詩麗雅努力地為大家準備了很多新項目\n這個七月一起來詩麗雅變漂亮吧☺️ \n\n🤍詩麗雅幹細胞注射\n以自體再生細胞根本性抗衰老✨️\n🩷鈦提升套餐\n3重波長兼顧美白與肌膚彈力✨️\n🤍ONDA套餐\n利用極短波緊緻肌膚並重塑膠原蛋白再生✨️\n🩷新美版超聲",
      "likes": 66,
      "comments": 0,
-     "views": 30125,
+     "views": 30126,
      "reach": 11050,
      "shares": 164,
      "saved": 82,
      "interactions": 312,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18057846932338849",
@@ -3688,12 +4512,16 @@ window.ACCOUNTS = {
      "caption": "您好，😍這裡是詩麗雅皮膚科～☺️\n為您送上揭開六月序幕的活動通知！🎊🎊\n🧐請來體驗更加優惠的詩麗雅特價專案吧！🧐\n\n🤍瘦臉針 韓國產 50u(分裝) 9,000韓元\n🩷除皺針 韓國產 1個部位 9,000韓元\n\n➡所有施術需繳納 10%的附加稅。🥰",
      "likes": 83,
      "comments": 1,
-     "views": 27138,
+     "views": 27139,
      "reach": 12373,
      "shares": 174,
      "saved": 114,
      "interactions": 372,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18068837320769534",
@@ -3709,7 +4537,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 8,
      "interactions": 21,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18058357658141380",
@@ -3720,12 +4552,16 @@ window.ACCOUNTS = {
      "caption": "5️⃣ 5月限定活動‼️\n\n💆🏻‍♀️迎接充滿朝氣的季節，\n獻給妳最特別的肌膚禮物✨\n\n✨ 單次體驗價開放中！\n輕鬆入門，溫和重啟妳的肌膚狀態\n\n✨ One Day 體驗組登場！\n忙碌生活中的小確幸，給自己一天專屬寵愛\n\n✨ 本月特惠 !\n我的專屬 Skin Boost 套餐\n根據膚況自由搭配療程，\n客製化組合＋超值價",
      "likes": 74,
      "comments": 0,
-     "views": 26679,
+     "views": 26680,
      "reach": 13001,
      "shares": 151,
      "saved": 80,
      "interactions": 305,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -3747,7 +4583,7 @@ window.ACCOUNTS = {
    "name": "Xeniaclinic | Korean Skincare Seoul Gangnam",
    "bio": "Xenia Clinic\n6th floor, 69 Road 10, Gangnam-daero, Seocho-gu, Seoul, Republic of Korea \n💌 Whatsapp : +821027694410",
    "website": "https://wa.me/+821027694410",
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/682999690_17971182159044634_6641159490162813017_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vXeewhBC2O4Q7kNvwG3CESH&_nc_oc=Adodfc5PCG50e8aNtLTF3ZT9FJCoN_TKXIjy3zUDEhcxRttjCmAniWWZhALhrSK0ocw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQaV9plOBbDFWPtJKgcX6ZVAMto1EdR965RpKr4fBq_G4Q&oe=6B38C54F",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/682999690_17971182159044634_6641159490162813017_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vXeewhBC2O4Q7kNvwErWNou&_nc_oc=AdoT-MJJXD9y5jOH36VqjDIp5qEi8FGFw8o1ybh4QbDyhoxDZPGd9FfDS1ZpT7e4Gfs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQYDTIevqoXiPvinLekewdveeBH49bsEbxEahiTLTN65pg&oe=6B38C54F",
    "followers": 53811,
    "follows": 15,
    "media_count": 2593,
@@ -3767,13 +4603,17 @@ window.ACCOUNTS = {
      "shares": 30,
      "saved": 32,
      "interactions": 95,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18117827878660088",
      "type": "사진",
      "url": "https://www.instagram.com/p/DXvKO_Vjyqd/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/684828442_17971179402044634_210216222587980374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fiZ1pabkn4kQ7kNvwERzUMg&_nc_oc=Adq5Ay7EunQfQvS1A5eXMc09tt2UZ7ElPl48MvQxHXbKW_k-ZlnweshIu4IeyAFrCIA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZ4zPe-m9tbFGHhtdC-wu04Y3hgfiP8VZcO27XoAVxyQg&oe=6B38CC89",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/684828442_17971179402044634_210216222587980374_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fiZ1pabkn4kQ7kNvwGjhBYw&_nc_oc=AdpgWFVtGU1onV84x64p-yVn9GpAPYaNXelf0u_-7YPUYmFdMzUWerN2FkJuvVU1mgw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYYb9STClqwiLEBW7RC-7xS2I9eHzZJvNVmdn9_Q4l0Rw&oe=6B38CC89",
      "posted": "2026-04-30T01:10:47+0000",
      "caption": "[Notice of Reduced Hours in May]\n\nHello from Xenia Clinic ✨\n\nWe’d like to inform you of adjusted clinic hours due to public holidays in May 📢\n\nIf you’re plannin",
      "likes": 9,
@@ -3783,7 +4623,11 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 15,
      "interactions": 32,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18167930449423798",
@@ -3799,7 +4643,11 @@ window.ACCOUNTS = {
      "shares": 44,
      "saved": 63,
      "interactions": 165,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18001726022734332",
@@ -3815,13 +4663,17 @@ window.ACCOUNTS = {
      "shares": 39,
      "saved": 43,
      "interactions": 126,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17956562334058082",
      "type": "사진",
      "url": "https://www.instagram.com/p/DUC05IED3uR/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/623441259_17959791168044634_1024276200327259947_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yquoqv4BP-IQ7kNvwEjMJCF&_nc_oc=AdqxGQ8xUGvMoS0w9sdCUj5elrxfzZHlsjCoFDs_2Ypr5hh3QQ2h9dzQuJnLcEdFpE0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbjf5wuH85yOkUjyT5TA7VxDA508zVhr5Y1zaqS_RS56A&oe=6B38C6EB",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/623441259_17959791168044634_1024276200327259947_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yquoqv4BP-IQ7kNvwE8_g1u&_nc_oc=AdqZ0WtDUbhWlbDVx4XEndk8WAyLjNWZ0sIEO1XRwtKWOYBAM-woF9J9U9pbqDB_o1M&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYGUBreqBCBRhjPkWPLh0ozaa0nLyfC8tcfwk2HD9Uj5w&oe=6B38C6EB",
      "posted": "2026-01-28T06:24:20+0000",
      "caption": "🐴✨ Lunar New Year Clinic Schedule ✨🐴\n\nPlease note our adjusted working hours during the Lunar New Year holiday:\n\n🧧 February 17 (Tue): Closed\n🕙 February 16 (Mon)",
      "likes": 5,
@@ -3831,7 +4683,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 7,
      "interactions": 14,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18004401323836980",
@@ -3847,13 +4703,17 @@ window.ACCOUNTS = {
      "shares": 15,
      "saved": 23,
      "interactions": 59,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18350702914201982",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSb4UMZjxvB/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/599960982_17955330792044634_6817731286537047434_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XiqbLJkmScMQ7kNvwHE8dZV&_nc_oc=AdqKd_NpWBNsbIEG2nIMF1Go2otMZ2g1elb1JyBtOLp9UkDxYzgGbP0MjOifFK3LIRI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaTsCebdHspT0hFma6T__oL55461VDuJaNtF1hDC00-3w&oe=6B38EB0E",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/599960982_17955330792044634_6817731286537047434_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XiqbLJkmScMQ7kNvwFnjsZZ&_nc_oc=Adq0BvTdlMSBXbQO6EGPmYOD0Yk3C47f_cFIZ7P9eCjQh0hRqpgqumZNUeJOpteJVlM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZuQIiYn4_Zx-ANVWHEPZPNHD5k84pChhq9zjZsXvQnWw&oe=6B38EB0E",
      "posted": "2025-12-19T06:51:23+0000",
      "caption": "📢 Tax-Free Deadline Approaching — Only 2 Weeks Left!\n【Xenia · Remote Tax-Free Prepayment Service】\n\n✈️ Not in Korea? No problem! Apply online in advance.\n\nBy mak",
      "likes": 13,
@@ -3863,13 +4723,17 @@ window.ACCOUNTS = {
      "shares": 9,
      "saved": 17,
      "interactions": 39,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18085215034851497",
      "type": "사진",
      "url": "https://www.instagram.com/p/DSJ7O2RD662/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/589199860_17954563521044634_4396035710651653340_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hVq4KHrswq0Q7kNvwGaJcAW&_nc_oc=Adr74hqdvhdCJmyIl_RB1uuXk1AV3tiWurfIpwX6u6QGnbRtw3ZwlCmiVVSSbK5nE-E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY4gnbwI4iU8gbRYC_6qnw3wxdTrvb2YDx16tu3kgqYVA&oe=6B38EFD0",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/589199860_17954563521044634_4396035710651653340_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hVq4KHrswq0Q7kNvwGeQl3C&_nc_oc=Adqj31V7OXYNE7-PppvPvxgEqt7M0-7IKD1Ha0wB2eqQJwGmHwMCISwQOmq8XS8bIkk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb0TopwzQGznNCyVVQsjNy_9mYMoaXhkw9vAAmMA7MvBg&oe=6B38EFD0",
      "posted": "2025-12-12T07:30:32+0000",
      "caption": "📢 Important Notice for Our Customers\nPlease be advised that our Tax-Free service will no longer be available starting December 31, 2025.\nWe sincerely apologize ",
      "likes": 31,
@@ -3879,13 +4743,17 @@ window.ACCOUNTS = {
      "shares": 54,
      "saved": 6,
      "interactions": 94,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17897583516205718",
      "type": "사진",
      "url": "https://www.instagram.com/p/DRyWzI2D2X5/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/588009180_17953591137044634_6184039749092293011_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fLVAkzz2xOsQ7kNvwHTUcmP&_nc_oc=AdoIKUsQoUTUJyVMXoDi8dAHd4NyiJYxv2YDojTfknKsMTSQbxfbKiv66ZDd4Mp_fow&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbznoH10z0qjzl0J2tV4c3P2OoLIlbEErMD-73NcbAscA&oe=6B38E27C",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/588009180_17953591137044634_6184039749092293011_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fLVAkzz2xOsQ7kNvwHA3u9n&_nc_oc=Adpzm1biJZm3Rm1-Gcat-6CO851bNnHNFVdkKr1ZWshe0C1oq06XA92Jv6sC3IXHSZ0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYUXPgzGVadULfFwy091wdmWnEMUwEDbZAL6n3uf_GBhw&oe=6B38E27C",
      "posted": "2025-12-03T03:49:39+0000",
      "caption": "🎄 Holiday Hours Notice 🎄\n\nPlease note that our clinic will have shortened hours on the following dates:\n\n- December 25, 2025 (Christmas Day)\n- January 1, 2026 (",
      "likes": 2,
@@ -3895,13 +4763,17 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 8,
      "interactions": 12,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18048043697400987",
      "type": "사진",
      "url": "https://www.instagram.com/p/DQ8qDhKEyEY/",
-     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/580836031_899773876543904_4367340727403971539_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6DHmsRfJIiwQ7kNvwHWzZ0Q&_nc_oc=Ado22hH_ibuNmIJEHCBAtcIslvHeGjMqmsGL8M36AVrigLQRZx9jsJLtTnCDtrzELI0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZG4QvPsgFz0FeclUvDMo30HNOzeH6NM_SWYmv-un8w2w&oe=6B38C072",
+     "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/580836031_899773876543904_4367340727403971539_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6DHmsRfJIiwQ7kNvwFuoYgh&_nc_oc=Adr0aiy7LO7aUp1hDYMwOeCAnbpqCFheel40_fJo5jCJDqe3vBomwu2ssWDlOHgrOac&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb_AqvUhZTi5j3ifUvWOQ6yH1nXz55krGncV9seBxXuIQ&oe=6B38F8B2",
      "posted": "2025-11-12T07:18:56+0000",
      "caption": "⏰ Updated Hours Alert!\nWe’ve made some changes to our operating hours to serve you better.\nPlease check our new schedule below and plan your visit accordingly, ",
      "likes": 16,
@@ -3911,7 +4783,11 @@ window.ACCOUNTS = {
      "shares": 4,
      "saved": 17,
      "interactions": 38,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18083056013058175",
@@ -3927,7 +4803,11 @@ window.ACCOUNTS = {
      "shares": 50,
      "saved": 35,
      "interactions": 138,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18060349304374299",
@@ -3943,7 +4823,11 @@ window.ACCOUNTS = {
      "shares": 41,
      "saved": 59,
      "interactions": 158,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18181419652334327",
@@ -3954,12 +4838,16 @@ window.ACCOUNTS = {
      "caption": "🥰Looking for XENIA influencers🥰\n\n🩵Those who has Instagram/TikTok/Twitter/Youtube accounts\n🩵Those who can upload to their own SNS\n🩵Those who can receive treatmen",
      "likes": 138,
      "comments": 9,
-     "views": 60172,
+     "views": 60177,
      "reach": 6933,
      "shares": 77,
      "saved": 74,
      "interactions": 298,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18051635066183938",
@@ -3975,7 +4863,11 @@ window.ACCOUNTS = {
      "shares": 34,
      "saved": 69,
      "interactions": 152,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18043800260302933",
@@ -3991,7 +4883,11 @@ window.ACCOUNTS = {
      "shares": 15,
      "saved": 54,
      "interactions": 146,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18103153558540129",
@@ -4007,7 +4903,11 @@ window.ACCOUNTS = {
      "shares": 40,
      "saved": 84,
      "interactions": 193,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18041409122548583",
@@ -4023,7 +4923,11 @@ window.ACCOUNTS = {
      "shares": 1,
      "saved": 5,
      "interactions": 14,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18105936973504902",
@@ -4039,7 +4943,11 @@ window.ACCOUNTS = {
      "shares": 3,
      "saved": 37,
      "interactions": 93,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18089378395615550",
@@ -4055,13 +4963,17 @@ window.ACCOUNTS = {
      "shares": 32,
      "saved": 35,
      "interactions": 126,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17966608586882448",
      "type": "사진",
      "url": "https://www.instagram.com/p/DJJYeR3vMbk/",
-     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/494350790_671157229405571_5140738398087147233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UTZ6vMhnwC0Q7kNvwEWIdSj&_nc_oc=AdogWdyDXBQV1HxPXY0ap4sZ2zBYTXkGUKKgMJ1Kx8Lg7chBfxT_p7mw4GUPZpHz7Kg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZizg9LmGInGHBiTDfBWOimhuFFeNp4l3POtIyvTYSosQ&oe=6B38EEF2",
+     "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/494350790_671157229405571_5140738398087147233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UTZ6vMhnwC0Q7kNvwEuwomf&_nc_oc=AdoFrGO1hh_S5b_PJJ6c6fI54Hvgg_oA2hPcUg76Zf43H9nOrdP_rlEGmyKufVKaNqg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb1mIa85bCsE8A_pNJtCCzkfws7ScFkx0oIqXbXozZrPg&oe=6B38EEF2",
      "posted": "2025-05-02T09:44:16+0000",
      "caption": "🤍Notice from Xenia Clinic🤍\n5️⃣ During the upcoming May holidays, our clinic will be open as usual, but please note the following changes to our operating hours:",
      "likes": 12,
@@ -4071,13 +4983,17 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 8,
      "interactions": 20,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17984407697674454",
      "type": "사진",
      "url": "https://www.instagram.com/p/DIyO3EwP0qV/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/492158614_662344483620179_5293437358845743988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=M6I2xarGLgwQ7kNvwFx9oJg&_nc_oc=AdoIlxnLCiQ1RBdxzGeNYta7YwlL4kZ0AMeYito_lCE7XjHRgAH6m1YZ9lbFkKIh5pI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=jLpDjesb2RIrvAsfwnxRdg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY_yh_giTSOp3Soso63DZAqh4VYrwChoDJBrOq7XNHHOw&oe=6B38E5FA",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/492158614_662344483620179_5293437358845743988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=M6I2xarGLgwQ7kNvwG6WBIU&_nc_oc=AdqGrKRO7u_lm1kV4jYawMelAIrufc71u_TR1whvOFQBdcWk9kP8dXOtrcXeSkDfj2g&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JlZDnlO_HkqegnvGuQiiCg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY6Yf6VUHHM8BxSVsFFrSDkE-G9l-B2cIKdSOMkhs8LEA&oe=6B38E5FA",
      "posted": "2025-04-23T09:57:44+0000",
      "caption": "🤍Xenia Clinic Notice🤍\n5️⃣During the upcoming May holidays, our clinic will remain open as usual,\nwith adjusted operating hours on the following dates❗️\nMay 1 (L",
      "likes": 8,
@@ -4087,7 +5003,11 @@ window.ACCOUNTS = {
      "shares": 2,
      "saved": 7,
      "interactions": 17,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18045648362598438",
@@ -4103,7 +5023,11 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 27,
      "interactions": 53,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17964718523899767",
@@ -4119,7 +5043,11 @@ window.ACCOUNTS = {
      "shares": 8,
      "saved": 17,
      "interactions": 37,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17960368280868621",
@@ -4135,7 +5063,11 @@ window.ACCOUNTS = {
      "shares": 69,
      "saved": 85,
      "interactions": 270,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18050822516192096",
@@ -4146,12 +5078,16 @@ window.ACCOUNTS = {
      "caption": "Lhala Peel 69,000KRW\n\nA 4th-generation peeling with minimal skin irritation at pH of 5.5,\nsuitable for sensitive or thin-skinned clients\n\nWhat is Lhala Peel?\nIt",
      "likes": 19,
      "comments": 0,
-     "views": 25171,
+     "views": 25173,
      "reach": 15400,
      "shares": 12,
      "saved": 42,
      "interactions": 73,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18053434693905714",
@@ -4167,7 +5103,11 @@ window.ACCOUNTS = {
      "shares": 45,
      "saved": 103,
      "interactions": 262,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18034856471566919",
@@ -4183,7 +5123,11 @@ window.ACCOUNTS = {
      "shares": 21,
      "saved": 67,
      "interactions": 169,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "17996099057763145",
@@ -4194,12 +5138,16 @@ window.ACCOUNTS = {
      "caption": "Advantages of PicoSure Toning✨✨✨\n1. Delivers intense energy in an extremely short time (one trillionth of a second)\n2. KFDA and FDA approved PicoSure\n3. Precise",
      "likes": 20,
      "comments": 0,
-     "views": 24590,
+     "views": 24591,
      "reach": 15632,
      "shares": 7,
      "saved": 25,
      "interactions": 52,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18113811844449437",
@@ -4215,7 +5163,11 @@ window.ACCOUNTS = {
      "shares": 32,
      "saved": 78,
      "interactions": 191,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     },
     {
      "id": "18015932645675476",
@@ -4231,7 +5183,11 @@ window.ACCOUNTS = {
      "shares": 7,
      "saved": 29,
      "interactions": 86,
-     "avg_watch_ms": null
+     "avg_watch_ms": null,
+     "skip_rate": null,
+     "total_watch_ms": null,
+     "reposts": null,
+     "follows": null
     }
    ],
    "history": [
@@ -4278,7 +5234,7 @@ window.ACCOUNTS = {
    "name": "Dol & Mun",
    "bio": "東京・代官山 ✈︎ ソウル 🇰🇷\n月イチ弾丸ソウル🎀\n見た目ギャル、育ちはお嬢、中身はポンコツ\n🤖 AIバーチャルクリエイター｜OTENA明洞皮膚科とコラボ中",
    "website": null,
-   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958216985_17903149230479380_7944323431097354061_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Q7L8GCz-1UcQ7kNvwEKie8a&_nc_oc=AdpyWI9iQqqqCjm4vQp0d05jFJXBzyNbnMvSDVA1YbIhiLEcd5TDzlIfWfEEDyTZy_I&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=Qt9oZurYG5QHrFpXOuIs7Q&oh=00_AQaW70nn3X4-1EU-29IxovTAiBUzsnRfgyx77e-95pkJRQ&oe=6B38F474",
+   "avatar": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958216985_17903149230479380_7944323431097354061_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Q7L8GCz-1UcQ7kNvwFJOY6F&_nc_oc=Adro1R2bjdBKAysc7LSvTCJY3QTOxumMPd0DwqzXHDRPrXBf2Ybk06sRCbPfSpJ0Qs8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AGaHXAAEAAAA&_nc_gid=IzEGRikYVtSq7YMLwhiYdg&oh=00_AQapNY2i7GkID0Ilqa3I75TJG-5Y0b7alkJOt3Sm6ZjOGw&oe=6B38F474",
    "followers": 0,
    "follows": 0,
    "media_count": 2,
@@ -4288,23 +5244,27 @@ window.ACCOUNTS = {
      "id": "18108273749048550",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/DhfNuHhKve8/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/972861312_1909206917448053_4121073317238442904_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KjfDrP09e_oQ7kNvwH_aCnx&_nc_oc=Adoe5ID8HcZ-jdBPkHbZBLssWifDveZKCX_dN6r70B1A09Igq8OIWwfNioEFiNJYkdw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7LJfyyu1qNxCdXZrSkVBSw&_nc_tpa=Q5bMBQIZFyoqvTcZ5DWTQV_Vo1WIDpNFSf1sS_D_tstOw6AmZ0i_s0NrMF4YtSE1uP2TRDnN1UYlhROhqA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbypLqwqSyqAT7d-fTeTnTEVr2-PEYJwiHdCMXLLJ8CnQ&oe=6B38D9C8",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/972861312_1909206917448053_4121073317238442904_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KjfDrP09e_oQ7kNvwErD_sA&_nc_oc=Adr3MQTcTBUz1-ej9vA_L5f_gj52-g_XYiPA7d2UwRlHTRadSuDwpAGM3aWlc-rUMZE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ZRmePV-8udcTfckMBKz7Jw&_nc_tpa=Q5bMBQIK3CkgZx0mMq-ZJ-XkfAlmiXWgjCuOtOO3f12i9oM4vpF83Av9sXUKyKC5n6vVr2XIHvFD2ENfcw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZUbVGAJ9pvhsyhgEX8FJMWYvCE4APbJQxaqDimECUH0g&oe=6B38D9C8",
      "posted": "2026-12-28T11:00:04+0000",
      "caption": "構ってくれないからって撃たないでほしい。\n本人はノーダメージ、髪だけ終わった。\n\n#流行りのやつ #カップル #彼氏 #年末 #日常",
      "likes": 0,
      "comments": 0,
-     "views": 185,
+     "views": 187,
      "reach": 169,
      "shares": 0,
      "saved": 0,
      "interactions": 0,
-     "avg_watch_ms": 5615
+     "avg_watch_ms": 5641,
+     "skip_rate": 39.4,
+     "total_watch_ms": 964623,
+     "reposts": 0,
+     "follows": null
     },
     {
      "id": "18104836910441650",
      "type": "릴스",
      "url": "https://www.instagram.com/reel/Dhe_E-2R5Qw/",
-     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/985590883_17903186466479380_1099390539285057796_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0fwOz5d6JLgQ7kNvwG6o5_a&_nc_oc=AdpyaA46S_YKKTYFqIUU5IoIrLZ3UmxDO47dLhw1fH4ltrc2xrXP3Tc1kVcoa1KVTyQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7LJfyyu1qNxCdXZrSkVBSw&_nc_tpa=Q5bMBQIPL8v3YUcwlPRDCTWALeCHxXADPuTyVGAHjhysnxXVNtxsz4SlJbX5mYBSlDpBtVKmwdl5AH-vYQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQbQIerAxnBBZ2z8i-IsqgrRM3xe-I5T1FGWIibLPLFR7g&oe=6B38ED8A",
+     "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/985590883_17903186466479380_1099390539285057796_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0fwOz5d6JLgQ7kNvwGjzGSq&_nc_oc=Adox4CtYEBzhWo8DQoTE-A5DT1kIspJ8OwtKIzAGMVsq2VNeDvQ8AxTo2HwCbHbx3DQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=ZRmePV-8udcTfckMBKz7Jw&_nc_tpa=Q5bMBQL-9hEXIqZjfDD_XufRktFnnZ0kyD5-A1-BpEiNT5EBQXW5CjnqNdPU8oueJLb1IJEMNwGpDdwNpg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQa3cekaACN9-iWSqzZnAIiaJxYILPVj7qkcWMDiVsBHmQ&oe=6B38ED8A",
      "posted": "2026-12-28T07:39:54+0000",
      "caption": "すっぴんの私、どこ行った？😂 どっち派？\n#変身メイク #ギャルメイク #すっぴん",
      "likes": 2,
@@ -4314,7 +5274,11 @@ window.ACCOUNTS = {
      "shares": 0,
      "saved": 1,
      "interactions": 4,
-     "avg_watch_ms": 4754
+     "avg_watch_ms": 4754,
+     "skip_rate": 69.2,
+     "total_watch_ms": 513503,
+     "reposts": 1,
+     "follows": null
     }
    ],
    "history": [
