@@ -50,6 +50,7 @@
   .who b{display:block;font-size:15px}
   .who small{color:var(--sub);font-size:12.5px}
   .tag{display:inline-block;font-size:11.5px;color:var(--sub);background:var(--sand);border-radius:6px;padding:0 7px;margin-left:4px}
+  .tag.tt{background:#1B1B1F;color:#fff}.tag.ig{background:#F7E3EA;color:#8E2A52}
   .tag.ai{background:#F6E9D4;color:#7A5A26}
   .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
   .nums div{font-size:12px;color:var(--sub)}
@@ -90,14 +91,13 @@
   <p class="lede" id="lede">불러오는 중…</p>
 
   <div class="bar">
-    <div class="seg" role="tablist" aria-label="병원">
+    <div class="seg" role="tablist" aria-label="보기">
       <button role="tab" data-g="all" class="on" aria-selected="true">전체</button>
-      <button role="tab" data-g="ai" aria-selected="false">AI 인플루언서</button>
-      <button role="tab" data-g="오테나" aria-selected="false">오테나</button>
-      <button role="tab" data-g="세니아" aria-selected="false">세니아</button>
-      <button role="tab" data-g="기타" aria-selected="false">기타</button>
+      <button role="tab" data-g="ig" aria-selected="false">인스타</button>
+      <button role="tab" data-g="tt" aria-selected="false">틱톡</button>
+      <button role="tab" data-g="hood" aria-selected="false">옆집사람들</button>
     </div>
-    <div class="plat"><span>인스타그램 연결됨</span><span class="off">틱톡 연결 준비 중</span></div>
+    <div class="plat"><span>인스타그램 연결됨</span><span id="ttState">틱톡 공개 숫자</span></div>
   </div>
 
   <dl class="sum" id="sum"></dl>
@@ -105,51 +105,52 @@
   <section class="detail" id="detail" hidden></section>
 </div>
 
-<script>document.write('<script src="../data/accounts.js?v='+Date.now()+'"><\/script>');</script>
+<script>document.write('<script src="../data/accounts.js?v='+Date.now()+'"><\/script><script src="../data/tiktok.js?v='+Date.now()+'"><\/script>');</script>
 <script>
 (() => {
-const DATA = window.ACCOUNTS || {accounts: []};
+const DATA = window.ACCOUNTS || {accounts: []}, TT = window.TIKTOK || {accounts: []};
 const COUNTRY = [[/(_|\.)tw$/, '대만'], [/(_|\.)th$/, '태국'], [/(_|\.)jp$/, '일본'], [/(_|\.)en$/, '영어권'], [/(_|\.)cn$/, '중화권']];
 // AI 인플루언서 계정. 뒤쪽 셋은 아이디를 바꾸기 전 이름(다음 수집 때 새 이름으로 바뀐다)
-// true면 AI 인플루언서 계정 4개만 보여 준다(2026-12-28 요청). 병원 계정까지 다시 보려면 false로 바꾼다
+// 인스타는 AI 인플루언서 4개와 옆집사람들만 보여 준다(2026-12-29 요청). 병원 계정까지 다시 보려면 false로 바꾼다
 const ONLY_AI = true;
+const HOOD = {'seoul.neighbors':1,'doyun_harin':1};
 const RENAMED = {'dol.and.mun':['yuzu.diary.jp','柊木ゆず Yuzu'],'otenaclinic_th':['praew.diary.th','แพรว Praew'],'otenaclinic_en':['tessa.diary.us','Tessa']};
-const ORDER = ['대만','일본','태국','미국'];
+const ORDER = ['대만','일본','태국','미국','한국'];
 const AI = {'ian.diary.tw':'대만','yuzu.diary.jp':'일본','praew.diary.th':'태국','tessa.diary.us':'미국','dol.and.mun':'일본','otenaclinic_th':'태국','otenaclinic_en':'미국'};
 function group(u){ if(AI[u]||/^oten/.test(u)) return '오테나'; if(/^xenia/.test(u)) return '세니아'; return '기타'; }
-function country(u){ if(AI[u]) return AI[u]; for(const [re,n] of COUNTRY) if(re.test(u)) return n; return ''; }
+function country(u){ if(HOOD[u]) return '한국'; if(AI[u]) return AI[u]; for(const [re,n] of COUNTRY) if(re.test(u)) return n; return ''; }
 const fmt = n => n==null ? '–' : n>=10000 ? (n/10000).toFixed(n>=100000?0:1).replace(/\.0$/,'')+'만' : n.toLocaleString('ko-KR');
 const kst = s => new Date(new Date(s).getTime()+9*3600e3);
 const dstr = s => { const d=kst(s); return `${d.getUTCMonth()+1}/${d.getUTCDate()}`; };
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DAY = 864e5, now = Date.now();
 
-const accts = DATA.accounts.filter(a => !ONLY_AI || AI[a.username]).map(a => {
-  if(ONLY_AI && RENAMED[a.username]) a = {...a, username:RENAMED[a.username][0], name:RENAMED[a.username][1], avatar:''};
+const accts = [...DATA.accounts.filter(a => !ONLY_AI || AI[a.username] || HOOD[a.username]).map(a=>({...a,pf:'ig'})), ...TT.accounts.map(a=>({...a,pf:'tt'}))].map(a => {
+  if(a.pf==='ig' && ONLY_AI && RENAMED[a.username]) a = {...a, username:RENAMED[a.username][0], name:RENAMED[a.username][1], avatar:''};
   if(a.name==='Dol & Mun') a = {...a, name:'柊木ゆず Yuzu'}; // 인스타 이름은 2027-01-01부터 변경 가능
   const h = a.history||[];
   const weekAgo = h.filter(x => new Date(x.date).getTime() <= now-7*DAY).pop() || h[0];
   const recent = a.posts.filter(p => now-new Date(p.posted).getTime() <= 7*DAY);
   const reels = a.posts.filter(p => p.views!=null).slice(0,10);
-  return {...a, ai:!!AI[a.username], g:group(a.username), c:country(a.username),
+  return {...a, key:a.pf+':'+a.username, hood:!!HOOD[a.username], ai:!!AI[a.username], g:group(a.username), c:country(a.username),
     d7: weekAgo && a.followers!=null && h.length>1 ? a.followers-weekAgo.followers : null,
     posts7: recent.length, views7: recent.reduce((s,p)=>s+(p.views||0),0),
     avgViews: reels.length ? Math.round(reels.reduce((s,p)=>s+p.views,0)/reels.length) : null};
 });
 
-if(ONLY_AI) accts.sort((a,b)=>ORDER.indexOf(a.c)-ORDER.indexOf(b.c));
-let G=ONLY_AI?'ai':'all', sel=null, sortKey='posted';
-function shown(){ return accts.filter(a => G==='all'||(G==='ai'?a.ai:a.g===G)); }
+accts.sort((a,b)=>ORDER.indexOf(a.c)-ORDER.indexOf(b.c) || (a.pf>b.pf?1:-1));
+let G='all', sel=null, sortKey='posted';
+function shown(){ return accts.filter(a => G==='all'||(G==='hood'?a.hood:a.pf===G&&!a.hood)); }
 const median = v => { const x=[...v].sort((p,q)=>p-q), n=x.length; return n ? (n%2?x[(n-1)/2]:(x[n/2-1]+x[n/2])/2) : null; };
 
 function render(){
   const list = shown();
   document.getElementById('lede').innerHTML = DATA.updated
-    ? `${ONLY_AI?'AI 인플루언서':'인스타'} 계정 <b>${accts.length}개</b>의 팔로워와 게시물 반응을 매일 오전 10시에 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
+    ? `인스타 <b>${accts.filter(a=>a.pf==='ig').length}개</b>, 틱톡 <b>${accts.filter(a=>a.pf==='tt').length}개</b> 계정의 팔로워와 조회수를 매일 오전 10시와 밤 10시쯤에 모아요. 마지막 업데이트 <b>${dstr(DATA.updated)} ${kst(DATA.updated).toISOString().slice(11,16)}</b>.`
     : '아직 수집된 데이터가 없어요. 첫 수집이 끝나면 여기에 계정이 나타나요.';
   const sum = (f) => list.reduce((s,a)=>s+(f(a)||0),0);
   const views = list.flatMap(a=>a.posts.filter(p=>p.views!=null).map(p=>p.views)), mid = median(views);
-  document.getElementById('sum').innerHTML = (G==='ai' ? [
+  document.getElementById('sum').innerHTML = (true ? [
     ['올린 영상', views.length+'편'], ['보통 조회수(중앙값)', fmt(mid==null?null:Math.round(mid))],
     ['1만 넘은 영상', views.filter(v=>v>=1e4).length+'편'], ['10만 넘은 영상', views.filter(v=>v>=1e5).length+'편']
   ] : [
@@ -157,9 +158,9 @@ function render(){
     ['최근 7일 게시물', sum(a=>a.posts7)+'개'], ['최근 7일 조회', fmt(sum(a=>a.views7))]
   ]).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
   document.getElementById('grid').innerHTML = list.length ? list.map(a => `
-    <button class="acct${sel===a.username?' on':''}" data-u="${esc(a.username)}">
-      <div class="who">${a.avatar?`<img src="${esc(a.avatar)}" alt="" loading="lazy">`:'<span class="ph"></span>'}
-        <div><b>@${esc(a.username)}</b><small>${esc(a.name||'')}</small><div>${a.ai&&!ONLY_AI?'<span class="tag ai">AI 인플루언서</span>':''}${ONLY_AI?'':`<span class="tag">${a.g}</span>`}${a.c?`<span class="tag">${a.c}</span>`:''}</div></div></div>
+    <button class="acct${sel===a.key?' on':''}" data-u="${esc(a.key)}">
+      <div class="who">${a.avatar?`<img src="${esc(a.avatar)}" alt="" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;ph&quot;></span>\'">`:'<span class="ph"></span>'}
+        <div><b>@${esc(a.username)}</b><small>${esc(a.name||'')}</small><div><span class="tag ${a.pf}" style="margin-left:0">${a.pf==='tt'?'틱톡':'인스타'}</span>${a.hood?'<span class="tag ai">옆집사람들</span>':''}${ONLY_AI?'':`<span class="tag">${a.g}</span>`}${a.c?`<span class="tag">${a.c}</span>`:''}</div></div></div>
       <div class="nums">
         <div>팔로워<b>${fmt(a.followers)}</b>${a.d7!=null?`<span class="d ${a.d7>=0?'up':'down'}">${a.d7>=0?'+':''}${a.d7} (7일)</span>`:''}</div>
         <div>7일 게시물<b>${a.posts7}</b><span class="d">${a.posts.length?'최근 '+dstr(a.posts.reduce((m,p)=>p.posted>m?p.posted:m,'')):'게시물 없음'}</span></div>
@@ -183,29 +184,29 @@ function spark(h){
 
 const COLS=[['posted','올린 날'],['caption','게시물'],['views','조회'],['reach','도달'],['likes','좋아요'],['comments','댓글'],['shares','공유'],['saved','저장'],['rate','참여율'],['avg_watch_ms','평균 시청']];
 function renderDetail(){
-  const box=document.getElementById('detail'), a=accts.find(x=>x.username===sel);
+  const box=document.getElementById('detail'), a=accts.find(x=>x.key===sel);
   if(!a){ box.hidden=true; return; }
   box.hidden=false;
   const posts=a.posts.map(p=>({...p, rate: p.interactions!=null&&p.reach ? p.interactions/p.reach : null}));
   posts.sort((x,y)=> sortKey==='posted' ? new Date(y.posted)-new Date(x.posted) : (y[sortKey]??-1)-(x[sortKey]??-1));
   const maxViews=Math.max(0,...posts.map(p=>p.views||0));
+  const cols=COLS.filter(([k])=>['posted','caption','views'].includes(k)||posts.some(p=>p[k]!=null));
   box.innerHTML = `<h2>@${esc(a.username)}</h2>
-    <p class="meta">${esc(a.name||'')} · 팔로워 ${fmt(a.followers)} · 게시물 ${fmt(a.media_count)} · <a href="https://www.instagram.com/${esc(a.username)}/" target="_blank" rel="noopener">인스타에서 열기</a></p>
+    <p class="meta">${esc(a.name||'')} · 팔로워 ${fmt(a.followers)} · ${a.pf==='tt'?`좋아요 ${fmt(a.likes_total)} · <a href="https://www.tiktok.com/@${esc(a.username)}" target="_blank" rel="noopener">틱톡에서 열기</a>`:`게시물 ${fmt(a.media_count)} · <a href="https://www.instagram.com/${esc(a.username)}/" target="_blank" rel="noopener">인스타에서 열기</a>`}</p>
     <div class="chart"><h3>팔로워 추이</h3>${spark(a.history||[])}</div>
     <div class="tbl"><h3>최근 게시물 ${posts.length}개</h3>
-    ${posts.length?`<table><thead><tr>${COLS.map(([k,l])=>`<th data-k="${k}"${k===sortKey?' aria-sort="descending"':''}>${l}</th>`).join('')}</tr></thead><tbody>
+    ${posts.length?`<table><thead><tr>${cols.map(([k,l])=>`<th data-k="${k}"${k===sortKey?' aria-sort="descending"':''}>${l}</th>`).join('')}</tr></thead><tbody>
     ${posts.map(p=>`<tr class="${p.views&&p.views===maxViews?'best':''}">
       <td class="date">${dstr(p.posted)}</td>
-      <td class="post">${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy">`:'<span class="ph"></span>'}<a href="${esc(p.url)}" target="_blank" rel="noopener"><span class="tag">${p.type}</span> ${esc((p.caption||'').slice(0,60))||'(캡션 없음)'}</a></td>
-      <td>${fmt(p.views)}</td><td>${fmt(p.reach)}</td><td>${fmt(p.likes)}</td><td>${fmt(p.comments)}</td><td>${fmt(p.shares)}</td><td>${fmt(p.saved)}</td>
-      <td>${p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'}</td><td>${p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'}</td></tr>`).join('')}
+      <td class="post">${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:'<span class="ph"></span>'}<a href="${esc(p.url)}" target="_blank" rel="noopener"><span class="tag">${p.type}</span> ${esc((p.caption||'').slice(0,60))||'(캡션 없음)'}</a></td>
+      ${cols.slice(2).map(([k])=>`<td>${k==='rate'?(p.rate!=null?(p.rate*100).toFixed(1)+'%':'–'):k==='avg_watch_ms'?(p.avg_watch_ms!=null?(p.avg_watch_ms/1000).toFixed(1)+'초':'–'):fmt(p[k])}</td>`).join('')}</tr>`).join('')}
     </tbody></table>`:'<p class="empty">게시물이 없어요.</p>'}
-    <p class="note">참여율 = 반응 수(좋아요·댓글·공유·저장) ÷ 도달. 노란 줄은 조회수가 가장 높은 게시물이에요. 제목을 누르면 정렬이 바뀌어요.</p>
-    ${a.errors&&a.errors.length?`<p class="err">일부 지표를 못 가져왔어요: ${esc(a.errors[0])}</p>`:''}</div>`;
+    <p class="note">${a.pf==='tt'?'틱톡은 공개된 조회수만 모아요. 저장·공유·시청 시간은 틱톡 스튜디오에서 볼 수 있어요. 예약해서 올린 영상은 날짜가 예약을 건 날로 나와요. ':a.public?'이 계정은 공개된 숫자만 모아요. 도달·저장·공유·시청 시간은 계정을 연결해야 나와요. ':'참여율 = 반응 수(좋아요·댓글·공유·저장) ÷ 도달. '}노란 줄은 조회수가 가장 높은 게시물이에요. 제목을 누르면 정렬이 바뀌어요.</p>
+    ${a.errors&&a.errors.length?`<p class="err">이번에 못 가져온 숫자가 있어요: ${esc(a.errors[0])}</p>`:''}</div>`;
   box.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{ if(th.dataset.k!=='caption'){ sortKey=th.dataset.k; renderDetail(); } }));
 }
 
-if(ONLY_AI) document.querySelector('.seg').hidden = true;
+document.getElementById('ttState').classList.toggle('off', !TT.updated);
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
   G=b.dataset.g; sel=null;
   document.querySelectorAll('.seg button').forEach(x=>{x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b);});
