@@ -3,6 +3,7 @@
 GitHub Actions(insights.yml)가 매일 오전 10시(한국 시간)에 맞춰 실행합니다. 필요: META_USER_TOKEN (GitHub secret)
 - 계정: 토큰이 관리하는 페이지에 연결된 인스타 비즈니스/크리에이터 계정 전부
 - 게시물: 계정마다 최근 30개 (조회·도달·좋아요·댓글·공유·저장·평균 시청 시간·3초 이탈률·총 시청 시간·리포스트)
+- 올린 뒤 24시간·72시간·7일이 지난 첫 수집 때의 숫자를 marks에 따로 남깁니다
 - 팔로워 추이: 실행할 때마다 날짜별 팔로워 수를 history에 쌓습니다(최근 120일)
 """
 import datetime as dt
@@ -71,6 +72,24 @@ REEL_EXTRA = ["reels_skip_rate", "ig_reels_video_view_total_time", "reposts", "f
 
 UNSUPPORTED = {}
 
+# 올린 뒤 정해진 시간이 지난 첫 수집 때 숫자를 한 번만 남긴다 (편끼리 같은 나이로 비교하려고).
+# 기준 시간보다 24시간 넘게 늦으면 남기지 않는다: 나이가 다른 숫자를 같은 칸에 섞지 않는다.
+MARKS = [("h24", 24), ("h72", 72), ("d7", 168)]
+MARK_FIELDS = ("views", "reach", "likes", "comments", "shares", "saved", "avg_watch_ms", "skip_rate")
+
+
+def add_marks(post, old, now):
+    marks = dict(old or {})
+    try:
+        born = dt.datetime.strptime(post["posted"], "%Y-%m-%dT%H:%M:%S%z")
+    except (TypeError, ValueError, KeyError):
+        return marks
+    age = (now - born).total_seconds() / 3600
+    for key, hours in MARKS:
+        if key not in marks and hours <= age < hours + 24 and post.get("views") is not None:
+            marks[key] = {"age_h": round(age, 1), **{k: post.get(k) for k in MARK_FIELDS}}
+    return marks
+
 
 def metric_value(d):
     vals = d.get("values") or [{}]
@@ -106,6 +125,7 @@ def main():
         return 0
     prev = load_previous()
     prev_hist = {a["username"]: a.get("history", []) for a in prev.get("accounts", [])}
+    prev_marks = {p["id"]: p.get("marks") for a in prev.get("accounts", []) for p in a.get("posts", []) if p.get("id")}
     now = dt.datetime.now(KST)
     today = now.date().isoformat()
 
@@ -165,6 +185,7 @@ def main():
                 "reposts": ins.get("reposts"),
                 "follows": ins.get("follows"),
             })
+            posts[-1]["marks"] = add_marks(posts[-1], prev_marks.get(m["id"]), now)
         hist = [h for h in prev_hist.get(uname, []) if h.get("date") != today]
         hist.append({"date": today, "followers": ig.get("followers_count"), "media": ig.get("media_count")})
         cutoff = (now.date() - dt.timedelta(days=HISTORY_DAYS)).isoformat()
