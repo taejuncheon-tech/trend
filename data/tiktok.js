@@ -1,11 +1,11 @@
 window.TIKTOK = {
- "updated": "2026-12-29T16:03+09:00",
+ "updated": "2026-12-29T19:31+09:00",
  "accounts": [
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜台韓生活日記",
-   "bio": null,
-   "avatar": null,
+   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=9beb0a27&x-expires=1798711200&x-signature=4f3NhioJ4G03148cxLRAA%2BGvBu8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
    "likes_total": 0,
    "posts": [],
@@ -20,8 +20,8 @@ window.TIKTOK = {
   {
    "username": "yuzu.diary.jp",
    "name": "YUZU｜韓国ビューティー",
-   "bio": null,
-   "avatar": null,
+   "bio": "見た目ギャル、中身ポンコツ\n東京⇄ソウル日記\nAIクリエイター",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/dfb09084c1a14c07f1aaaf087f88ed8b~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6a1cedcf&x-expires=1798711200&x-signature=Jy2n1Sz%2BH%2FhbU2FfXRMadxH6N1A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
    "likes_total": 0,
    "posts": [],
@@ -36,8 +36,8 @@ window.TIKTOK = {
   {
    "username": "praew.diary.th",
    "name": "แพรว Praew",
-   "bio": null,
-   "avatar": null,
+   "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
+   "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=459cb51a&x-expires=1798711200&x-signature=tEPeuYvJQgHgbxnXi8iiU31mZ6E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
    "likes_total": 0,
    "posts": [],
@@ -52,10 +52,7 @@ window.TIKTOK = {
   {
    "username": "tessa.diary.us",
    "name": "Tessa Whitlock",
-   "bio": null,
-   "avatar": null,
    "followers": 0,
-   "likes_total": 3,
    "posts": [
     {
      "id": "7724523982342409479",
@@ -73,15 +70,17 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": null,
+   "avatar": null,
+   "likes_total": 3,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "username": "doyun_harin",
    "name": "도윤❤️하린",
-   "bio": null,
-   "avatar": null,
    "followers": 0,
-   "likes_total": 0,
    "posts": [
     {
      "id": "7721970196948192532",
@@ -180,7 +179,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": null,
+   "avatar": null,
+   "likes_total": 0,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   }
  ]
 };
