@@ -22,14 +22,16 @@ def yuzu(t):
     P['pel']=(P['pel'][0]+.004*tr,P['pel'][1],P['pel'][2]+.003*tr2)
     P['prot']=cur([(0,(-4,0,0)),(2.15,(-3,0,0)),(2.6,(9,0,0)),(2.85,(8,0,0)),(3.32,(37,-1,0)),(4.4,(37.5,-1,0)),(5.2,(39,1,0)),(6,(38,-1,0))],t)
     P['spine']=cur([(0,(10,0,2)),(.55,(15,0,2)),(1.3,(12,0,2)),(1.95,(6,0,0)),(2.55,(13,0,0)),(2.85,(12,2,0)),(3.30,(27,-2,0)),(4.4,(27,-1.5,1)),(5.2,(29,1.5,-1)),(6,(27,-1,0))],t); P['spine']=(P['spine'][0]-1.0*br+.8*tr2,P['spine'][1]+.9*tr,P['spine'][2])
-    P['neck']=cur([(0,(14,0,6)),(.5,(18,0,6)),(1.05,(15,0,6)),(1.45,(-3,2,2)),(2.1,(0,-3,3)),(2.6,(2,0,0)),(2.85,(12,3,0)),(3.35,(-10,3,0)),(3.9,(-33,-3,-4)),(4.6,(-31,4,4)),(5.0,(-18,3,2)),(5.45,(-34,-3,-3)),(6,(-32,-2,-2))],t)
+    P['neck']=cur([(0,(14,0,6)),(.5,(18,0,6)),(1.05,(15,0,6)),(1.45,(-3,2,2)),(2.1,(0,-3,3)),(2.6,(2,0,0)),(2.85,(12,3,0)),(3.35,(-10,3,0)),(3.9,(-33,-3,-4)),(4.6,(-31,4,4)),(5.0,(-27,3,2)),(5.45,(-34,-3,-3)),(6,(-32,-2,-2))],t)
     for S,sx in(('L',1),('R',-1)):
         h=(sx*.13,-.15,.330); fl=(sx*.155,-.375,.040)
-        if S=='R': a=[(0,(-.135,-.34,.425)),(.6,(-.13,-.35,.43)),(1.3,(-.135,-.343,.424)),(1.95,h)]
-        else: a=[(0,(.135,-.10,.335)),(1.95,h)]
+        if S=='R': a=[(0,h),(1.95,h)]
+        else: a=[(0,h),(1.95,h)]
         d=0 if S=='R' else .07
-        P['hand'+S]=cur(a+[(2.55,(sx*.13,-.165,.335)),(2.86+d,(sx*.135,-.175,.330)),(3.12+d,(sx*.165,-.335,.225)),(3.36+d,fl),(6,fl)],t)
-        P['fing'+S]=cur([(0,(-sx*.10,-1,-.05 if S=='R' else -.25)),(1.3,(-sx*.10,-1,-.05 if S=='R' else -.25)),(1.95,(-sx*.25,-1,-.25)),(2.86+d,(-sx*.25,-1,-.25)),(3.36+d,(sx*.10,-1,-.10)),(6,(sx*.10,-1,-.10))],t)
+        P['hand'+S]=cur(a+[(2.55,(sx*.13,-.165,.335)),(2.86+d,(sx*.135,-.175,.330)),(3.36+d,fl),(6,fl)],t)
+        if 2.86+d<t<3.36+d:
+            q_=math.sin(math.pi*(t-2.86-d)/.5); w=P['hand'+S]; P['hand'+S]=(w[0]+sx*.035*q_,w[1]-.01*q_,w[2]+.055*q_)
+        P['fing'+S]=cur([(0,(-sx*.25,-1,-.25)),(1.2,(-sx*.25,-1,-.25)),(1.95,(-sx*.25,-1,-.25)),(2.86+d,(-sx*.25,-1,-.25)),(3.36+d,(sx*.10,-1,-.10)),(6,(sx*.10,-1,-.10))],t)
         P['palm'+S]=(0,-.05,-1)
         P['elbDir'+S]=cur([(0,(sx*.8,.8,-.2)),(2.86,(sx*.8,.8,-.2)),(3.36,(sx*1,.5,.1)),(6,(sx*1,.5,.1))],t)
     return P
@@ -40,8 +42,8 @@ def gma(t):
     P['pel']=cur([(0,(0,-.01,.206)),(1.6,(.004,0,.205)),(3.3,(-.004,0,.205)),(4.2,(.006,-.012,.206)),(5.2,(-.006,0,.205)),(6,(.004,-.004,.205))],t)
     P['spine']=cur([(0,(21,0,0)),(.5,(24,0,0)),(1.5,(19,0,0)),(2.6,(16,0,0)),(3.3,(20,0,0)),(3.9,(27,2,3)),(4.7,(20,-3,2)),(5.4,(25,2,2)),(6,(22,0,2))],t); P['spine']=(P['spine'][0]-br+L,P['spine'][1],P['spine'][2])
     P['neck']=cur([(0,(8,0,-3)),(.5,(13,0,-3)),(1.1,(-3,0,0)),(2.4,(-4,3,0)),(3.0,(6,0,2)),(3.8,(9,-3,4)),(4.5,(-4,5,4)),(5.2,(5,3,4)),(6,(2,2,4))],t); P['neck']=(P['neck'][0]+.5*L,P['neck'][1],P['neck'][2])
-    tl=(.10,-.20,.315); r0=(.065,-.355,.475); P['handR']=(-.115,-.15,.315)
-    P['handL']=cur([(0,r0),(.12,r0),(.5,(.055,-.37,.49)),(1.0,(.065,-.36,.48)),(1.45,(.06,-.358,.478)),(2.15,tl),(6,tl)],t)
+    tl=(.10,-.20,.315); r0=(.115,-.345,.505); P['handR']=(-.115,-.15,.315)
+    P['handL']=cur([(0,r0),(.12,r0),(.5,(.105,-.36,.52)),(1.0,(.115,-.35,.51)),(1.45,(.11,-.348,.508)),(2.15,tl),(6,tl)],t)
     P['fingL']=cur([(0,(-.02,-1,.06)),(.5,(.08,-1,.10)),(1.0,(-.08,-1,.05)),(1.45,(0,-1,.05)),(2.15,(-.30,-1,-.22)),(6,(-.30,-1,-.22))],t)
     P['palmL']=cur([(0,(0,.05,-1)),(1.45,(0,.05,-1)),(2.15,(0,-.2,-1)),(6,(0,-.2,-1))],t)
     P['elbDirL']=cur([(0,(.9,.5,-.6)),(1.45,(.9,.5,-.6)),(2.15,(.8,.8,-.2)),(6,(.8,.8,-.2))],t)
@@ -66,11 +68,11 @@ def shell(o,name,mi,off,it):
     q=o.copy(); q.data=o.data.copy(); q.name=name; c.objects.link(q); bm=bmesh.new(); bm.from_mesh(q.data)
     bmesh.ops.delete(bm,geom=[f for f in bm.faces if f.material_index!=mi],context='FACES'); bm.to_mesh(q.data); bm.free()
     m=q.modifiers.new('sm','SMOOTH'); m.factor=.6; m.iterations=it; d=q.modifiers.new('d','DISPLACE'); d.strength=off; d.mid_level=0; return q
-shell(Yo,'Yknit',1,.020,45); shell(Go,'Gknit',1,.020,45)
+shell(Yo,'Yknit',1,.022,38); shell(Go,'Gknit',1,.020,45)
 for o in(Yo,Go):   # hide body under the knit
     bm=bmesh.new(); bm.from_mesh(o.data)
     dl=bm.verts.layers.deform.active; gi={g.index:g.name for g in o.vertex_groups}
-    kill=[f for f in bm.faces if f.material_index==1 and not any(gi[k].startswith('farm') and w>.3 for v in f.verts for k,w in v[dl].items())]
+    kill=[f for f in bm.faces if f.material_index==1]
     o['keep']=1; me=o.data
     bmesh.ops.delete(bm,geom=kill,context='FACES_ONLY')
     bm.to_mesh(me); bm.free()
@@ -84,7 +86,9 @@ def legverts(o):
         if not v.groups: continue
         n=gi[max(v.groups,key=lambda g:g.weight).group]
         if n in('pelvis','thighL','thighR','shinL','shinR'): r.append((v.index,n))
+        elif n in('sp1','sp2') and v.co.z<o.data['wz']: r.append((v.index,'pelvis'))
     return r
+Yo.data['wz']=1.03*ys; Go.data['wz']=1.03*gs
 LV={o.name:legverts(o) for o in(Yo,Go)}
 def drape(o,hq,A):
     dg=bpy.context.evaluated_depsgraph_get(); e=o.evaluated_get(dg); m=e.to_mesh(); bm=bmesh.new(); mw=o.matrix_world
@@ -94,8 +98,9 @@ def drape(o,hq,A):
         bmesh.ops.delete(bm,geom=list(set(bad)),context='VERTS')
     for v in bm.verts:
         if v.co.z<.012: v.co.z=.012
+    bmesh.ops.recalc_face_normals(bm,faces=bm.faces)
     bm.to_mesh(hq.data); bm.free(); e.to_mesh_clear(); hq.data.materials.clear(); hq.data.materials.append(D.materials[hq.name])
-    for p in hq.data.polygons: p.use_smooth=False
+    for p in hq.data.polygons: p.use_smooth=True
 # ---------------- camera : boyfriend sits beside the low table, phone at chest height
 cd=D.cameras.new('phone'); cd.sensor_fit='VERTICAL'; cd.sensor_height=36; cd.lens=31; cam=D.objects.new('phone',cd); c.objects.link(cam); scn.camera=cam
 random.seed(4); W=[(random.uniform(.15,.9),random.uniform(0,6.28),random.uniform(.4,1)) for _ in range(12)]
@@ -105,7 +110,7 @@ def camera(t):
     tgt=V(cur([(0,(.05,.0,.60)),(2.9,(.05,.0,.60)),(3.8,(.06,.0,.555)),(6,(.06,.0,.56))],t))+V((nz(t,5)*.010,0,nz(t,7)*.010))
     cam.location=loc; q=(tgt-loc).to_track_quat('-Z','Y')@Quaternion((0,0,1),R(-1.6+nz(t,8)*.5)); cam.rotation_mode='QUATERNION'; cam.rotation_quaternion=q
 r=scn.render; r.engine='BLENDER_WORKBENCH'; r.resolution_x=486; r.resolution_y=864; r.image_settings.file_format='PNG'
-sh=scn.display.shading; sh.light='STUDIO'; sh.color_type='MATERIAL'; sh.show_shadows=True; sh.show_cavity=True; sh.shadow_intensity=.35
+sh=scn.display.shading; sh.light='STUDIO'; sh.color_type='MATERIAL'; sh.show_shadows=True; sh.show_cavity=True; sh.shadow_intensity=.4; sh.studio_light='Default'; sh.use_world_space_lighting=True; sh.studiolight_rotate_z=R(float(os.environ.get('ROT','0'))); scn.display.light_direction=(-.45,.72,.53)
 if '--measure' in sys.argv:
     from mathutils.bvhtree import BVHTree
     from bpy_extras.object_utils import world_to_camera_view as W2
@@ -150,6 +155,16 @@ if '--measure' in sys.argv:
     for k in ks:
         print('##',k); print(' | '.join(f"{r['t']}:{r[k]}" for r in out))
     sys.exit()
+if os.environ.get('CYC'):   # window light from the shoji (screen right, back)
+    r.engine='CYCLES'; scn.cycles.device='CPU'; scn.cycles.samples=int(os.environ['CYC']); scn.cycles.use_denoising=True; scn.cycles.max_bounces=2; scn.cycles.diffuse_bounces=1; r.use_persistent_data=True
+    r.resolution_x=432; r.resolution_y=768; scn.view_settings.view_transform='Standard'
+    for m in D.materials:
+        m.use_nodes=True; b=m.node_tree.nodes.get('Principled BSDF'); cc=m.diffuse_color
+        if b: b.inputs['Base Color'].default_value=[*cc[:3],1]; b.inputs['Roughness'].default_value=.85
+        if m.name=='shoji' and b: b.inputs['Emission Color'].default_value=(1,.98,.95,1); b.inputs['Emission Strength'].default_value=1.1
+    ld=D.lights.new('win','AREA'); ld.shape='RECTANGLE'; ld.size=1.5; ld.size_y=1.7; ld.energy=55; ld.color=(1,.97,.92); lo=D.objects.new('win',ld); c.objects.link(lo); lo.location=(-.55,1.62,1.0); lo.rotation_euler=(V((.05,-.2,.45))-V(lo.location)).to_track_quat('-Z','Y').to_euler()
+    lo.visible_camera=False
+    w=D.worlds.new('w'); scn.world=w; w.use_nodes=True; w.node_tree.nodes['Background'].inputs[0].default_value=(.9,.95,1,1); w.node_tree.nodes['Background'].inputs[1].default_value=.32
 frames=range(N) if ('--all' in sys.argv or '--norender' in sys.argv) else range(0,N,int(sys.argv[sys.argv.index('--step')+1]))
 rend='--norender' not in sys.argv; REC=[]
 for f in range(N):

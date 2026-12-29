@@ -46,6 +46,9 @@ def human(name,height,cols,hair,hairstyle,coll):
         if n=='pelvis' or n.startswith('thigh') : k=2
         if n.startswith('shin'): k=2 if z>0.30 else 0
         if n.startswith(('foot','toe')): k=3
+        if n in('chest','neck','clavL','clavR','uarmL','uarmR','head'):
+            c=p.center/s if False else sum((me.vertices[i].co for i in p.vertices),V((0,0,0)))/len(p.vertices)/s; k=0 if (z>1.40 or (z>1.318 and math.hypot(c.x,c.y-.0)<.083)) else 1
+        if n in('sp1','sp2','pelvis'): k=1 if z>.985 else 2
         p.material_index=k; p.use_smooth=True
     # hair
     H=mat(name+'_hair',hair)
