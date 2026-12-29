@@ -2,7 +2,7 @@
 
 GitHub Actions(insights.yml)가 매일 오전 10시(한국 시간)에 맞춰 실행합니다. 필요: META_USER_TOKEN (GitHub secret)
 - 계정: 토큰이 관리하는 페이지에 연결된 인스타 비즈니스/크리에이터 계정 전부
-- 게시물: 계정마다 최근 30개 (조회·도달·좋아요·댓글·공유·저장·평균 시청 시간)
+- 게시물: 계정마다 최근 30개 (조회·도달·좋아요·댓글·공유·저장·평균 시청 시간·3초 이탈률·총 시청 시간·리포스트)
 - 팔로워 추이: 실행할 때마다 날짜별 팔로워 수를 history에 쌓습니다(최근 120일)
 """
 import datetime as dt
@@ -65,6 +65,17 @@ def load_previous():
 REEL_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time"]
 POST_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions"]
 FALLBACK = ["reach", "saved", "shares"]
+# 릴스 추가 지표: 계정·버전에 따라 거절될 수 있어 하나씩 따로 요청한다 (하나가 실패해도 나머지는 받는다)
+REEL_EXTRA = ["reels_skip_rate", "ig_reels_video_view_total_time", "reposts", "follows"]
+
+
+UNSUPPORTED = {}
+
+
+def metric_value(d):
+    vals = d.get("values") or [{}]
+    v = vals[0].get("value")
+    return v if v is not None else (d.get("total_value") or {}).get("value")
 
 
 def media_insights(mid, token, is_reel):
@@ -73,8 +84,15 @@ def media_insights(mid, token, is_reel):
         if "error" not in res:
             out = {}
             for d in res.get("data", []):
-                vals = d.get("values") or [{}]
-                out[d["name"]] = vals[0].get("value")
+                out[d["name"]] = metric_value(d)
+            if is_reel:
+                for name in REEL_EXTRA:
+                    extra = call(f"{mid}/insights", metric=name, access_token=token)
+                    if "error" in extra:
+                        UNSUPPORTED[name] = extra["error"].get("message", "")[:120]
+                        continue
+                    for d in extra.get("data", []):
+                        out[d["name"]] = metric_value(d)
             return out, None
         e = res["error"]
         last = e.get("error_user_title") or e.get("error_user_msg") or e.get("message", "")
@@ -142,6 +160,10 @@ def main():
                 "saved": ins.get("saved"),
                 "interactions": ins.get("total_interactions"),
                 "avg_watch_ms": ins.get("ig_reels_avg_watch_time"),
+                "skip_rate": ins.get("reels_skip_rate"),
+                "total_watch_ms": ins.get("ig_reels_video_view_total_time"),
+                "reposts": ins.get("reposts"),
+                "follows": ins.get("follows"),
             })
         hist = [h for h in prev_hist.get(uname, []) if h.get("date") != today]
         hist.append({"date": today, "followers": ig.get("followers_count"), "media": ig.get("media_count")})
@@ -157,6 +179,8 @@ def main():
 
     data = {"updated": now.isoformat(timespec="minutes"), "accounts": sorted(accounts, key=lambda a: a["username"])}
     OUT.write_text("window.ACCOUNTS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    for name, why in UNSUPPORTED.items():
+        print(f"받을 수 없는 지표 {name}: {why}")
     print(f"저장: {OUT.relative_to(ROOT)} ({len(accounts)}개 계정)")
     return 0
 
