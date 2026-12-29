@@ -27,6 +27,8 @@ GRAPH = "https://graph.facebook.com/v21.0/"
 KST = dt.timezone(dt.timedelta(hours=9))
 POSTS = 30
 HISTORY_DAYS = 120
+# 토큰에 연결되지 않은 우리 계정: 공개 숫자만 다른 계정을 통해 조회한다(business_discovery). 도달·저장·시청 시간은 못 받는다
+PUBLIC_ACCOUNTS = ["seoul.neighbors"]
 
 
 def call(path, **params):
@@ -118,6 +120,36 @@ def media_insights(mid, token, is_reel):
     return {}, last[:120]
 
 
+def public_account(uname, via, token, hist, today, cutoff):
+    media = "id,caption,media_type,media_product_type,permalink,media_url,timestamp,like_count,comments_count"
+    for extra in (",view_count", ""):  # 조회수 항목을 거절하면 빼고 다시 요청한다
+        res = call(via, access_token=token, fields=(
+            f"business_discovery.username({uname}){{username,name,biography,profile_picture_url,"
+            f"followers_count,follows_count,media_count,media.limit({POSTS}){{{media}{extra}}}}}"))
+        if "error" not in res:
+            break
+    if "error" in res:
+        return None, res["error"].get("message", "")[:120]
+    ig = res["business_discovery"]
+    posts = []
+    for m in (ig.get("media") or {}).get("data", []):
+        reel = m.get("media_product_type") == "REELS" or m.get("media_type") == "VIDEO"
+        posts.append({
+            "id": m["id"], "type": "릴스" if reel else ("캐러셀" if m.get("media_type") == "CAROUSEL_ALBUM" else "사진"),
+            "url": m.get("permalink"), "thumb": m.get("media_url") if m.get("media_type") == "IMAGE" else None,
+            "posted": m.get("timestamp"), "caption": (m.get("caption") or "")[:160],
+            "likes": m.get("like_count"), "comments": m.get("comments_count"), "views": m.get("view_count"),
+        })
+    hist = [h for h in hist if cutoff <= h["date"] != today]
+    hist.append({"date": today, "followers": ig.get("followers_count"), "media": ig.get("media_count")})
+    return {
+        "username": ig.get("username"), "name": ig.get("name"), "bio": ig.get("biography"),
+        "avatar": ig.get("profile_picture_url"), "followers": ig.get("followers_count"),
+        "follows": ig.get("follows_count"), "media_count": ig.get("media_count"), "public": True,
+        "posts": posts, "history": sorted(hist, key=lambda h: h["date"]), "errors": [],
+    }, None
+
+
 def main():
     token = os.environ.get("META_USER_TOKEN", "").strip()
     if not token:
@@ -197,6 +229,24 @@ def main():
             "page": page.get("name"), "posts": posts, "history": hist, "errors": errors,
         })
         print(f"@{uname}: 팔로워 {ig.get('followers_count')}, 게시물 {len(posts)}개" + (f" (오류 {errors[0]})" if errors else ""))
+
+    cutoff = (now.date() - dt.timedelta(days=HISTORY_DAYS)).isoformat()
+    linked = {a["username"] for a in accounts}
+    links = [(p["instagram_business_account"]["id"], p.get("access_token") or token)
+             for p in res.get("data", []) if p.get("instagram_business_account")]
+    for uname in PUBLIC_ACCOUNTS:
+        if uname in linked:
+            continue
+        acc, err = None, "조회에 쓸 연결 계정이 없음"
+        for via, ptoken in links[:3]:
+            acc, err = public_account(uname, via, ptoken, prev_hist.get(uname, []), today, cutoff)
+            if acc:
+                break
+        if not acc:  # 못 읽으면 지난 숫자를 두고 이유를 남긴다
+            old = next((a for a in prev.get("accounts", []) if a["username"] == uname), None)
+            acc = {**(old or {"username": uname, "name": None, "followers": None, "posts": [], "history": []}), "public": True, "errors": [err]}
+        accounts.append(acc)
+        print(f"@{uname}: 공개 조회, 팔로워 {acc.get('followers')}, 게시물 {len(acc['posts'])}개" + (f" (오류 {err})" if err else ""))
 
     data = {"updated": now.isoformat(timespec="minutes"), "accounts": sorted(accounts, key=lambda a: a["username"])}
     OUT.write_text("window.ACCOUNTS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
