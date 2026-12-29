@@ -56,9 +56,9 @@
     <a class="back" href="../">← 트렌드 아카이브</a>
   </header>
   <div class="bar">
-    <div class="floors" role="tablist" aria-label="병원 선택">
-      <button role="tab" data-clinic="오테나" class="on" aria-selected="true">오테나 명동</button>
-      <button role="tab" data-clinic="세니아" aria-selected="false">세니아 강남</button>
+    <div class="floors" role="tablist" aria-label="플랫폼 선택">
+      <button role="tab" data-clinic="인스타" class="on" aria-selected="true">인스타그램</button>
+      <button role="tab" data-clinic="틱톡" aria-selected="false">틱톡</button>
     </div>
     <div class="live"><span class="dot off" id="dot"></span><span id="liveText">불러오는 중…</span></div>
   </div>
@@ -87,44 +87,47 @@ const COUNTRIES = [
   {code:'TH', name:'태국',   floor:'#E3F6EE', wall:'#8FD6B9'},
   {code:'JP', name:'일본',   floor:'#FFF1D6', wall:'#F5C76B'},
   {code:'EN', name:'영어권', floor:'#E2EEFF', wall:'#93B8F0'},
-  {code:'CN', name:'중화권', floor:'#EFE6FF', wall:'#B9A3EE'},
 ];
-// 각 병원 층에서 지금 운영(active) 중인 나라
-const ACTIVE = { '오테나':['TW','TH','JP','EN'], '세니아':[] };
-// 세팅은 끝났고 켜기를 기다리는 나라
-const READY = { '오테나':[], '세니아':[] };
-// 운영 중이거나, 오늘 그 방에서 일한 기록이 하나라도 있으면 열린 방으로 본다
-function isOpen(code){
-  return ACTIVE[floor].includes(code) || rows.some(r=>(r.clinic||'오테나')===floor && (r.country||'').toUpperCase()===code);
+// 층은 플랫폼(인스타·틱톡). 영상 만드는 일은 두 플랫폼이 함께 쓰므로 '공통'으로 두 층에 다 보인다.
+// 팀 현황 시트의 clinic 열 값: 공통 / 인스타 / 틱톡. 예전 기록(오테나·세니아)은 업로드 담당만 인스타, 나머지는 공통으로 읽는다.
+function platOf(r){
+  const v=(r.clinic||'').trim();
+  if(v==='인스타'||v==='틱톡'||v==='공통') return v;
+  return r.team==='dev'?'인스타':'공통';
 }
+function onFloor(r){ const v=platOf(r); return v==='공통'||v===floor; }
+// 나라 코드: 미국(US)은 영어권(EN) 방
+function ccOf(v){ v=(v||'').toUpperCase(); return v==='US'?'EN':v; }
 
 // 팀(캐릭터) — id는 팀 현황 시트의 team 값과 같아야 한다
 const TEAMS = [
-  {id:'pm',          name:'총괄',          hair:'#5B3A29', cloth:'#FF8FB1', acc:'clip'},
-  {id:'trend',       name:'트렌드팀',      hair:'#2F2A4A', cloth:'#6FD8B6', acc:'antenna'},
-  {id:'planning',    name:'기획팀',        hair:'#C9743A', cloth:'#FFD66B', acc:'beret'},
-  {id:'qa-plan',     name:'기획 검수',     hair:'#3B2E2A', cloth:'#A9B7FF', acc:'glasses'},
-  {id:'loc-writer',  name:'현지화·작가',   hair:'#1F1B2E', cloth:'#FFB38A', acc:'bow'},
-  {id:'loc-critic',  name:'현지화·비평가', hair:'#7A4B8F', cloth:'#E86A8E', acc:'redglasses'},
-  {id:'loc-back',    name:'현지화·역번역', hair:'#D9A441', cloth:'#8EC5FF', acc:'band'},
-  {id:'legal',       name:'법률자문',      hair:'#2A2A2A', cloth:'#5C6B8A', acc:'tie'},
-  {id:'blender',     name:'3D 블렌더',     hair:'#4A3B2A', cloth:'#F59E5B', acc:'antenna'},
-  {id:'production',  name:'디자인·제작',   hair:'#E25C7A', cloth:'#FFF0A8', acc:'artist'},
-  {id:'vfx',         name:'VFX',           hair:'#5B2C83', cloth:'#7FE0F0', acc:'glasses'},
-  {id:'qa-pre',      name:'① 생성 전 검수',hair:'#1E3A5F', cloth:'#FF7A59', acc:'glasses'},
-  {id:'qa-first',    name:'② 첫 컷 검수',     hair:'#F2F2F2', cloth:'#9BE0C9', acc:'cat'},
-  {id:'qa-edit',     name:'③ 편집 검수',     hair:'#3A2A55', cloth:'#C7A6FF', acc:'phones'},
-  {id:'qa-final',    name:'④ 최종 판정',hair:'#F0C9A0', cloth:'#FF9E9E', acc:'bunny'},
-  {id:'dev',         name:'개발팀',        hair:'#244B6B', cloth:'#7A8CA8', acc:'cap'},
-  {id:'analytics',   name:'성과분석',      hair:'#8A5A3B', cloth:'#B8E07A', acc:'bear'},
-  {id:'performance', name:'퍼포먼스 마케터',hair:'#C2415A', cloth:'#4FC09A', acc:'band'},
+  {id:'pm',          short:'총괄', name:'총괄',          hair:'#5B3A29', cloth:'#FF8FB1', acc:'clip'},
+  {id:'trend',       short:'트렌드', name:'트렌드팀',      hair:'#2F2A4A', cloth:'#6FD8B6', acc:'antenna'},
+  {id:'content-mkt', short:'콘텐츠마케터', name:'콘텐츠 마케터', hair:'#8C4A2F', cloth:'#FF9F6B', acc:'cap'},
+  {id:'content-qa',  short:'콘텐츠분석', name:'콘텐츠분석팀',  hair:'#26324F', cloth:'#8FA8FF', acc:'phones'},
+  {id:'planning',    short:'기획', name:'기획팀',        hair:'#C9743A', cloth:'#FFD66B', acc:'beret'},
+  {id:'qa-plan',     short:'기획검수', name:'기획 검수',     hair:'#3B2E2A', cloth:'#A9B7FF', acc:'glasses'},
+  {id:'loc-writer',  short:'현지화작가', name:'현지화·작가',   hair:'#1F1B2E', cloth:'#FFB38A', acc:'bow'},
+  {id:'loc-critic',  short:'현지화비평', name:'현지화·비평가', hair:'#7A4B8F', cloth:'#E86A8E', acc:'redglasses'},
+  {id:'loc-back',    short:'역번역', name:'현지화·역번역', hair:'#D9A441', cloth:'#8EC5FF', acc:'band'},
+  {id:'legal',       short:'법률자문', name:'법률자문',      hair:'#2A2A2A', cloth:'#5C6B8A', acc:'tie'},
+  {id:'blender',     short:'3D블렌더', name:'3D 블렌더',     hair:'#4A3B2A', cloth:'#F59E5B', acc:'antenna'},
+  {id:'production',  short:'디자인제작', name:'디자인·제작',   hair:'#E25C7A', cloth:'#FFF0A8', acc:'artist'},
+  {id:'vfx',         short:'VFX', name:'VFX',           hair:'#5B2C83', cloth:'#7FE0F0', acc:'glasses'},
+  {id:'qa-pre',      short:'생성전검수', name:'① 생성 전 검수',hair:'#1E3A5F', cloth:'#FF7A59', acc:'glasses'},
+  {id:'qa-first',    short:'첫컷검수', name:'② 첫 컷 검수',     hair:'#F2F2F2', cloth:'#9BE0C9', acc:'cat'},
+  {id:'qa-edit',     short:'편집검수', name:'③ 편집 검수',     hair:'#3A2A55', cloth:'#C7A6FF', acc:'phones'},
+  {id:'qa-final',    short:'최종판정', name:'④ 최종 판정',hair:'#F0C9A0', cloth:'#FF9E9E', acc:'bunny'},
+  {id:'dev',         short:'개발', name:'개발팀',        hair:'#244B6B', cloth:'#7A8CA8', acc:'cap'},
+  {id:'analytics',   short:'성과분석', name:'성과분석',      hair:'#8A5A3B', cloth:'#B8E07A', acc:'bear'},
+  {id:'performance', short:'퍼포먼스', name:'퍼포먼스 마케터',hair:'#C2415A', cloth:'#4FC09A', acc:'band'},
 ];
 // 2026-12-29 이전 기록의 옛 검수팀 이름을 새 역할로 보여준다
 const OLD_TEAM = {'qa-reference':'qa-pre','qa-visual':'qa-first','qa-audio':'qa-edit','qa-subtitle':'qa-edit'};
 const TEAM_BY_ID = Object.fromEntries(TEAMS.map(t=>[t.id,t]));
 
 // ───────── 화면 배치 (논리 좌표 480×320) ─────────
-const W=480, H=370, ROOM_W=96, ROOM_H=196, HALL_Y=204;
+const W=480, H=370, ROOM_W=120, ROOM_H=196, HALL_Y=204;
 const cv=document.getElementById('office'), ctx=cv.getContext('2d');
 let S=2;
 function resize(){
@@ -138,14 +141,14 @@ function roomRect(i){ return {x:i*ROOM_W, y:0, w:ROOM_W, h:ROOM_H}; }
 const SEATS=8;
 function seatPos(ci,k){ // 방마다 자리 8개 (캐릭터 발 위치)
   const r=roomRect(ci), col=k%2, row=Math.floor(k/2);
-  return {x:r.x+24+col*44, y:r.y+48+row*34};
+  return {x:r.x+34+col*52, y:r.y+48+row*34};
 }
 const LOUNGE={x:0,y:214,w:310,h:156}, BOSS={x:310,y:214,w:170,h:156};
 function loungePos(i){
-  const col=i%8,row=Math.floor(i/8);
-  return {x:LOUNGE.x+26+col*34+(row?16:0), y:LOUNGE.y+72+row*46};
+  const col=i%7,row=Math.floor(i/7);
+  return {x:LOUNGE.x+28+col*42, y:LOUNGE.y+62+row*34};
 }
-function queuePos(k){ return {x:BOSS.x+120-k*18, y:BOSS.y+104}; }
+function queuePos(k){ return {x:BOSS.x+134-(k%4)*38, y:BOSS.y+108+Math.floor(k/4)*30}; }
 
 // ───────── 도트 캐릭터 ─────────
 // 12×18, 위 2줄은 귀·모자 자리
@@ -248,7 +251,7 @@ async function load(){
     const res=await fetch(CSV_URL+'&t='+Date.now(),{cache:'no-store'});
     if(!res.ok) throw new Error(res.status);
     rows=parseCSV(await res.text())
-      .map(r=>({...r,team:OLD_TEAM[r.team]||r.team,_t:kstDate(r.time)}))
+      .map(r=>({...r,country:ccOf(r.country),team:OLD_TEAM[r.team]||r.team,_t:kstDate(r.time)}))
       .filter(r=>r._t && r.time.slice(0,10)===kstToday())
       .sort((a,b)=>a._t-b._t);
     lastFetch=new Date(); fetchOk=true;
@@ -258,8 +261,8 @@ async function load(){
 // 데모: 대만 2편이 흘러가는 모습
 function demoRows(){
   const steps=[
-    ['pm','작업중','','오늘 파이프라인 시작'],['trend','작업중','','대만 트렌드 후보 찾는 중'],['trend','통과','','후보 4개'],
-    ['planning','작업중','TW-1','以安 허당 밈 기획'],['planning','작업중','TW-2','서울 카페 반전 기획'],['planning','통과','TW-2','2편 기획 완료'],
+    ['pm','작업중','','오늘 파이프라인 시작'],['trend','작업중','','대만 트렌드 후보 찾는 중'],['content-mkt','작업중','','커지는 작은 계정 형식 찾는 중'],['trend','통과','','후보 4개'],['content-qa','작업중','','올린 날·터진 장면 확인'],['content-qa','통과','','쓸 것 2개, 오래된 것 1개 뺌'],
+    ['planning','작업중','TW-1','以安 허당 밈 기획'],['planning','작업중','TW-2','서울 카페 반전 기획'],['planning','통과','TW-2','2편 기획 완료'],['content-qa','통과','TW-1','기획 1차 분석: 강점 살아 있음'],
     ['qa-plan','작업중','TW-1','훅·중복 확인'],['loc-writer','작업중','TW-1','대사 번체로 작성'],['legal','작업중','TW-1','의료광고 표현 확인'],
     ['loc-critic','불합격','TW-1','「視頻」대륙 어휘 → 影片'],['loc-writer','작업중','TW-1','2줄 다시 쓰기'],['loc-critic','통과','TW-1','전부 4점 이상'],
     ['loc-back','통과','TW-1','역번역 의도 일치'],['qa-plan','통과','TW-1','8/10'],['legal','통과','TW-1','문제 없음'],
@@ -273,13 +276,13 @@ function demoRows(){
   const now=Date.now(), start=now-(now%loop), n=Math.min(steps.length,Math.floor((now-start)/STEP)+1);
   return steps.slice(0,n).map((s,i)=>{
     const t=new Date(start+i*STEP);
-    return {time:'', _t:t, clinic:'오테나', country:'TW', team:s[0], item:s[2], status:s[1], message:s[3]};
+    return {time:'', _t:t, clinic:s[0]==='dev'?'인스타':'공통', country:'TW', team:s[0], item:s[2], status:s[1], message:s[3]};
   });
 }
 
 // ───────── 상태 계산 ─────────
 const RECENT_MS=90e3, APPROVAL_MS=12*3600e3;
-let floor='오테나', filterTeam=null;
+let floor='인스타', filterTeam=null;
 const actors=TEAMS.map((t,i)=>({team:t, idx:i, x:loungePos(i).x, y:loungePos(i).y, path:[], state:'idle', row:null, flip:false}));
 
 function latestByTeam(){
@@ -298,7 +301,7 @@ function classify(r){
 // 한 팀이 여러 나라 일을 동시에 하면 나라마다 한 명씩 보이게 한다
 function syncHelpers(latest){
   const byKey={};
-  for(const r of rows){ if(TEAM_BY_ID[r.team] && (r.clinic||'오테나')===floor) byKey[r.team+'|'+(r.country||'').toUpperCase()]=r; }
+  for(const r of rows){ if(TEAM_BY_ID[r.team] && onFloor(r)) byKey[r.team+'|'+(r.country||'').toUpperCase()]=r; }
   const need={};
   for(const [k,r] of Object.entries(byKey)){
     const l=latest[r.team];
@@ -318,7 +321,7 @@ function assign(){
   for(const a of actors){
     const r=a.helper?a.row:(latest[a.team.id]||null); a.row=r;
     let st=classify(r);
-    a.away = st!=='idle' && r && (r.clinic||'오테나')!==floor;
+    a.away = st!=='idle' && r && !onFloor(r);
     if(a.away) st='away';
     a.state=st;
     let target;
@@ -355,26 +358,22 @@ function drawRoom(ci){
   for(let y=r.y+18;y<r.y+r.h;y+=8) for(let x=r.x;x<r.x+r.w;x+=8) px(x,y,8,8,((x+y)/8)%2?c.floor:shade(c.floor,-10));
   px(r.x,r.y,r.w,18,c.wall); px(r.x,r.y+17,r.w,1,shade(c.wall,-40));
   // 창문
-  px(r.x+60,r.y+3,26,11,'#CFE8FF'); px(r.x+72,r.y+3,1,11,'#FFFFFF'); px(r.x+60,r.y+8,26,1,'#FFFFFF');
+  px(r.x+82,r.y+3,26,11,'#CFE8FF'); px(r.x+94,r.y+3,1,11,'#FFFFFF'); px(r.x+82,r.y+8,26,1,'#FFFFFF');
   text(`${c.name} ${c.code}`, r.x+5, r.y+5, '#2A2440', 8);
   // 벽 경계
   px(r.x+r.w-1,r.y,1,r.h,'#4A4C8A');
 }
 function drawRoomFront(ci){
-  const c=COUNTRIES[ci], r=roomRect(ci), active=isOpen(c.code);
+  const r=roomRect(ci);
   drawDesks(ci);
   drawProgress(ci, r);
-  if(!active){
-    ctx.fillStyle='rgba(35,36,74,.55)'; ctx.fillRect(r.x,r.y,r.w-1,r.h);
-    px(r.x+20,r.y+84,56,16,'#F7F3FF'); text(READY[floor].includes(c.code)?'대기 중':'준비 중',r.x+48,r.y+88,'#6E6890',8,'center');
-  }
 }
 const STAGES=['기획','기획검수','승인1','제작','완성검수','승인2','업로드'];
 function stageOf(item){
-  const rs=rows.filter(r=>r.item===item && (r.clinic||'오테나')===floor);
+  const rs=rows.filter(r=>r.item===item && onFloor(r));
   let s=0; const made=rs.some(r=>['blender','production','vfx'].includes(r.team));
   for(const r of rs){
-    if(r.team==='trend'||r.team==='planning') s=Math.max(s,0);
+    if(['trend','content-mkt','content-qa','planning'].includes(r.team)) s=Math.max(s,0);
     if(['qa-plan','loc-writer','loc-critic','loc-back','legal'].includes(r.team)) s=Math.max(s,1);
     if(r.team==='pm' && /승인/.test(r.status)) s=Math.max(s, made?5:2);
     if(['blender','production','vfx','qa-pre'].includes(r.team)) s=Math.max(s,3);
@@ -385,16 +384,16 @@ function stageOf(item){
 }
 function drawProgress(ci,r){
   const code=COUNTRIES[ci].code;
-  const items=[...new Set(rows.filter(x=>(x.clinic||'오테나')===floor && (x.item||'').toUpperCase().startsWith(code)).map(x=>x.item))].slice(0,2);
+  const items=[...new Set(rows.filter(x=>onFloor(x) && ccOf((x.item||'').slice(0,2))===code).map(x=>x.item))].slice(0,2);
   items.forEach((it,i)=>{
     const y=r.y+r.h-22+i*10, s=stageOf(it);
     px(r.x+3,y-1,r.w-7,9,'rgba(255,255,255,.75)');
     text(it.replace(/^(\w+)-\d{8}-/,'$1-'),r.x+5,y,'#2A2440',7);
-    for(let k=0;k<7;k++) px(r.x+40+k*7,y+2,5,5, k<s?'#6FD8B6':k===s?(tick%30<15?'#FFD66B':'#F5B83D'):'#D9D0F0');
+    for(let k=0;k<7;k++) px(r.x+52+k*8,y+2,5,5, k<s?'#6FD8B6':k===s?(tick%30<15?'#FFD66B':'#F5B83D'):'#D9D0F0');
   });
 }
 function drawDesks(ci){
-  const active=isOpen(COUNTRIES[ci].code);
+  const active=true;
   for(let k=0;k<SEATS;k++){
     const s=seatPos(ci,k);
     px(s.x+5,s.y-9,10,7,'#3E3A66'); px(s.x+6,s.y-8,8,5, active?'#8EF0D0':'#5C5A88'); px(s.x+9,s.y-2,2,1,'#3E3A66');
@@ -461,7 +460,8 @@ function draw(){
       else if(a.state==='wait') drawBubble(a,'📄','#B07A00');
       else if(a.state==='idle' && (tick+a.idx*13)%90<45) text('z',a.x+6,a.y-24-((tick/6)%4),'#8A86B8',7);
     }
-    if(hover===a){ const w=ctx.measureText(a.team.name).width+8; px(a.x-w/2,a.y+2,w,11,'#2A2440'); text(a.team.name,a.x,a.y+3,'#FFFFFF',8,'center'); }
+    if(hover!==a){ ctx.font='7px Galmuri7, Galmuri9, Galmuri11, sans-serif'; const nm=a.team.short, w=Math.ceil(ctx.measureText(nm).width)+4, seated=a.y<ROOM_H&&!moving, ny=a.y+(seated?8:1); px(a.x-w/2,ny,w,9,'rgba(255,255,255,.88)'); ctx.fillStyle='#2A2440'; ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(nm,a.x,ny+1); }
+    if(hover===a){ ctx.font='8px Galmuri9, Galmuri11, sans-serif'; const w=ctx.measureText(a.team.name).width+8; px(a.x-w/2,a.y+2,w,11,'#2A2440'); text(a.team.name,a.x,a.y+3,'#FFFFFF',8,'center'); }
     ctx.globalAlpha=1;
   }
 }
@@ -492,8 +492,8 @@ function renderPanels(latest){
   document.getElementById('nowList').innerHTML = here.length ? here.map(a=>`<li><span class="who">${esc(a.team.name)}</span><span class="st ${stClass(a.row.status)}">${esc(a.row.status)}</span><span class="msg">${esc(a.row.country)} ${esc(a.row.item)} · ${esc(a.row.message)}</span></li>`).join('')
     : `<li class="empty">${floor} 층은 지금 모두 쉬는 중이에요. 매일 오전 11시쯤 일을 시작해요.</li>`;
   const awayActors=actors.filter(a=>a.state==='away');
-  document.getElementById('away').textContent = awayActors.length ? `다른 층에서 일하는 중: ${awayActors.map(a=>`${a.team.name}(${a.row.clinic} ${a.row.country})`).join(', ')}` : '';
-  const list=rows.filter(r=>(r.clinic||'오테나')===floor && (!filterTeam||r.team===filterTeam)).slice().reverse().slice(0,80);
+  document.getElementById('away').textContent = awayActors.length ? `다른 층에서 일하는 중: ${awayActors.map(a=>`${a.team.name}(${platOf(a.row)} ${a.row.country})`).join(', ')}` : '';
+  const list=rows.filter(r=>onFloor(r) && (!filterTeam||r.team===filterTeam)).slice().reverse().slice(0,80);
   document.getElementById('logTitle').textContent = filterTeam ? `${TEAM_BY_ID[filterTeam].name} 오늘 기록` : '오늘 기록';
   document.getElementById('clearFilter').hidden=!filterTeam;
   document.getElementById('logList').innerHTML = list.length ? list.map(r=>`<li><span class="t">${fmtTime(r._t)}</span><span class="who">${esc((TEAM_BY_ID[r.team]||{name:r.team}).name)}</span><span class="st ${stClass(r.status)}">${esc(r.status)}</span><span class="msg">${esc(r.item)} ${esc(r.message)}</span></li>`).join('')
