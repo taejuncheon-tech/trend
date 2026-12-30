@@ -4,10 +4,7 @@ window.TIKTOK = {
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜台韓生活日記",
-   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=c3e64d7f&x-expires=1798797600&x-signature=eO6TBlp3pwBsM3rRFEg2pLiJnyM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
-   "likes_total": 0,
    "posts": [
     {
      "id": "7724612129000639765",
@@ -29,7 +26,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=c3e64d7f&x-expires=1798797600&x-signature=eO6TBlp3pwBsM3rRFEg2pLiJnyM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "likes_total": 0,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "username": "yuzu.diary.jp",
@@ -66,10 +68,7 @@ window.TIKTOK = {
   {
    "username": "praew.diary.th",
    "name": "แพรว Praew",
-   "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f01953e2&x-expires=1798797600&x-signature=1DdZct8jbZJCCdP2Xc5Ng7Rt%2Fkk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 2,
-   "likes_total": 37,
    "posts": [
     {
      "id": "7724907812215622932",
@@ -100,15 +99,17 @@ window.TIKTOK = {
      "followers": 2
     }
    ],
-   "errors": []
+   "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f01953e2&x-expires=1798797600&x-signature=1DdZct8jbZJCCdP2Xc5Ng7Rt%2Fkk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "likes_total": 37,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "username": "tessa.diary.us",
    "name": "Tessa Whitlock",
-   "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=609dfc43&x-expires=1798797600&x-signature=JHctn2f8Xj3PZ2CGcQDZFnt43jw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
-   "likes_total": 4,
    "posts": [
     {
      "id": "7724622899465800980",
@@ -139,7 +140,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=609dfc43&x-expires=1798797600&x-signature=JHctn2f8Xj3PZ2CGcQDZFnt43jw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "likes_total": 4,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "username": "doyun_harin",
