@@ -39,7 +39,9 @@
 - Pretendard Bold. 한 줄 최대 32자, 최대 2줄.
 
 ## 해시태그
-- #seoul #koreatravel #kbeauty #seoultravel #koreanskincare #myeongdong #ootd — 5~8개.
+- **재 본 태그 (인스타 게시물 수, 2026-12-30)**: #couplecomedy 174만, #girlhood 113만, #futureinlaws 1.9만 / 쓰지 않음: #upstaged(5천대)
+- 개수는 5개, 고르는 법은 localization.md. 아래 여행·병원 태그는 그 내용의 편에만 쓴다.
+- #seoul #koreatravel #kbeauty #seoultravel #koreanskincare #myeongdong #ootd
 
 ## 금기
 - 인종·피부색·체형 관련 농담, 'Asian' 스테레오타입, 종교·정치·총기·약물.
