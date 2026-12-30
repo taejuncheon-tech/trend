@@ -1,10 +1,13 @@
 window.TIKTOK = {
- "updated": "2026-12-30T16:51+09:00",
+ "updated": "2026-12-30T19:27+09:00",
  "accounts": [
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜台韓生活日記",
+   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=c3e64d7f&x-expires=1798797600&x-signature=eO6TBlp3pwBsM3rRFEg2pLiJnyM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
+   "likes_total": 0,
    "posts": [
     {
      "id": "7724612129000639765",
@@ -26,12 +29,7 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=0604029b&x-expires=1798776000&x-signature=m2AHujDzmBfZ27MPtjn%2FXDtFWqY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
-   "likes_total": 0,
-   "errors": [
-    "HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   {
    "username": "yuzu.diary.jp",
@@ -69,27 +67,27 @@ window.TIKTOK = {
    "username": "praew.diary.th",
    "name": "แพรว Praew",
    "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=a2a137cf&x-expires=1798786800&x-signature=DJrPKYyq%2BiBZzjltaukQt1pd%2FoE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f01953e2&x-expires=1798797600&x-signature=1DdZct8jbZJCCdP2Xc5Ng7Rt%2Fkk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 2,
-   "likes_total": 23,
+   "likes_total": 37,
    "posts": [
     {
      "id": "7724907812215622932",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724907812215622932",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798786800&x-signature=jdm1Xpf9JegRNupz0XSPdFtt%2B7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798797600&x-signature=UN%2FWssMlM4dGNax3LL9gl%2BB9A7M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-30T10:47:38+09:00",
      "caption": "ลุคเพิ่งตื่น ตื่นตั้งแต่ตีสี่ครึ่ง ส่งให้เพื่อนที่สวยธรรมชาติแบบเรา #คู่รัก #แต่งหน้า #แฟน #มีมตลก #ตลก",
-     "views": 61
+     "views": 106
     },
     {
      "id": "7724619899410156821",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724619899410156821",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798786800&x-signature=jPEf1D00KqCtOSyEnqLFePO1Ijk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798797600&x-signature=PPnU5CPZ5ByKIDY%2B%2FwuGhl4gmT4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-29T16:10:23+09:00",
      "caption": "ตั้งใจจะเรียบร้อยแล้วนะ แต่หิวอะ แท็กเพื่อนที่พกขนมไปทุกที่ #หิว #ขนม #เรียบร้อย #ชีวิตผู้หญิง #ตลก",
-     "views": 325
+     "views": 430
     }
    ],
    "history": [
@@ -107,7 +105,10 @@ window.TIKTOK = {
   {
    "username": "tessa.diary.us",
    "name": "Tessa Whitlock",
+   "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=609dfc43&x-expires=1798797600&x-signature=JHctn2f8Xj3PZ2CGcQDZFnt43jw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
+   "likes_total": 4,
    "posts": [
     {
      "id": "7724622899465800980",
@@ -138,20 +139,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=bdda8ec1&x-expires=1798776000&x-signature=EXFp%2FU1XCQTCVLFuDAZ7GriE2e4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
-   "likes_total": 4,
-   "errors": [
-    "HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   {
    "username": "doyun_harin",
    "name": "도윤❤️하린",
-   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=9b380409&x-expires=1798790400&x-signature=16HUNJz8vb31E4ip5rxbQsZ9p9o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
-   "likes_total": 0,
    "posts": [
     {
      "id": "7721970196948192532",
@@ -254,7 +247,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=9b380409&x-expires=1798790400&x-signature=16HUNJz8vb31E4ip5rxbQsZ9p9o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "likes_total": 0,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   }
  ]
 };
