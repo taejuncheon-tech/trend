@@ -13,6 +13,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -103,9 +104,19 @@ def already_posted(ig_id, token, caption):
     return None
 
 
-def publish(ig_id, token, video_url, caption, at=None, recheck=None):
-    c = call(f"{ig_id}/media", "POST", media_type="REELS", is_ai_generated="true", video_url=video_url,
-             caption=caption, share_to_feed="true", access_token=token)
+def cover_of(row):
+    """memo 칸에 '썸네일 https://....jpg' 가 있으면 릴스 커버로 쓴다"""
+    m = re.search(r"썸네일\s+(https://\S+\.jpe?g)", row.get("memo") or "")
+    return m.group(1) if m else None
+
+
+def publish(ig_id, token, video_url, caption, at=None, recheck=None, cover=None):
+    base = dict(media_type="REELS", is_ai_generated="true", video_url=video_url,
+                caption=caption, share_to_feed="true", access_token=token)
+    c = call(f"{ig_id}/media", "POST", **base, **({"cover_url": cover} if cover else {}))
+    if cover and "error" in c:
+        print("커버를 넣지 못해 커버 없이 올림:", c["error"].get("message", ""), flush=True)
+        c = call(f"{ig_id}/media", "POST", **base)
     if "error" in c:
         return None, "컨테이너 생성 실패: " + c["error"].get("message", "")
     cid = c["id"]
@@ -208,7 +219,7 @@ def main():
                 continue
             ig_id, ptoken = accs[acc]
             res, err = publish(ig_id, ptoken, row["video_url"].strip(), row.get("caption", ""),
-                               at=at, recheck=lambda: still_approved(url, rid, at, row))
+                               at=at, recheck=lambda: still_approved(url, rid, at, row), cover=cover_of(row))
             if err == "SKIP":
                 print(rid, "대기 중 시트가 바뀌어 이번에는 올리지 않음")
                 continue
