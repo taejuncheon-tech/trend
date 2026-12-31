@@ -1,6 +1,940 @@
 window.TRENDS = {
  "weeks": [
   {
+   "id": "2026-W53",
+   "label": "2027년 1월 1주 (중간)",
+   "date": "2026-12-30",
+   "collected_at": "2026-12-31T10:12:00+09:00",
+   "partial": true,
+   "items": [
+    {
+     "id": "2026-W53-KR-01",
+     "category": "challenge",
+     "country": "KR",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "내 신발 어딨어? 신발 챌린지 (물고기 슬리퍼 반전)",
+     "timing": "go",
+     "timing_note": "12/28 첫 포착, 대표 영상 4040만회",
+     "metric": {
+      "text": "대표 쇼츠 4040만회 (트렌드 집계 사이트 12/31 표기)",
+      "source_type": "article"
+     },
+     "summary": "신발 더미에서 내 신발만 없어진 것을 알아차리고, 물고기 모양 슬리퍼가 반전으로 나오는 짧은 상황극이다. 한지안의 두 편이 크게 퍼졌고 댄스 채널도 따라 했다. 대사가 짧아 소품만 바꾸면 되는 형식이다. 대만·태국 확산 가능성: 보통, 대사가 적어 옮기기 쉽지만 아직 현지 영상은 찾지 못했다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/ESDH8vkTreo",
+       "platform": "shorts",
+       "creator": "한지안",
+       "views": "조회 4040만",
+       "note": "대표 영상"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/EwVdzeXCe4k",
+       "platform": "shorts",
+       "creator": "한지안",
+       "views": "조회 2770만",
+       "note": "물고기 슬리퍼 편"
+      }
+     ],
+     "sources": [
+      {
+       "label": "컷마케팅 주간 숏폼 트렌드 (2026-12-31)",
+       "url": "https://cutmarketing.app/ko/trends"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-02",
+     "category": "challenge",
+     "country": "KR",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "베스티 '연애의 조건' 댄스, TWS 합동 버전 (BESTie Love Options)",
+     "timing": "hurry",
+     "timing_note": "12/29 TWS 합동 편 545만, 정점권",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 5,453,037 · 좋아요 348,814",
+      "source_type": "platform"
+     },
+     "summary": "2013년 곡 '연애의 조건' 후렴 안무를 따라 추는 챌린지다. 12월 29일 TWS의 경민·도훈이 원곡자 베스티의 혜연·다혜와 함께 춘 쇼츠가 545만 회를 넘기며 다시 커졌다. 둘 이상이 후렴만 짧게 추는 형식이다. 대만·태국 확산 가능성: 높음, 대만은 이미 현지 팀 영상이 나왔고 태국 영상은 확인하지 못했다.",
+     "continuing": true,
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/qcE1EVraGg8",
+       "platform": "shorts",
+       "creator": "TWS",
+       "views": "조회 5,453,037",
+       "note": "원곡자와 합동 (12/29)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/FfkfdWaK29s",
+       "platform": "shorts",
+       "creator": "플러티 [FLIRTY]",
+       "views": "조회 1610만",
+       "note": "댄스 크루 커버, 지난주 소개 영상"
+      }
+     ],
+     "sources": [
+      {
+       "label": "컷마케팅 주간 숏폼 트렌드 (2026-12-31)",
+       "url": "https://cutmarketing.app/ko/trends"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-03",
+     "category": "meme",
+     "country": "KR",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "좋아요 끝자리로 정해지는 나의 ○○",
+     "timing": "go",
+     "timing_note": "12/28~30 두 채널 3편, 규모는 작음",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 93,378 · 좋아요 1,898",
+      "source_type": "platform"
+     },
+     "summary": "0부터 9까지 번호를 붙인 선택지를 보여 주고, 내가 누른 좋아요 수의 끝자리로 결과를 정하는 놀이다. 오레오 맛, 게임 장비, 간식으로 소재만 바꾼 쇼츠가 사흘 사이 세 편 확인됐다. 화면 한 장, 6초 길이라 제작이 쉽고 좋아요를 끌어낸다. 대만·태국 확산 가능성: 보통, 번역이 쉽지만 현지 영상은 아직 확인하지 못했다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/wn51FZ443YU",
+       "platform": "shorts",
+       "creator": "KNOW?",
+       "views": "조회 93,378",
+       "note": "오레오 편 (12/30)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/V_zwrI0sT4A",
+       "platform": "shorts",
+       "creator": "KNOW?",
+       "views": "조회 60,065",
+       "note": "게임 장비 편 (12/29)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/GjTE0OZ2Ts0",
+       "platform": "shorts",
+       "creator": "숏프리즈",
+       "views": "조회 52,316",
+       "note": "간식 편 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-04",
+     "category": "viral",
+     "country": "KR",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "2026년 유행 총결산 (올해의 밈·음식 몰아보기)",
+     "timing": "hurry",
+     "timing_note": "연말 결산 소재, 새해 첫 주까지",
+     "metric": {
+      "text": "대표 쇼츠 117만회 (트렌드 집계 사이트 12/31 표기)",
+      "source_type": "article"
+     },
+     "summary": "올해 유행한 밈이나 음식을 빠르게 훑으며 몇 개나 아는지 묻는 연말 영상이다. 유행 음식을 다 모을 때까지 집에 안 가는 도전형과 1분 요약형이 함께 퍼지고 있다. 시청자가 자기 기억과 맞춰 보게 하는 목록 형식이다. 대만·태국 확산 가능성: 보통, 형식은 옮길 수 있지만 소재를 현지 유행으로 바꿔야 한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/tdcUadgT6Uw",
+       "platform": "shorts",
+       "creator": "띠미 ddimmi",
+       "views": "조회 117만",
+       "note": "유행 음식 모으기 도전"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/qMVxVJXcqGw",
+       "platform": "shorts",
+       "creator": "항상해맑음",
+       "views": "조회 46.8만",
+       "note": "올해의 밈 편"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/i3hNTlnHCm4",
+       "platform": "shorts",
+       "creator": "1분만",
+       "views": "조회 123,737",
+       "note": "1분 요약 (12/30)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "컷마케팅 주간 숏폼 트렌드 (2026-12-31)",
+       "url": "https://cutmarketing.app/ko/trends"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-05",
+     "category": "challenge",
+     "country": "KR",
+     "field": "general",
+     "platforms": [
+      "reels"
+     ],
+     "title": "친구랑 2027년 달력 만들기 (DIY 연력)",
+     "timing": "hurry",
+     "timing_note": "새해 소재, 1월 초까지",
+     "summary": "친구와 모여 종이와 스티커로 2027년 달력을 직접 꾸미는 릴스다. 고구마팜이 12월 29일 연말연시 모임용 DIY 유행으로 소개했고, 다마고치나 아이돌을 주제로 한 변형이 나왔다. 재료, 만드는 과정, 완성본을 순서대로 보여 주는 형식이다. 대만·태국 확산 가능성: 보통, 언어 장벽은 낮지만 시기가 짧고 현지 영상은 아직 확인하지 못했다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhALZwChLEi/",
+       "platform": "reels",
+       "creator": "@kimmjetty",
+       "views": "좋아요 9.9K",
+       "note": "친구와 달력 만들기 (12/16)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhZqLJTzKIK/",
+       "platform": "reels",
+       "creator": "@lovablesoll",
+       "views": "좋아요 4.9K",
+       "note": "다마고치 달력 (12/25)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhKcVylyjYP/",
+       "platform": "reels",
+       "creator": "@duoorlian",
+       "views": "좋아요 1.7K",
+       "note": "아이돌 달력 (12/20)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "고구마팜 Z세대 DIY 트렌드 (2026-12-29)",
+       "url": "https://gogumafarm.kr/%eb%b9%84%ec%a0%84%eb%b3%b4%eb%93%9c-%ea%b1%b8%ec%8a%a4%ec%a0%80%eb%84%90-%ec%97%b0%eb%a7%90%ec%97%b0%ec%8b%9c-%eb%aa%a8%ec%9e%84%ec%97%90-%eb%b9%a0%ec%a7%88-%ec%88%98-%ec%97%86%eb%8a%94-z%ec%84%b8/"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-06",
+     "category": "viral",
+     "country": "KR",
+     "field": "beauty",
+     "platforms": [
+      "reels",
+      "shorts"
+     ],
+     "title": "현실 버전 클렌징 (자개 메이크업 지우기)",
+     "timing": "go",
+     "timing_note": "12/29 공개, 평소의 2.4배·한 크리에이터",
+     "metric": {
+      "text": "인스타 릴스 조회 467,820 · 좋아요 5,186",
+      "source_type": "platform"
+     },
+     "summary": "지난주 자개 스티커 메이크업으로 화제가 된 크리에이터가 그 화장을 실제로 지우는 과정을 보여 준 후속 영상이다. '그건 어떻게 지우냐'는 궁금증에 답하는 구성이라 릴스와 쇼츠에서 함께 반응이 나왔다. 화려한 완성본 대신 지우는 과정을 끝까지 보여 주는 형식이다.",
+     "idea": "'이 화장, 진짜 어떻게 지워요?'로 시작해 진한 화장을 자극을 줄이며 지우는 순서를 의료진이 짚어 주고, 시술 전 세안 안내로 연결한다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhiFzDjz0LF/",
+       "platform": "reels",
+       "creator": "@j._.make",
+       "views": "조회 467,820",
+       "note": "릴스 (12/29)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/Prog1gmifnY",
+       "platform": "shorts",
+       "creator": "MiSO 미소",
+       "views": "조회 399,530",
+       "note": "같은 크리에이터의 쇼츠 (12/29)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-KR-07",
+     "category": "viral",
+     "country": "KR",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "레고 메이크업 (Lego Makeup)",
+     "timing": "go",
+     "timing_note": "12/28~29 연속 2편, 한 채널·근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 114,889 · 좋아요 2,092",
+      "source_type": "platform"
+     },
+     "summary": "얼굴을 레고 인형처럼 꾸미는 분장 메이크업이다. 14초 완성 영상이 먼저 올라왔고, 다음 날 64초 튜토리얼이 이어져 비슷한 조회수를 기록했다. 짧은 결과 영상으로 관심을 모은 뒤 과정을 따로 공개하는 두 편 구성이다.",
+     "idea": "결과를 먼저 보여 주고 다음 날 과정을 공개하는 두 편 구성을 빌려, 1편은 '오늘 받은 관리 맞혀 보세요', 2편은 쥬베룩 상담부터 관리까지의 순서로 나눠 올린다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/5UaPVusuoLM",
+       "platform": "shorts",
+       "creator": "아람이",
+       "views": "조회 114,889",
+       "note": "완성 영상 (12/28)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/emm8CtEjOg4",
+       "platform": "shorts",
+       "creator": "아람이",
+       "views": "조회 99,764",
+       "note": "튜토리얼 (12/29)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-US-01",
+     "category": "meme",
+     "country": "US",
+     "field": "general",
+     "platforms": [
+      "tiktok",
+      "shorts"
+     ],
+     "title": "틱톡이 골라 주는 나의 2027년 인트로 곡 (My 2027 Intro Song)",
+     "timing": "hurry",
+     "timing_note": "17→11위 상승, 새해 초까지",
+     "metric": {
+      "text": "틱톡 미국 해시태그 #my2027introsong 11위 · 게시물 9,993 · 조회 47,103,526",
+      "source_type": "official"
+     },
+     "summary": "틱톡에서 '내 2027년 인트로 곡'을 검색해 처음 나온 소리를 새해 등장곡으로 삼는 놀이다. 지난 집계 때 17위였던 해시태그가 11위로 올랐고 게시물도 6,772개에서 9,993개로 늘었다. 어떤 곡이 걸릴지 모르는 공개 순간이 핵심이며, 새해가 지나면 빠르게 식을 소재다.",
+     "continuing": true,
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/oGrXhDdGUJM",
+       "platform": "shorts",
+       "creator": "EricOskey",
+       "views": "",
+       "note": "지난주 확인한 예시"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/Vfqvv8ZLFYg",
+       "platform": "shorts",
+       "creator": "Onyx Reid",
+       "views": "",
+       "note": "2026 마무리 곡과 2027 인트로 곡 버전"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-US-02",
+     "category": "viral",
+     "country": "US",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "새해맞이 립 조합 (Perfect Lip Combo for New Year's)",
+     "timing": "hurry",
+     "timing_note": "12/28 공개, 새해 소재·단일 영상",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 937,822 · 좋아요 7,513",
+      "source_type": "platform"
+     },
+     "summary": "새해 파티에 어울리는 립 제품 조합을 20초 안에 소개하는 쇼츠다. 12월 28일 공개 후 93만 회를 넘겼다. 특정한 날에 맞춘 조합 하나만 짧게 보여 주는 형식이다.",
+     "idea": "'새해 첫 약속 전 입술 관리 조합'처럼 날짜를 정해 두고, 보습 습관과 상담 때 자주 받는 질문을 20초로 묶어 소개한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/-RNUydQCfNc",
+       "platform": "shorts",
+       "creator": "yuttee",
+       "views": "조회 937,822",
+       "note": "새해 립 조합 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-US-03",
+     "category": "viral",
+     "country": "US",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "레드카펫 광채 준비 루틴 (Red Carpet Glow)",
+     "timing": "go",
+     "timing_note": "12/28 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,116,299 · 좋아요 63,049",
+      "source_type": "platform"
+     },
+     "summary": "스킨케어, 보디케어, 메이크업을 '레드카펫 광채'라는 주제로 묶은 137초 길이의 쇼츠다. 12월 28일 공개 후 111만 회를 넘겼고, 같은 주 다른 뷰티 쇼츠보다 좋아요 비율이 높다. 얼굴만이 아니라 몸 관리까지 한 흐름으로 보여 주는 준비 루틴 형식이다.",
+     "idea": "'중요한 날 2주 전부터'라는 일정표 형식으로 피부 상담, 소프웨이브 같은 시술을 고려할 시점, 전날 보습 순서를 차례로 안내한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/Vr7jlMHD86Y",
+       "platform": "shorts",
+       "creator": "Olivia Olfactory",
+       "views": "조회 1,116,299",
+       "note": "준비 루틴 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-US-04",
+     "category": "viral",
+     "country": "US",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "반은 검은 정장, 반은 드레스 (Half Black Suit, Half Fluffy Gown)",
+     "timing": "go",
+     "timing_note": "12/28 공개, 단일 영상이라 근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 1,260,988 · 좋아요 4,581",
+      "source_type": "platform"
+     },
+     "summary": "한 사람이 몸의 절반은 검은 정장, 절반은 풍성한 드레스로 꾸미고 어느 쪽이 이기는지 묻는 15초 영상이다. 12월 28일 공개 후 126만 회를 넘겼다. 좌우를 나눠 비교하고 댓글로 고르게 하는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/RsMYQDQ5ONw",
+       "platform": "shorts",
+       "creator": "MAN WITH 2 FACES",
+       "views": "조회 1,260,988",
+       "note": "반반 분장 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-SG-01",
+     "category": "challenge",
+     "country": "SG",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "칠판 그림 커플 사진, 그가 찍을 때와 그녀가 찍을 때 (Cute Photos for HIM VS HER)",
+     "timing": "go",
+     "timing_note": "12/30 공개 직후 237만, 단일 영상",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 2,372,441 · 좋아요 35,679",
+      "source_type": "platform"
+     },
+     "summary": "칠판에 귀여운 그림을 그려 배경으로 쓰는 사진 유행을 커플이 서로에게 해 주는 상황극이다. 예쁘게 그려 준 쪽과 엉망으로 그려 준 쪽의 차이가 웃음 포인트이고, 공개 다음 날 아침 이미 237만 회였다. 같은 과제를 두 사람이 다르게 해내는 비교 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/9rZMg_oMK2U",
+       "platform": "shorts",
+       "creator": "MiniMoochi",
+       "views": "조회 2,372,441",
+       "note": "커플 비교 편 (12/30)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-SG-02",
+     "category": "viral",
+     "country": "SG",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "심심할 때 요즘 vs 옛날 (Kids NOW vs BACK THEN When Bored)",
+     "timing": "go",
+     "timing_note": "12/28 공개 359만, 단일 영상",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 3,594,556 · 좋아요 32,425",
+      "source_type": "platform"
+     },
+     "summary": "자동차 여행 중 지루할 때 요즘 아이들과 옛날 아이들이 어떻게 다른지 크리에이터가 연기한 14초 상황극이다. 이틀 만에 359만 회를 넘겼고 댓글이 1,181개 달렸다. 세대 차이를 앞뒤 두 장면으로 나눠 보여 주는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/m8eMVsyppcM",
+       "platform": "shorts",
+       "creator": "MiniMoochi",
+       "views": "조회 3,594,556",
+       "note": "자동차 여행 편 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-SG-03",
+     "category": "viral",
+     "country": "SG",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "2026년에 감사한 순간 모음 (so grateful for 2026)",
+     "timing": "hurry",
+     "timing_note": "연말 결산 소재, 새해 첫 주까지",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 905,633 · 좋아요 37,284",
+      "source_type": "platform"
+     },
+     "summary": "한 해를 돌아보며 감사를 전하는 61초 길이의 연말 영상이다. 싱가포르 커플 채널이 12월 30일 올려 90만 회를 넘겼다. 화려한 연출보다 개인적인 한 해 정리에 가까운 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/Alg2CVIcjgM",
+       "platform": "shorts",
+       "creator": "Sherrin and Yixi",
+       "views": "조회 905,633",
+       "note": "연말 감사 영상 (12/30)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-01",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "reels"
+     ],
+     "title": "내 애인의 이성 친구가 이런다면? (ถ้าเพื่อนผู้หญิงของแฟนทำแบบนี้ จะทำยังไง)",
+     "timing": "go",
+     "timing_note": "12/26 공개, 평소의 8.5배로 터짐",
+     "metric": {
+      "text": "인스타 릴스 조회 1,626,814 (계정 평소의 8.52배)",
+      "source_type": "platform"
+     },
+     "summary": "애인의 여자 사람 친구가 선을 넘는 행동을 할 때 어떻게 할지 묻는 태국 릴스다. 계정 평소 조회수의 8.5배인 162만 회를 기록했다. 애매한 상황을 던지고 '당신이라면?'이라고 물어 의견을 나누게 하는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhaMwmiRYle/",
+       "platform": "reels",
+       "creator": "@aumomg",
+       "views": "조회 1,626,814",
+       "note": "상황 질문 편 (12/26)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-02",
+     "category": "meme",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "새해 덕담 한마디 부탁했더니 (ขอคำคมปีใหม่)",
+     "timing": "hurry",
+     "timing_note": "새해 소재 2편, 1월 초까지·한 채널",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 447,449 · 좋아요 1,639",
+      "source_type": "platform"
+     },
+     "summary": "새해 명언을 부탁하거나 새해에 어머니께 인사 가는 상황을 다룬 13초짜리 태국 개그 쇼츠다. 같은 채널이 12월 28일 올린 두 편이 각각 44만, 35만 회를 기록했다. 새해 인사라는 뻔한 상황을 짧은 개그로 푸는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/lwp8cJR3JIc",
+       "platform": "shorts",
+       "creator": "บักลิง ฮาไม่พัก",
+       "views": "조회 447,449",
+       "note": "새해에 어머니 찾아뵙기 편 (12/28)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/kOEM9wTfRmI",
+       "platform": "shorts",
+       "creator": "บักลิง ฮาไม่พัก",
+       "views": "조회 353,383",
+       "note": "새해 명언 부탁 편 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-03",
+     "category": "meme",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "이 영상 진짜 AI임 (คลิปนี้จริง AI)",
+     "timing": "go",
+     "timing_note": "12/30 공개 34만, 단일 영상·근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 346,142 · 좋아요 3,404",
+      "source_type": "platform"
+     },
+     "summary": "새해 연휴를 소재로 '진짜'와 'AI'를 한 문장에 붙여 놓은 말장난 제목의 태국 개그 쇼츠다. 공개 다음 날 아침 34만 회였다. 같은 시기 틱톡 한국에서도 '#가짜ai' 태그가 5위에 올라, 진짜인지 AI인지 헷갈리게 하는 소재가 두 나라에서 함께 보인다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/jHjW5S6JYCs",
+       "platform": "shorts",
+       "creator": "Game ออนนี่",
+       "views": "조회 346,142",
+       "note": "새해 연휴 편 (12/30)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-04",
+     "category": "viral",
+     "country": "TH",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "AI 3D 태국 생활 시트콤 (แอบค้างหอแฟน · แอบตัดเล็บกลางคืน)",
+     "timing": "go",
+     "timing_note": "12/28·30 2편 약 50만씩, 한 채널",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 581,329 · 좋아요 7,510",
+      "source_type": "platform"
+     },
+     "summary": "3D 캐릭터와 AI 음성으로 태국 일상을 꾸민 90초 안팎의 코미디다. 애인 기숙사에 몰래 묵다 주인아주머니가 침대를 고치러 오는 편, 밤에 손톱 깎지 말라는 미신을 어기고 항아리에 숨는 편이 이어서 올라왔다. 현지인이 바로 아는 생활 규칙을 어기고 들킬 뻔하는 구성이라 AI 캐릭터 계정이 참고하기 좋다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/_UrDbIL2w04",
+       "platform": "shorts",
+       "creator": "Meijiaura",
+       "views": "조회 581,329",
+       "note": "기숙사 편 (12/28)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/7wDO3aTv65Y",
+       "platform": "shorts",
+       "creator": "Meijiaura",
+       "views": "조회 498,130",
+       "note": "밤에 손톱 깎기 편 (12/30)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-05",
+     "category": "viral",
+     "country": "TH",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "파란 눈에 분홍 볼, 이건 아니지 (ตาฟ้าแก้มชมพู)",
+     "timing": "go",
+     "timing_note": "12/29 공개 7만, 단일 영상·근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 70,608 · 좋아요 1,147",
+      "source_type": "platform"
+     },
+     "summary": "파란 눈 화장과 분홍 볼 화장을 하면서 '이건 아니지'라는 말투로 웃음을 주는 태국 메이크업 쇼츠다. 12월 29일 공개됐고 규모는 작지만 이번 주 태국 뷰티 목록에서 조회수가 높은 현지 영상이다. 완벽한 완성본보다 어색한 과정을 솔직하게 보여 주는 형식이다.",
+     "idea": "'이건 아니지' 말투를 빌려 의료진이 자주 보는 잘못된 세안·보습 습관을 하나씩 웃으며 바로잡아 준다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/6Vyv0zK2dg4",
+       "platform": "shorts",
+       "creator": "คิมมี่ กินจนพุงแตก",
+       "views": "조회 70,608",
+       "note": "파란 눈·분홍 볼 메이크업 (12/29)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TH-06",
+     "category": "viral",
+     "country": "TH",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "2026년 메이크업 룩 총정리 (รวมลุคแต่งหน้าตลอดปี 2026)",
+     "timing": "hurry",
+     "timing_note": "연말 결산 소재, 조회수 미확인·근거 약함",
+     "summary": "한 해 동안 했던 메이크업 룩을 한 편에 모아 보여 주는 태국 크리에이터의 연말 결산 쇼츠다. 청순한 룩부터 강한 룩까지 이어 붙였다. 새로 찍지 않고 올해 올린 영상을 다시 엮는 형식이라 제작 부담이 적다.",
+     "idea": "올해 올린 영상에서 가장 많이 받은 질문 다섯 개를 골라 '2026 피부 질문 총정리'로 엮고, 티타늄이나 온다 상담 때 나온 질문도 함께 넣는다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/Od0otsEtzeA",
+       "platform": "shorts",
+       "creator": "Jell Story",
+       "views": "",
+       "note": "연간 룩 모음"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-JP-01",
+     "category": "challenge",
+     "country": "JP",
+     "field": "general",
+     "platforms": [
+      "reels"
+     ],
+     "title": "와타나베 나오미의 '길동무' 댄스 (道連れ, Hustle Time)",
+     "timing": "go",
+     "timing_note": "12/29 시작, 이틀 연속 600만 안팎",
+     "metric": {
+      "text": "인스타 릴스 조회 6,656,316 (12/29 공개)",
+      "source_type": "platform"
+     },
+     "summary": "음악 방송에서 가수끼리 서로의 춤을 추는 관행을 빌려, 와타나베 나오미가 자기 곡 'Hustle Time'에 유명인을 한 명씩 끌어들이는 릴스 연작이다. 1편 HANA의 코하루, 2편 Number_i의 히라노 쇼가 나와 이틀 연속 600만 회 안팎을 기록했다. 매번 다른 사람을 '길동무'로 데려와 같은 춤을 추는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhhtRsLtK-G/",
+       "platform": "reels",
+       "creator": "@watanabenaomi703",
+       "views": "조회 6,656,316",
+       "note": "1편 코하루 (12/29)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/DhjovbSMC3S/",
+       "platform": "reels",
+       "creator": "@watanabenaomi703",
+       "views": "조회 5,971,761",
+       "note": "2편 히라노 쇼 (12/30)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "주니치스포츠 (2026-12-30)",
+       "url": "https://www.chunichi.co.jp/article/1360026"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-JP-02",
+     "category": "challenge",
+     "country": "JP",
+     "field": "beauty",
+     "platforms": [
+      "reels",
+      "shorts"
+     ],
+     "title": "2026년 베스트 코스메 톱3 (ベスコス)",
+     "timing": "hurry",
+     "timing_note": "12/28~30 집중, 새해 첫 주까지",
+     "metric": {
+      "text": "인스타 릴스 조회 1,275,479 (12/30 공개)",
+      "source_type": "platform"
+     },
+     "summary": "올해 가장 많이 쓴 화장품을 부위별로 세 개씩 뽑는 연말 결산이다. 12월 28일부터 30일 사이 일본 뷰티 크리에이터 여러 명이 애교살, 블러셔, 쿠션 편을 나눠 올렸고 릴스 한 편은 127만 회를 넘겼다. 한 편에 한 부위만 다루는 연재 형식이다.",
+     "idea": "'2026년 상담실에서 가장 많이 나온 질문 톱3'을 부위별로 나눠 연재하고, 무통 리쥬란이나 리투오처럼 문의가 많았던 시술은 주의할 점과 함께 소개한다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhkQrFbvxXs/",
+       "platform": "reels",
+       "creator": "@naru._.um",
+       "views": "조회 1,275,479",
+       "note": "애교살 편 릴스 (12/30)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/zO-8Q26Am08",
+       "platform": "shorts",
+       "creator": "なるちゃんねる♡",
+       "views": "조회 634,851",
+       "note": "애교살 편 쇼츠 (12/29)"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/ryKHTUnq9bc",
+       "platform": "shorts",
+       "creator": "ばっちょ",
+       "views": "조회 315,225",
+       "note": "건성용 쿠션 톱3 (12/29)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-JP-03",
+     "category": "viral",
+     "country": "JP",
+     "field": "beauty",
+     "platforms": [
+      "reels"
+     ],
+     "title": "유튜버를 '메로이' 집사로 변신시키기 (メロ執事)",
+     "timing": "go",
+     "timing_note": "12/27~28 연속 2편, 한 크리에이터",
+     "metric": {
+      "text": "인스타 릴스 조회 1,490,633 (12/28 공개)",
+      "source_type": "platform"
+     },
+     "summary": "뷰티 크리에이터가 남성 출연자를 '메로이(반할 만큼 매력적인)' 집사로 꾸며 주는 변신 릴스다. 이틀 연속 올린 두 편이 각각 149만, 132만 회를 기록했다. 평소 모습, 메이크업 과정, 캐릭터 완성 순서로 이어지는 형식이다.",
+     "idea": "꾸미는 과정의 재미를 빌려 '관리가 처음인 남자 직원의 피부 상담 따라가기'를 찍되, 변화를 강조하기보다 상담 순서와 관리 습관을 보여 준다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/DhfRqeYRJZZ/",
+       "platform": "reels",
+       "creator": "@chan_maru7",
+       "views": "조회 1,490,633",
+       "note": "두 명 변신 편 (12/28)"
+      },
+      {
+       "url": "https://www.instagram.com/reel/Dhc2Ga9x6CJ/",
+       "platform": "reels",
+       "creator": "@chan_maru7",
+       "views": "조회 1,328,167",
+       "note": "첫 편 (12/27)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-JP-04",
+     "category": "viral",
+     "country": "JP",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "절친에게 연말 대청소 제대로 가르치기 (年末の大掃除)",
+     "timing": "hurry",
+     "timing_note": "연말 대청소 소재, 새해 전까지",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 5,979,311 · 좋아요 144,931",
+      "source_type": "platform"
+     },
+     "summary": "친한 친구에게 연말 대청소 방법을 하나하나 가르치는 85초 쇼츠다. 12월 28일 공개 후 597만 회를 넘겨 이번 주 일본 목록에서 조회수가 가장 높은 편에 든다. 서툰 사람에게 요령을 알려 주며 정보와 웃음을 함께 주는 형식이다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/LdiC2sMAqg0",
+       "platform": "shorts",
+       "creator": "ブルーシー【Blue Sea】",
+       "views": "조회 5,979,311",
+       "note": "대청소 편 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-JP-05",
+     "category": "viral",
+     "country": "JP",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "진짜 멍을 가리는 메이크업 (ガチのアザを隠すメイク術)",
+     "timing": "go",
+     "timing_note": "12/28 공개 63만, 단일 영상·근거 약함",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 636,584 · 좋아요 13,151",
+      "source_type": "platform"
+     },
+     "summary": "크리에이터가 실제로 생긴 멍을 메이크업으로 가리는 과정을 보여 주는 쇼츠다. 제목에 '열람 주의'를 붙여 궁금증을 끌었고 63만 회를 넘겼다. 숨기고 싶은 고민을 그대로 보여 준 뒤 해결 순서를 설명하는 형식이다.",
+     "idea": "'시술 뒤 멍이 걱정된다면'을 주제로 의료진이 화장을 시작해도 되는 시점과 피해야 할 행동을 차분히 설명한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/0FxOZOwjYHE",
+       "platform": "shorts",
+       "creator": "かわにしみき",
+       "views": "조회 636,584",
+       "note": "멍 커버 메이크업 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TW-01",
+     "category": "challenge",
+     "country": "TW",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "〈연애의 조건〉 댄스, 대만 팀도 참여 (戀愛的條件, BESTie)",
+     "timing": "hurry",
+     "timing_note": "한국은 정점권, 대만은 번지는 중",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 217,933 · 좋아요 3,169",
+      "source_type": "platform"
+     },
+     "summary": "한국발, 대만으로 확산 중인 댄스 챌린지다. 베스티의 2013년 곡 후렴을 추며, 대만 네 팀을 포함해 여러 나라 팀의 커버를 모은 번체 중국어 쇼츠가 나왔고 무대 반응을 옮긴 쇼츠도 21만 회를 넘겼다. 대만 매체도 해체 8년 만의 역주행으로 소개했다. 여러 팀 중 마음에 드는 번호를 고르게 하는 형식이 응용하기 쉽다.",
+     "continuing": true,
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/AdR936akjR8",
+       "platform": "shorts",
+       "creator": "대만습득 臺灣拾得",
+       "views": "",
+       "note": "대만 네 팀 포함 커버 모음"
+      },
+      {
+       "url": "https://www.youtube.com/shorts/5mMultEx5Zw",
+       "platform": "shorts",
+       "creator": "韓娛翻譯官",
+       "views": "조회 217,933",
+       "note": "마카오 무대 반응 번역 (12/28)"
+      }
+     ],
+     "sources": [
+      {
+       "label": "udn 女子漾 역주행 해설 (2026-12-21)",
+       "url": "https://woman.udn.com/woman/story/123164/9952301"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-TW-02",
+     "category": "viral",
+     "country": "TW",
+     "field": "beauty",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "한국 군인들의 미용 시술 붐 해설 (韓國軍人瘋醫美)",
+     "timing": "over",
+     "timing_note": "일회성 뉴스 해설, 단일 영상",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 264,984 · 좋아요 4,381",
+      "source_type": "platform"
+     },
+     "summary": "한국 군인 사이에서 미용 시술이 늘어 군이 관리에 고민한다는 소식을 대만 시사 채널이 42초로 풀어 준 쇼츠다. 12월 28일 공개 후 26만 회를 넘겨 대만에서 한국 미용 시술에 대한 관심을 보여 준다. 뉴스 한 가지를 짧게 설명하는 형식이라 그대로 따라 만들기는 어렵다.",
+     "idea": "군인 소재는 피하고, '대만에서 한국 피부과를 두고 가장 궁금해하는 것'을 하나 골라 의료진이 40초 안에 답하는 형식만 참고한다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/miaYvdamqT8",
+       "platform": "shorts",
+       "creator": "志祺七七",
+       "views": "조회 264,984",
+       "note": "시사 해설 쇼츠 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-AU-01",
+     "category": "challenge",
+     "country": "AU",
+     "field": "general",
+     "platforms": [
+      "shorts"
+     ],
+     "title": "눈사람 댄스 두 버전 합치기 (Snowman Dance)",
+     "timing": "over",
+     "timing_note": "크리스마스 소재, 시즌 종료",
+     "metric": {
+      "text": "유튜브 쇼츠 조회 4,578,570 · 좋아요 74,220",
+      "source_type": "platform"
+     },
+     "summary": "호주 채널 Jasmin and James가 눈사람 댄스의 두 가지 버전을 한 편으로 합친 23초 쇼츠다. 12월 28일 공개 후 457만 회를 넘겼고 여러 나라 목록에 함께 올랐다. 이미 올린 두 버전을 묶어 다시 보여 주는 형식은 다른 춤에도 쓸 수 있다.",
+     "videos": [
+      {
+       "url": "https://www.youtube.com/shorts/6sKPd5FjjG4",
+       "platform": "shorts",
+       "creator": "Jasmin and James",
+       "views": "조회 4,578,570",
+       "note": "두 버전 합본 (12/28)"
+      }
+     ]
+    },
+    {
+     "id": "2026-W53-AU-02",
+     "category": "viral",
+     "country": "AU",
+     "field": "beauty",
+     "platforms": [
+      "reels"
+     ],
+     "title": "컨투어링 vs 브론저, 위치와 블렌딩 비교 (Contouring vs Bronzer)",
+     "timing": "go",
+     "timing_note": "12/30 공개, 평소의 2.5배·근거 약함",
+     "metric": {
+      "text": "인스타 릴스 조회 78,190 (계정 평소의 2.5배)",
+      "source_type": "platform"
+     },
+     "summary": "컨투어링과 브론저를 바르는 위치와 펴 바르는 방법의 차이를 비교하는 릴스다. 호주 메이크업 크리에이터 클로이 모렐로가 올려 계정 평소의 2.5배 조회를 기록했다. 헷갈리기 쉬운 두 가지를 나란히 보여 주고 어느 쪽이 좋은지 묻는 형식이다.",
+     "idea": "'온다와 소프웨이브, 뭐가 다른가요?'처럼 자주 헷갈리는 두 시술을 나란히 놓고 원리와 상담 때 확인할 점을 비교한다.",
+     "videos": [
+      {
+       "url": "https://www.instagram.com/reel/Dhj8LFMgOzi/",
+       "platform": "reels",
+       "creator": "@chloemorello",
+       "views": "조회 78,190",
+       "note": "비교 튜토리얼 (12/30)"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-W52",
    "label": "2026년 12월 4주",
    "date": "2026-12-27",
