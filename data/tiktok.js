@@ -1,16 +1,28 @@
 window.TIKTOK = {
- "updated": "2026-12-31T22:44+09:00",
+ "updated": "2027-01-01T01:30+09:00",
  "accounts": [
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜台韓生活日記",
+   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=4d0e381b&x-expires=1798905600&x-signature=CNpkSdf9Z4rZ56RYHN1Zkm7CT8Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
+   "likes_total": 0,
    "posts": [
+    {
+     "id": "7725315011517713684",
+     "type": "틱톡",
+     "url": "https://www.tiktok.com/@ian.diary.tw/video/7725315011517713684",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okEVdKB1Km11piVb2JABMwABOlAfAjyA9IAdiu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=uALyCg957dAfVHKylMQzOGYmjcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "posted": "2026-12-31T13:07:46+09:00",
+     "caption": "以後房租他自己轉。 #感情 #男友 #閨蜜聊天 #睡前保養",
+     "views": 0
+    },
     {
      "id": "7725047071006297364",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@ian.diary.tw/video/7725047071006297364",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okAvwOfsDQBgipzEA0FAcEVHJCfqrABIExgRCN~tplv-tiktokx-origin.image?dr=9636&x-expires=1798884000&x-signature=2V4Px1S5zbdEbudoCwMHh3xo3sk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okAvwOfsDQBgipzEA0FAcEVHJCfqrABIExgRCN~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=vrYhjOHf3Im%2FZDuC9Xwvlfz4ZvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-30T19:48:01+09:00",
      "caption": "他叫我化妝，我化了，他又臉臭。吃醋派？控制狂派？留言告訴我 #男友 #化妝 #情侶日常 #吃醋 #化妝日常",
      "views": 0
@@ -37,25 +49,36 @@ window.TIKTOK = {
     {
      "date": "2026-12-31",
      "followers": 0
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 0
     }
    ],
-   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e8fb0059&x-expires=1798884000&x-signature=nl%2BMFmYCxMcofBeZMfvLUJiIB4Y%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
-   "likes_total": 0,
-   "errors": [
-    "HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   {
    "username": "yuzu.diary.jp",
    "name": "YUZU｜韓国ビューティー",
+   "bio": "見た目ギャル、中身ポンコツ\n東京⇄ソウル日記\nAIクリエイター",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/dfb09084c1a14c07f1aaaf087f88ed8b~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e09c74d8&x-expires=1798905600&x-signature=i1HBl5R4BX2zKcCORPmS%2FBvLpE4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
+   "likes_total": 0,
    "posts": [
+    {
+     "id": "7725290877265923348",
+     "type": "틱톡",
+     "url": "https://www.tiktok.com/@yuzu.diary.jp/video/7725290877265923348",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQfsvbEcNCBFlT7EAInAmAASxf6gorYiDCV1EA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=eRNW7tWL8R%2BD%2F8UdHoeZdkSKXC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "posted": "2026-12-31T11:34:07+09:00",
+     "caption": "「5分遅れます」の前に、説明してほしいことがある。2回目、行く？ #マッチングアプリ #初デート #恋バナ #メイク動画",
+     "views": 0
+    },
     {
      "id": "7725029711193115910",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@yuzu.diary.jp/video/7725029711193115910",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8gA5ENZrBAH0rh9ADCPAJZNFAFEcIfVWCe30o~tplv-tiktokx-origin.image?dr=9636&x-expires=1798884000&x-signature=vbjOW2aYIeVUCBbukVpv2%2BaPYs0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8gA5ENZrBAH0rh9ADCPAJZNFAFEcIfVWCe30o~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=sruM6x%2FD2xvod%2FkH9feLFJ8CrjM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-30T18:40:39+09:00",
      "caption": "「寝起きもかわいい」って言われた日から、毎朝、彼より先に起きてる。 彼氏にすっぴん、見せられる派？隠す派？ #すっぴん風メイク #ナチュラルメイク #すっぴん #カップルあるある #メイク",
      "views": 0
@@ -82,20 +105,19 @@ window.TIKTOK = {
     {
      "date": "2026-12-31",
      "followers": 0
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 0
     }
    ],
-   "bio": "見た目ギャル、中身ポンコツ\n東京⇄ソウル日記\nAIクリエイター",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/dfb09084c1a14c07f1aaaf087f88ed8b~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=9de71e57&x-expires=1798884000&x-signature=rukzWIgzCpyZpybx2G1AJVgYpvk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
-   "likes_total": 0,
-   "errors": [
-    "HTTPError: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "username": "praew.diary.th",
    "name": "แพรว Praew",
    "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e58dfaab&x-expires=1798894800&x-signature=nEfPKLkxW%2B4XJKVYulnoAAa5AT0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=36f9f886&x-expires=1798905600&x-signature=63JLkWQweAVjO%2Fwlq5Xi12o6NEU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 2,
    "likes_total": 49,
    "posts": [
@@ -103,25 +125,25 @@ window.TIKTOK = {
      "id": "7725365899984768277",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7725365899984768277",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooABZLrRAAVNE7zCFgAAZEID2gTcNAfC3sfcvw~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=L2nYKiHIKZ6%2FtaB7Jj1ZfiM6MwA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooABZLrRAAVNE7zCFgAAZEID2gTcNAfC3sfcvw~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=rF8eytjY%2BETtUofi41UfZbJCq5A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-31T16:25:14+09:00",
      "caption": "คืนนี้ขอนอนเปิดไฟนะ #เรื่องหลอน #เล่าเรื่องผี #โรงแรมหลอน #สกินแคร์ก่อนนอน",
-     "views": 9
+     "views": 73
     },
     {
      "id": "7725047853344673044",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7725047853344673044",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIOicFDVVCBloQApypEIbHCAwA7gezAqNrfm5B~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=3phJ9a%2B3oloXSq%2Fv%2BN3ofX%2BWGr8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIOicFDVVCBloQApypEIbHCAwA7gezAqNrfm5B~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=g9LiudY3HS9CIh1tfseYUEU%2FfY8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-30T19:51:03+09:00",
      "caption": "ไหนบอกทำหายไง... ทีมถามตรงๆ หรือ ทีมค่อยๆ ห่าง? บอกเหตุผลด้วย #เพื่อนสนิท #แต่งหน้า #คุชชั่น #เม้าท์ #แต่งหน้าไปคุยไป",
-     "views": 186
+     "views": 194
     },
     {
      "id": "7724907812215622932",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724907812215622932",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=tZOvcBUTSPBOEWehA8JHGJ7HuiU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=vo5Q9TZO9OuhLIewbyPU%2F9rR590%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-30T10:47:38+09:00",
      "caption": "ลุคเพิ่งตื่น ตื่นตั้งแต่ตีสี่ครึ่ง ส่งให้เพื่อนที่สวยธรรมชาติแบบเรา #คู่รัก #แต่งหน้า #แฟน #มีมตลก #ตลก",
      "views": 237
@@ -130,7 +152,7 @@ window.TIKTOK = {
      "id": "7724619899410156821",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724619899410156821",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=XnXA4CYjse7M%2FO3l4LxzokSaqMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=5uPC4twPGvACGBfVvbQTEZfrlIY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-29T16:10:23+09:00",
      "caption": "ตั้งใจจะเรียบร้อยแล้วนะ แต่หิวอะ แท็กเพื่อนที่พกขนมไปทุกที่ #หิว #ขนม #เรียบร้อย #ชีวิตผู้หญิง #ตลก",
      "views": 551
@@ -148,6 +170,10 @@ window.TIKTOK = {
     {
      "date": "2026-12-31",
      "followers": 2
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 2
     }
    ],
    "errors": []
@@ -156,7 +182,7 @@ window.TIKTOK = {
    "username": "tessa.diary.us",
    "name": "Tessa Whitlock",
    "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=2eefcbb6&x-expires=1798894800&x-signature=kifxR1x%2FDeEIrYIN1HFJPLh1neI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=c24a5697&x-expires=1798905600&x-signature=fOWG4ElFahGBFSSFYdu5jyX0tEg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 1,
    "likes_total": 6,
    "posts": [
@@ -164,19 +190,19 @@ window.TIKTOK = {
      "id": "7725058255008877844",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@tessa.diary.us/video/7725058255008877844",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owMIwnmEHTA6AG1Z2insBBiA0B61flAXKABWAO~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=Gj4leWpqBsSm2Rvh%2Fll3N7TlfVU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owMIwnmEHTA6AG1Z2insBBiA0B61flAXKABWAO~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=l5pz41bRDlTpQ%2FWw9OfPGOqlDaw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-30T20:31:25+09:00",
      "caption": "she told me \"super natural.\" she told everyone else full glam. her day, her rules? or not a real friend? tell me why. #bridesmaid #grwm #storytime #weddingdrama",
-     "views": 158
+     "views": 165
     },
     {
      "id": "7724671016781368577",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@tessa.diary.us/video/7724671016781368577",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oU9zazAAB3YnAIABiOlPAvOziAYB7IATKPiVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798894800&x-signature=8SlO3NW2mjVuZW2nA%2Bwy4tUsYlM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oU9zazAAB3YnAIABiOlPAvOziAYB7IATKPiVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=A9zsIH%2Ff%2BorxTG9uTbePD04Mocs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-29T19:28:44+09:00",
      "caption": "he's still thinking about the chair. this one's for the friend who clocks it from the door. #boyfriend #bestfriend #couplecomedy #lashes #girlhood",
-     "views": 79
+     "views": 80
     },
     {
      "id": "7724622899465800980",
@@ -209,6 +235,10 @@ window.TIKTOK = {
     {
      "date": "2026-12-31",
      "followers": 1
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 1
     }
    ],
    "errors": []
@@ -216,13 +246,16 @@ window.TIKTOK = {
   {
    "username": "doyun_harin",
    "name": "도윤❤️하린",
+   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=521cadf7&x-expires=1798905600&x-signature=NDFtRFJ05D4I8Mi8F8u0JO2kAUs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
+   "likes_total": 0,
    "posts": [
     {
      "id": "7721970196948192532",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721970196948192532",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYAi8fR0DIAvfpyLAKFA4yr0jEfHWADEEjA4EU~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=442W41BZd8w5V8Oqc2YHGRJrkJo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYAi8fR0DIAvfpyLAKFA4yr0jEfHWADEEjA4EU~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=Or2GtielX%2BDIi1g%2FLjBXcmu%2BCe0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:48:11+09:00",
      "caption": "남자애들아 이거 외워라… 근데 마지막은 번역 안 됨 🫠 when he translates girlfriend language 동거 커플 도윤이랑 하린이 EP.7 #여친번역기 #커플 #커플일상 #동거커플 #연애 #공감 #남친 #여친 #커플코미디 #웹드라마 #couple #kdrama #p",
      "views": 0
@@ -231,7 +264,7 @@ window.TIKTOK = {
      "id": "7721969869389843764",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721969869389843764",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQEkXKB1Llp8likV3KABqwABO3AfASGA6IAJiP~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=a0hZk5WV13w0xLcjFuvBJG1ZcpU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQEkXKB1Llp8likV3KABqwABO3AfASGA6IAJiP~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=P4eNF5jgbP9v8sTR3mYs9xKViag%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:46:54+09:00",
      "caption": "33cm 큰 남친이랑 하이파이브 하는 법 🙌🩴 high fives with my 33cm taller bf 동거 커플 도윤이랑 하린이 #커플 #커플일상 #동거커플 #키차이 #남친 #공감 #숏드라마 #하이파이브 #couple #boyfriend #heightdifference #pov #",
      "views": 0
@@ -240,7 +273,7 @@ window.TIKTOK = {
      "id": "7721969642029206805",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721969642029206805",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogeTQw4BPMAZyfAeAeXvGWsACJMAsJppgv8OnQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=4qzMRn7FCW6nEze33JQ15zJQL%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogeTQw4BPMAZyfAeAeXvGWsACJMAsJppgv8OnQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=X1cCf2DeH%2Blq43vQPljqZk361Ls%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:46:02+09:00",
      "caption": "남친 친구들이랑 놀러간 날, 답장 기다리는 여친 📱⏳ waiting for his reply while he's out with friends 동거 커플 도윤이랑 하린이 #커플 #커플일상 #동거커플 #남친 #공감 #웹드라마 #숏드라마 #답장 #couple #boyfriend #kdram",
      "views": 0
@@ -249,7 +282,7 @@ window.TIKTOK = {
      "id": "7721969399221030164",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721969399221030164",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8iaEOFSAX4kRfQpDADAIIUmryWA8EAEAfEYfl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=Yst%2BGjkfaFFXyRjJF5lDabBuLmQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8iaEOFSAX4kRfQpDADAIIUmryWA8EAEAfEYfl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=qgABw%2BjXjyXI3HgTXzoMY8Kge2c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:45:05+09:00",
      "caption": "릴스 폭탄 보내는 여친, 다 보는 남친 📱🎄 she spams reels. he watches every one. 동거 커플 도윤이랑 하린이 EP.6 #커플 #커플일상 #동거커플 #남친 #공감 #웹드라마 #숏드라마 #릴스 #크리스마스 #couple #boyfriend #kdrama #p",
      "views": 0
@@ -258,7 +291,7 @@ window.TIKTOK = {
      "id": "7721969003060612372",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721969003060612372",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8SfjVDYEFAHIjEUKAE4A8EADtfUfrrpWCdAAU~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=RMdrFbwQm%2FLRuV5QfbW3o1WsfAw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8SfjVDYEFAHIjEUKAE4A8EADtfUfrrpWCdAAU~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=BPgw%2FCMTI3qgCLD56nZ7naOo0YM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:43:33+09:00",
      "caption": "트렌드 모르는 남친한테 라이언하트 알려줬을 때 🦁💘 teaching my bf the Lion Heart trend 동거 커플 도윤이랑 하린이 #커플 #커플일상 #라이언하트 #소녀시대 #댄스챌린지 #fyp #foryou",
      "views": 0
@@ -267,7 +300,7 @@ window.TIKTOK = {
      "id": "7721968670053813524",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721968670053813524",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4asACLnl5g8YyAEXAvAp8gYWixAIiABA1nIJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=QbMnYSNz2oMtfcuXAy0r6UeHpdk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4asACLnl5g8YyAEXAvAp8gYWixAIiABA1nIJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=UGjcSpDz3%2Bc%2Fkw9GWdCjqvD3dOw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:42:15+09:00",
      "caption": "아무거나라더니 답이 정해져 있던 커플 🍽️😇 she said anything is fine. it was not anything. 동거 커플 도윤이랑 하린이 EP.5 #커플 #커플일상 #동거커플 #여친 #공감 #웹드라마 #숏드라마 #답정너 #저녁메뉴 #couple #girlfriend ",
      "views": 0
@@ -276,7 +309,7 @@ window.TIKTOK = {
      "id": "7721968315454819604",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721968315454819604",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooDTAyAAA37EpAPiERAaiA4lNxtOYW9n8BIMn~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=QQlvFA4TSEY9gemRBixQqhAFrMM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooDTAyAAA37EpAPiERAaiA4lNxtOYW9n8BIMn~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=8%2FCZyB%2FXrJJs2sPBhe4Tsk9ooHs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:40:53+09:00",
      "caption": "진달래꽃 보다가 남친한테 같이 추자고 했을 때 🌸💃 asked my bf to do this dance with me 동거 커플 도윤이랑 하린이 #커플 #커플일상 #동거커플 #남친 #공감 #숏드라마 #진달래꽃 #마야 #댄스챌린지 #couple #boyfriend #pov #fyp #fo",
      "views": 0
@@ -285,7 +318,7 @@ window.TIKTOK = {
      "id": "7721967967830887701",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721967967830887701",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQAi4LAAipA8aWAE4DPA3wBArYlIny989nKOy~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=98qZkRK%2B1HrOqxrYabFcWfR%2Bsac%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQAi4LAAipA8aWAE4DPA3wBArYlIny989nKOy~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=wZLvlrR44ACHbIunRVbDMm8hpvM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:39:32+09:00",
      "caption": "싸워도 챙겨줄 건 챙겨주는 커플 🌙🍌 fighting on the way to the convenience store 동거 커플 도윤이랑 하린이 EP.4 #커플 #커플일상 #동거커플 #남친 #공감 #웹드라마 #숏드라마 #편의점 #couple #boyfriend #kdrama #pov #",
      "views": 0
@@ -294,7 +327,7 @@ window.TIKTOK = {
      "id": "7721967545124736277",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721967545124736277",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEAANnIQIGAsJ7pe14LwTUBPwQEefJAUGJeWA4~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=gvLkXOLIn5DcTVDH9GjiqJisx34%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEAANnIQIGAsJ7pe14LwTUBPwQEefJAUGJeWA4~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=iAvI9q17qy5LMVnOtiP9gvlyni0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:37:53+09:00",
      "caption": "렌즈 빼서 일부러.. 아니 실수함 👓😇 took my contacts out on purp.. i mean by accident 동거 커플 도윤이랑 하린이 #커플 #커플일상 #동거커플 #남친 #공감 #웹드라마 #숏드라마 #렌즈 #couple #boyfriend #kdrama #pov #",
      "views": 0
@@ -303,7 +336,7 @@ window.TIKTOK = {
      "id": "7721967298470350132",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@doyun_harin/video/7721967298470350132",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQfy8fD4UEDFWRFEAIzA8AAOfaBAEW83DErpEA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798876800&x-signature=4bjIHtg1wkRlycw69Om6tM6sgW8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQfy8fD4UEDFWRFEAIzA8AAOfaBAEW83DErpEA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798905600&x-signature=PR%2FPxnWxLMSE6LE5ItxukTu%2BKTA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
      "posted": "2026-12-22T12:36:56+09:00",
      "caption": "자기야… 나 살찐 것 같아? 😨💭 Babe… do I look fat? 동거 커플 도윤이랑 하린이 EP.3 #커플 #커플일상 #동거커플 #남친 #공감 #웹드라마 #숏드라마 #여친 #couple #boyfriend #kdrama #pov #fyp #foryou",
      "views": 0
@@ -321,14 +354,13 @@ window.TIKTOK = {
     {
      "date": "2026-12-31",
      "followers": 0
+    },
+    {
+     "date": "2027-01-01",
+     "followers": 0
     }
    ],
-   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=822e81e0&x-expires=1798876800&x-signature=6O%2F7zCjXOuXmOMMPsQh4i55s3v8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
-   "likes_total": 0,
-   "errors": [
-    "HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   }
  ]
 };
