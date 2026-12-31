@@ -1,13 +1,10 @@
 window.TIKTOK = {
- "updated": "2027-01-01T04:27+09:00",
+ "updated": "2027-01-01T07:18+09:00",
  "accounts": [
   {
    "username": "ian.diary.tw",
    "name": "沈以安 I-An｜台韓生活日記",
-   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=4c3d4b78&x-expires=1798916400&x-signature=eF6AabjuXJ58uiHfUl%2Fm7pK6Lbg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
-   "likes_total": 0,
    "posts": [
     {
      "id": "7725315011517713684",
@@ -55,13 +52,18 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": "優雅只有三秒\n台北⇄首爾的日常\nAI 虛擬創作者",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18ebee259819c9fa7a0fede822132740~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=4c3d4b78&x-expires=1798916400&x-signature=eF6AabjuXJ58uiHfUl%2Fm7pK6Lbg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+   "likes_total": 0,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   {
    "username": "yuzu.diary.jp",
    "name": "YUZU｜韓国ビューティー",
    "bio": "見た目ギャル、中身ポンコツ\n東京⇄ソウル日記\nAIクリエイター",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/dfb09084c1a14c07f1aaaf087f88ed8b~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=3b075a7f&x-expires=1798916400&x-signature=Pkig9%2FmQTqxAn3KbEX111A%2FRRdo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/dfb09084c1a14c07f1aaaf087f88ed8b~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=8d8fd06a&x-expires=1798927200&x-signature=Wgh2wtHEo0bsC2uh67G8pNWcWh8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 0,
    "likes_total": 0,
    "posts": [
@@ -69,7 +71,7 @@ window.TIKTOK = {
      "id": "7725290877265923348",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@yuzu.diary.jp/video/7725290877265923348",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQfsvbEcNCBFlT7EAInAmAASxf6gorYiDCV1EA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=%2BkDeKV9Rft6a3oFoESiPliAaF0c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQfsvbEcNCBFlT7EAInAmAASxf6gorYiDCV1EA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=wvVEoMqd0SbTUGZtF03Px%2FyqDsk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-31T11:34:07+09:00",
      "caption": "「5分遅れます」の前に、説明してほしいことがある。2回目、行く？ #マッチングアプリ #初デート #恋バナ #メイク動画",
      "views": 0
@@ -78,7 +80,7 @@ window.TIKTOK = {
      "id": "7725029711193115910",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@yuzu.diary.jp/video/7725029711193115910",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8gA5ENZrBAH0rh9ADCPAJZNFAFEcIfVWCe30o~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=EBosWH%2FW2rZOtSlGPwryuNj1TSM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8gA5ENZrBAH0rh9ADCPAJZNFAFEcIfVWCe30o~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=DkhPkiaKpnOS%2FYMdNLI4Yr5oeJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-30T18:40:39+09:00",
      "caption": "「寝起きもかわいい」って言われた日から、毎朝、彼より先に起きてる。 彼氏にすっぴん、見せられる派？隠す派？ #すっぴん風メイク #ナチュラルメイク #すっぴん #カップルあるある #メイク",
      "views": 0
@@ -117,7 +119,7 @@ window.TIKTOK = {
    "username": "praew.diary.th",
    "name": "แพรว Praew",
    "bio": "AI Creator 🤍 กรุงเทพฯ - โซล ดูเรียบร้อยได้แค่ 3 วิค่ะ",
-   "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=1272ebc4&x-expires=1798916400&x-signature=BqCdzYMeZwV3lXE%2FLkLJgINTlpQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+   "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2a5878499136aea7195362ea541173b0~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=8649f89e&x-expires=1798927200&x-signature=lqbCB1oOpoTTfNOwFnZI59b7jDE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 2,
    "likes_total": 49,
    "posts": [
@@ -125,16 +127,16 @@ window.TIKTOK = {
      "id": "7725365899984768277",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7725365899984768277",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooABZLrRAAVNE7zCFgAAZEID2gTcNAfC3sfcvw~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=mlP%2FxloSLI7zKzNAU9IdAW%2BsW%2BM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooABZLrRAAVNE7zCFgAAZEID2gTcNAfC3sfcvw~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=Bsqq30BJIZnSm%2F6ARlK%2BeQgjr%2B4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-31T16:25:14+09:00",
      "caption": "คืนนี้ขอนอนเปิดไฟนะ #เรื่องหลอน #เล่าเรื่องผี #โรงแรมหลอน #สกินแคร์ก่อนนอน",
-     "views": 80
+     "views": 86
     },
     {
      "id": "7725047853344673044",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7725047853344673044",
-     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIOicFDVVCBloQApypEIbHCAwA7gezAqNrfm5B~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=XMw%2F4xhqVgLLXcTi1uO0FGmTRVw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIOicFDVVCBloQApypEIbHCAwA7gezAqNrfm5B~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=jnxgYhbhl9pmLlTeEhXNMxQDOQc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-30T19:51:03+09:00",
      "caption": "ไหนบอกทำหายไง... ทีมถามตรงๆ หรือ ทีมค่อยๆ ห่าง? บอกเหตุผลด้วย #เพื่อนสนิท #แต่งหน้า #คุชชั่น #เม้าท์ #แต่งหน้าไปคุยไป",
      "views": 194
@@ -143,7 +145,7 @@ window.TIKTOK = {
      "id": "7724907812215622932",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724907812215622932",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=sruIimNu9wYlKN45rGkAgvwRU2g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMJii3OmwF9KAE6p1AIAMOiBBFA0OjfYBVADBA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=5gsnWAQ86TrsFUWn4DPJlzUcmso%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-30T10:47:38+09:00",
      "caption": "ลุคเพิ่งตื่น ตื่นตั้งแต่ตีสี่ครึ่ง ส่งให้เพื่อนที่สวยธรรมชาติแบบเรา #คู่รัก #แต่งหน้า #แฟน #มีมตลก #ตลก",
      "views": 237
@@ -152,7 +154,7 @@ window.TIKTOK = {
      "id": "7724619899410156821",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@praew.diary.th/video/7724619899410156821",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=FZdvTzaWEMrw%2BqQ3vjP7kqgn744%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEVBLBDLAtAQUAYrU1cFEzqMIC1f7AbmegDuCu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=WFc8GDoUoEkUBIFy8cZbM961HkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-29T16:10:23+09:00",
      "caption": "ตั้งใจจะเรียบร้อยแล้วนะ แต่หิวอะ แท็กเพื่อนที่พกขนมไปทุกที่ #หิว #ขนม #เรียบร้อย #ชีวิตผู้หญิง #ตลก",
      "views": 551
@@ -182,27 +184,27 @@ window.TIKTOK = {
    "username": "tessa.diary.us",
    "name": "Tessa Whitlock",
    "bio": "AI creator 🤍 NYC to Seoul. Poised for exactly 3 seconds.",
-   "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f3f45c93&x-expires=1798916400&x-signature=8Fwys5OIu0xybMKdTnG9Tf5ArGs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/feba9162c4d0168b61fbd6dd09581a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=1e641361&x-expires=1798927200&x-signature=w67Su%2B6iRai4CAsZWBX2%2B%2FweBAY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
    "followers": 1,
-   "likes_total": 6,
+   "likes_total": 7,
    "posts": [
     {
      "id": "7725058255008877844",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@tessa.diary.us/video/7725058255008877844",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owMIwnmEHTA6AG1Z2insBBiA0B61flAXKABWAO~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=1W1Oew1LmXCri9pImUArC5z2Akw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owMIwnmEHTA6AG1Z2insBBiA0B61flAXKABWAO~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=p56wMO1NGcyDfPZ%2B9gl4cv4kigw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-30T20:31:25+09:00",
      "caption": "she told me \"super natural.\" she told everyone else full glam. her day, her rules? or not a real friend? tell me why. #bridesmaid #grwm #storytime #weddingdrama",
-     "views": 171
+     "views": 179
     },
     {
      "id": "7724671016781368577",
      "type": "틱톡",
      "url": "https://www.tiktok.com/@tessa.diary.us/video/7724671016781368577",
-     "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oU9zazAAB3YnAIABiOlPAvOziAYB7IATKPiVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798916400&x-signature=z1%2Bl58BoxHCYfF%2FKZr7FocKncno%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+     "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oU9zazAAB3YnAIABiOlPAvOziAYB7IATKPiVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798927200&x-signature=dOuYxbn7AOYhYhwYrT06Gn36mmc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
      "posted": "2026-12-29T19:28:44+09:00",
      "caption": "he's still thinking about the chair. this one's for the friend who clocks it from the door. #boyfriend #bestfriend #couplecomedy #lashes #girlhood",
-     "views": 82
+     "views": 89
     },
     {
      "id": "7724622899465800980",
@@ -246,10 +248,7 @@ window.TIKTOK = {
   {
    "username": "doyun_harin",
    "name": "도윤❤️하린",
-   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
-   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f052ecde&x-expires=1798916400&x-signature=wqYbaVbBt7VXgjgDbPfxhfXIEeQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
    "followers": 0,
-   "likes_total": 0,
    "posts": [
     {
      "id": "7721970196948192532",
@@ -360,7 +359,12 @@ window.TIKTOK = {
      "followers": 0
     }
    ],
-   "errors": []
+   "bio": "동거 커플 도윤이랑 하린이 🛋️\n매일 EP + 비시리즈 공개\nAI로 만든 웹드라마",
+   "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/872b84b76e600d48d2abe97bada121fd~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f052ecde&x-expires=1798916400&x-signature=wqYbaVbBt7VXgjgDbPfxhfXIEeQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+   "likes_total": 0,
+   "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   }
  ]
 };
